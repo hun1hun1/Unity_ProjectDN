@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: InkCrowEncounter
   m_EditorClassIdentifier: 
   displayName: "\uC789\uD06C \uAE4C\uB9C8\uADC0"
-  behavior: {fileID: 11400000, guid: 446a5b677568aeb49860f965302336e4, type: 2}
+  behavior: {fileID: 11400000, guid: 5d7b644d1135e3543beae7bc40a73b1a, type: 2}
   enemyPrefab: {fileID: 800284976074142502, guid: 625cc0c87b5a77b4a8a0b4e00bedaa2f, type: 3}
   enemyMaxHP: 50
   goldReward: 20

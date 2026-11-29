@@ -69,9 +69,17 @@ public class StatusTooltipUI : MonoBehaviour
     public void Refresh(StatusIconUI icon, ActiveStatusEffect effect)
     {
         if (owner != icon || effect == null || contentText == null) return;
+        if (effect.Type == StatusEffectType.GateClosed)
+        {
+            contentText.text = $"{CardStatusDescriptionBuilder.FormatTitle(effect.Definition.DisplayName)}\n{effect.Definition.Description}";
+            UpdatePosition();
+            return;
+        }
         string statusAmount = effect.IsPermanent ? "전투 종료까지 지속" : $"남은 턴: {effect.RemainingTurns}";
         if (effect.Type == StatusEffectType.Burn) statusAmount = $"중첩: {effect.StackCount}";
-        if (effect.Definition.Category == StatusEffectCategory.Buff)
+        if (effect.Definition.IsAttackPower)
+            statusAmount = $"공격력: {effect.AttackPowerModifier:+0;-0}\n{statusAmount}";
+        else if (effect.Definition.Category == StatusEffectCategory.Buff)
         {
             if (effect.RemainingTurns == 0 && !effect.IsPermanent)
                 statusAmount = "";

@@ -1,0 +1,41 @@
+{
+  "name": "folded-paper-soldier-strike-v1",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 1200,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "spriteSheet": "folded-paper-soldier-strike-spritesheet.png",
+  "sourceArt": "../Guard-Idle-v3/folded-paper-soldier-guard-idle-spritesheet.png",
+  "pose": "Both forearms stay overlapped as they pull back, thrust toward screen left, and return to the guard pose.",
+  "impactFrameIndex": 8,
+  "impactTimeMs": 400,
+  "impactEffect": {
+    "file": "folded-paper-soldier-strike-impact.png",
+    "width": 384,
+    "height": 384,
+    "pivotNormalized": [
+      0.7604167,
+      0.4947917
+    ],
+    "startTimeMs": 400,
+    "previewDurationMs": 300
+  },
+  "preview": {
+    "file": "folded-paper-soldier-strike-preview.gif",
+    "loops": true,
+    "endHoldMs": 500,
+    "note": "Battle staging adds a forward step, impact effect, and target recoil to demonstrate contact."
+  }
+}

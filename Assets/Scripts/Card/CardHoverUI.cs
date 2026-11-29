@@ -40,9 +40,10 @@ public class CardHoverUI : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void OnPointerEnter(PointerEventData eventData)
     {
+        if (pointerInside) return;
         CloseTooltip();
         pointerInside = true;
-        if (card != null && card.CanHover) hoverStartedAt = Time.unscaledTime;
+        if (card != null && card.CanHover) BeginHover();
     }
 
     public void OnPointerExit(PointerEventData eventData)
@@ -73,7 +74,7 @@ public class CardHoverUI : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
         bool available = card.CanHover;
         if (pointerInside && available)
         {
-            if (hoverStartedAt < 0f) hoverStartedAt = Time.unscaledTime;
+            if (hoverStartedAt < 0f) BeginHover();
             hoverTime = Time.unscaledTime - hoverStartedAt;
         }
         else CloseTooltip();
@@ -116,6 +117,12 @@ public class CardHoverUI : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
         Vector3 localOffset = hoverVisual.parent.InverseTransformVector(canvasRect.TransformVector(offset));
         hoverVisual.anchoredPosition = basePosition + (Vector2)localOffset;
         UpdateTooltip(canvas);
+    }
+
+    private void BeginHover()
+    {
+        hoverStartedAt = Time.unscaledTime;
+        GameSfx.Play(SfxId.CardHover);
     }
 
     private void CloseTooltip()

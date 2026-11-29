@@ -26,6 +26,8 @@ public class BattleCharacterPresentation : MonoBehaviour
     private Vector2 healthNumberOrigin;
     private bool defeatStarted;
     private bool playingDefeat;
+    private UISpriteAnimation battleIdle;
+    private UISpriteAnimation battleDefeat;
     public Vector2 PresentationOffset => presentationOffset;
     public float PresentationRotation => presentationRotation;
 
@@ -42,19 +44,35 @@ public class BattleCharacterPresentation : MonoBehaviour
     }
     public CharacterUIProfile Profile => profile;
     public UISpriteAnimation IdleAnimation => idleAnimation;
+    internal UISpriteAnimation CurrentIdleAnimation => battleIdle != null ? battleIdle : idleAnimation;
+    internal UISpriteAnimation CurrentDefeatAnimation => battleDefeat != null ? battleDefeat : defeatAnimation;
     public CharacterInfoUI InfoUI => infoUI;
     public EnemyActionUI ActionUI { get { EnsureInitialized(); return actionUI; } }
     public RectTransform Visual => visual;
-    internal bool HasDefeatMotion => defeatAnimation != null && spriteAnimator != null &&
+    internal bool HasDefeatMotion => CurrentDefeatAnimation != null && spriteAnimator != null &&
         idleAnimation != null && profile != null;
     internal bool IsPlayingDefeat => isActiveAndEnabled && playingDefeat;
+
+    internal void SetBattleIdle(UISpriteAnimation animation)
+    {
+        if (defeatStarted) return;
+        battleIdle = animation;
+        UISpriteAnimation idle = CurrentIdleAnimation;
+        if (spriteAnimator != null && (spriteAnimator.Animation != idle || !spriteAnimator.Loop))
+            spriteAnimator.SetAnimation(idle);
+    }
+
+    internal void SetBattleDefeat(UISpriteAnimation animation)
+    {
+        if (!defeatStarted) battleDefeat = animation;
+    }
 
     internal void PlayDefeat()
     {
         if (!isActiveAndEnabled || !HasDefeatMotion || defeatStarted || visual == null ||
             !spriteAnimator.isActiveAndEnabled) return;
 
-        spriteAnimator.Play(defeatAnimation, false, useUnscaledTime: true);
+        spriteAnimator.Play(CurrentDefeatAnimation, false, useUnscaledTime: true);
         defeatStarted = true;
         playingDefeat = true;
         if (actionUI != null) actionUI.ClearAction();
@@ -80,7 +98,7 @@ public class BattleCharacterPresentation : MonoBehaviour
             else if (lastRootSize != ((RectTransform)transform).rect.size) ApplyLayout();
         }
         if (playingDefeat && (spriteAnimator == null || !spriteAnimator.isActiveAndEnabled ||
-            spriteAnimator.Animation != defeatAnimation || spriteAnimator.IsComplete))
+            spriteAnimator.Animation != CurrentDefeatAnimation || spriteAnimator.IsComplete))
         {
             playingDefeat = false;
             if (visual != null && visual.TryGetComponent(out UnityEngine.UI.Image image)) image.enabled = false;
@@ -135,8 +153,8 @@ public class BattleCharacterPresentation : MonoBehaviour
     public void EnsureInitialized()
     {
         if (initialized || profile == null || visual == null || !gameObject.scene.IsValid()) return;
-        if (idleAnimation != null && spriteAnimator != null && spriteAnimator.Animation != idleAnimation)
-            spriteAnimator.SetAnimation(idleAnimation);
+        if (CurrentIdleAnimation != null && spriteAnimator != null && spriteAnimator.Animation != CurrentIdleAnimation)
+            spriteAnimator.SetAnimation(CurrentIdleAnimation);
         ApplyProfile(profile);
     }
 
@@ -205,10 +223,10 @@ public class BattleCharacterPresentation : MonoBehaviour
         if (defeatStarted)
         {
             Sprite idleFrame = idleAnimation.frames[0];
-            Sprite defeatFrame = defeatAnimation.frames[0];
+            Sprite defeatFrame = CurrentDefeatAnimation.frames[0];
             Vector2 framedSize = defeatFrame.rect.size * (idleFrame.pixelsPerUnit / defeatFrame.pixelsPerUnit);
             size = Vector2.Scale(size, new Vector2(framedSize.x / cell.x, framedSize.y / cell.y));
-            pivot = defeatAnimation.groundPivot;
+            pivot = CurrentDefeatAnimation.groundPivot;
         }
         SetRect(visual, pivot, size, profile.visualOffset);
         visualBasePosition = profile.visualOffset;

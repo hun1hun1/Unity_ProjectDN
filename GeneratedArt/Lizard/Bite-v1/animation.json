@@ -1,0 +1,32 @@
+{
+  "name": "lizard-bite-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 1200,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "lizard-bite-spritesheet.png",
+  "sourceArt": "../Idle-v1/frames/lizard-idle-00.png",
+  "motion": "Opens the jaw, lunges to screen left, snaps shut once, and recoils back to idle.",
+  "jawOpenFrameIndex": 6,
+  "jawOpenTimeMs": 300,
+  "impactFrameIndex": 8,
+  "impactTimeMs": 400,
+  "preview": {
+    "file": "lizard-bite-preview.gif",
+    "loops": true,
+    "endHoldMs": 500,
+    "note": "Adds the approach, small impact cue, and the target's reaction."
+  }
+}

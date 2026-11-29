@@ -1,0 +1,58 @@
+{
+  "name": "sheet-ghost-engulf-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1440,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "sheet-ghost-engulf-spritesheet.png",
+  "sourceArt": "../sheet-ghost-idle-spritesheet.png",
+  "motion": "Spreads the two edges of its linen, drifts left to cover the target's upper body, holds while the eyes shine through, and peels off back to idle.",
+  "cues": {
+    "spread": {
+      "frameIndex": 5,
+      "timeMs": 300
+    },
+    "hit": {
+      "frameIndex": 10,
+      "timeMs": 600
+    },
+    "release": {
+      "frameIndex": 13,
+      "timeMs": 780
+    }
+  },
+  "targetCover": {
+    "spriteSheet": "sheet-ghost-engulf-cover-spritesheet.png",
+    "frameWidth": 512,
+    "frameHeight": 512,
+    "columns": 3,
+    "rows": 2,
+    "frameCount": 6,
+    "startsAtBodyFrameIndex": 9,
+    "startTimeMs": 540,
+    "frameDurationMs": 60,
+    "durationMs": 360,
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Play centered on the target upper body. The player's movement and actor fade during the overlap are demonstrated in the preview."
+  },
+  "preview": {
+    "file": "sheet-ghost-engulf-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

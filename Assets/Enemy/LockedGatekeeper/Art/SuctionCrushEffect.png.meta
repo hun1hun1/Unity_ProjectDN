@@ -1,0 +1,1178 @@
+fileFormatVersion: 2
+guid: c77f85f10520bfb4e9884023df954038
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4753576281105606850
+    second: SuctionCrushEffect_0
+  - first:
+      213: -8213980167480089294
+    second: SuctionCrushEffect_1
+  - first:
+      213: -4976742753921950338
+    second: SuctionCrushEffect_2
+  - first:
+      213: 975278706630242822
+    second: SuctionCrushEffect_3
+  - first:
+      213: 7390757530136019562
+    second: SuctionCrushEffect_4
+  - first:
+      213: -4406478547355595107
+    second: SuctionCrushEffect_5
+  - first:
+      213: 3477177106467782394
+    second: SuctionCrushEffect_6
+  - first:
+      213: -551207923927443108
+    second: SuctionCrushEffect_7
+  - first:
+      213: 7522444473142045624
+    second: SuctionCrushEffect_8
+  - first:
+      213: -7438533180274091813
+    second: SuctionCrushEffect_9
+  - first:
+      213: -2252505806881022087
+    second: SuctionCrushEffect_10
+  - first:
+      213: -8163641148796566511
+    second: SuctionCrushEffect_11
+  - first:
+      213: -8052768253053149126
+    second: SuctionCrushEffect_12
+  - first:
+      213: -946443071860442053
+    second: SuctionCrushEffect_13
+  - first:
+      213: 392100074040057288
+    second: SuctionCrushEffect_14
+  - first:
+      213: -3151528736706045281
+    second: SuctionCrushEffect_15
+  - first:
+      213: 662728097120600451
+    second: SuctionCrushEffect_16
+  - first:
+      213: 6055491524127017886
+    second: SuctionCrushEffect_17
+  - first:
+      213: -1448034870345969795
+    second: SuctionCrushEffect_18
+  - first:
+      213: 651434646672684929
+    second: SuctionCrushEffect_19
+  - first:
+      213: 1035566235981404773
+    second: SuctionCrushEffect_20
+  - first:
+      213: 6063393832822265179
+    second: SuctionCrushEffect_21
+  - first:
+      213: 2488467139337198380
+    second: SuctionCrushEffect_22
+  - first:
+      213: 46667316031931408
+    second: SuctionCrushEffect_23
+  - first:
+      213: 4888707736162278404
+    second: SuctionCrushEffect_24
+  - first:
+      213: -6079764601098090243
+    second: SuctionCrushEffect_25
+  - first:
+      213: 2863822120365813909
+    second: SuctionCrushEffect_26
+  - first:
+      213: 5325237709936801337
+    second: SuctionCrushEffect_27
+  - first:
+      213: 6779282079682910821
+    second: SuctionCrushEffect_28
+  - first:
+      213: -27791438919851804
+    second: SuctionCrushEffect_29
+  - first:
+      213: 6414047630634971232
+    second: SuctionCrushEffect_30
+  - first:
+      213: -8368477180015188959
+    second: SuctionCrushEffect_31
+  - first:
+      213: 5955684966615377621
+    second: SuctionCrushEffect_32
+  - first:
+      213: 7097143175242836138
+    second: SuctionCrushEffect_33
+  - first:
+      213: 4127668264236235353
+    second: SuctionCrushEffect_34
+  - first:
+      213: -6275248225519623062
+    second: SuctionCrushEffect_35
+  - first:
+      213: -1247208776905213070
+    second: SuctionCrushEffect_36
+  - first:
+      213: 2833771735401008285
+    second: SuctionCrushEffect_37
+  - first:
+      213: -8516042388106989504
+    second: SuctionCrushEffect_38
+  - first:
+      213: -7415176646872417831
+    second: SuctionCrushEffect_39
+  - first:
+      213: -3823731745456373920
+    second: SuctionCrushEffect_40
+  - first:
+      213: -857831386365348822
+    second: SuctionCrushEffect_41
+  - first:
+      213: -480756439175246615
+    second: SuctionCrushEffect_42
+  - first:
+      213: 3972834125216011960
+    second: SuctionCrushEffect_43
+  - first:
+      213: -1270370398958119563
+    second: SuctionCrushEffect_44
+  - first:
+      213: 4394000879368512775
+    second: SuctionCrushEffect_45
+  - first:
+      213: -6669257929014794130
+    second: SuctionCrushEffect_46
+  - first:
+      213: 578034261238454675
+    second: SuctionCrushEffect_47
+  - first:
+      213: 2506919300832415888
+    second: SuctionCrushEffect_48
+  - first:
+      213: 9175814254918523341
+    second: SuctionCrushEffect_49
+  - first:
+      213: -693373994505303139
+    second: SuctionCrushEffect_50
+  - first:
+      213: 6014502824039692799
+    second: SuctionCrushEffect_51
+  - first:
+      213: -1526829976462380619
+    second: SuctionCrushEffect_52
+  - first:
+      213: 6156311904975073505
+    second: SuctionCrushEffect_53
+  - first:
+      213: -3732651654109626473
+    second: SuctionCrushEffect_54
+  - first:
+      213: 2608893064126211290
+    second: SuctionCrushEffect_55
+  - first:
+      213: -1752056451750418364
+    second: SuctionCrushEffect_56
+  - first:
+      213: 2054115677071671049
+    second: SuctionCrushEffect_57
+  - first:
+      213: -7720281842095694734
+    second: SuctionCrushEffect_58
+  - first:
+      213: -542830901047227508
+    second: SuctionCrushEffect_59
+  - first:
+      213: 5691579436144389714
+    second: SuctionCrushEffect_60
+  - first:
+      213: -8710853444175496242
+    second: SuctionCrushEffect_61
+  - first:
+      213: 8688472762627550002
+    second: SuctionCrushEffect_62
+  - first:
+      213: -4571788075044371814
+    second: SuctionCrushEffect_63
+  - first:
+      213: -7943721694752168970
+    second: SuctionCrushEffect_64
+  - first:
+      213: -214875221465752881
+    second: SuctionCrushEffect_65
+  - first:
+      213: 3477551867396198826
+    second: SuctionCrushEffect_66
+  - first:
+      213: -8723313114990133692
+    second: SuctionCrushEffect_67
+  - first:
+      213: 8903880218596119442
+    second: SuctionCrushEffect_68
+  - first:
+      213: -1382367097218466009
+    second: SuctionCrushEffect_69
+  - first:
+      213: -2886091759868363838
+    second: SuctionCrushEffect_70
+  - first:
+      213: 4854872716378158833
+    second: SuctionCrushEffect_71
+  - first:
+      213: -168493591850080486
+    second: SuctionCrushEffect_72
+  - first:
+      213: 6663273602600749492
+    second: SuctionCrushEffect_73
+  - first:
+      213: 3534149318399972225
+    second: SuctionCrushEffect_74
+  - first:
+      213: -423539699258913394
+    second: SuctionCrushEffect_75
+  - first:
+      213: 1248585384498462823
+    second: SuctionCrushEffect_76
+  - first:
+      213: -662035652478833186
+    second: SuctionCrushEffect_77
+  - first:
+      213: -5829710696307856655
+    second: SuctionCrushEffect_78
+  - first:
+      213: -7926759935155066866
+    second: SuctionCrushEffect_79
+  - first:
+      213: -7588057512497504733
+    second: SuctionCrushEffect_80
+  - first:
+      213: 592133173370749240
+    second: SuctionCrushEffect_81
+  - first:
+      213: 8258354136324248457
+    second: SuctionCrushEffect_82
+  - first:
+      213: -2432821352997671494
+    second: SuctionCrushEffect_83
+  - first:
+      213: 350533481572007921
+    second: SuctionCrushEffect_84
+  - first:
+      213: 8359432619834005595
+    second: SuctionCrushEffect_85
+  - first:
+      213: 67077306529588692
+    second: SuctionCrushEffect_86
+  - first:
+      213: 3196209287692064558
+    second: SuctionCrushEffect_87
+  - first:
+      213: -3990991334457255124
+    second: SuctionCrushEffect_88
+  - first:
+      213: 2177335313419030939
+    second: SuctionCrushEffect_89
+  - first:
+      213: -4954917416442376253
+    second: SuctionCrushEffect_90
+  - first:
+      213: 5219198395664366669
+    second: SuctionCrushEffect_91
+  - first:
+      213: -7736441617657189587
+    second: SuctionCrushEffect_92
+  - first:
+      213: 7779905782013577467
+    second: SuctionCrushEffect_93
+  - first:
+      213: -5759684253560505801
+    second: SuctionCrushEffect_94
+  - first:
+      213: -9034140176249732353
+    second: SuctionCrushEffect_95
+  - first:
+      213: 6104659436380351852
+    second: SuctionCrushEffect_96
+  - first:
+      213: -1897467733916539081
+    second: SuctionCrushEffect_97
+  - first:
+      213: -4802149937927698699
+    second: SuctionCrushEffect_98
+  - first:
+      213: -4596314530469679288
+    second: SuctionCrushEffect_99
+  - first:
+      213: -2308883155969253367
+    second: SuctionCrushEffect_100
+  - first:
+      213: 3006892652043272971
+    second: SuctionCrushEffect_101
+  - first:
+      213: 5388458672020506038
+    second: SuctionCrushEffect_102
+  - first:
+      213: -901988388701932833
+    second: SuctionCrushEffect_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SuctionCrushEffect_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4480
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824f865fa48050e45bb2b3baa6fa8e1d
+      internalID: 1023874761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_001
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 4480
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ac277b01f4c224e863371bd0c04b65
+      internalID: 1406291417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_002
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 4480
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2490b5ebcdaeff47b90223d8f8635e6
+      internalID: -668541310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_003
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 4480
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ad571d8abf5584c98e04d15baa2985
+      internalID: 2119413851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 830c2877518da9b4982fd65dd93f584e
+      internalID: -422473091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_005
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3840
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0475d9277db162b449cd6ab454a4dcd1
+      internalID: 430549366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_006
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3840
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7b7e34355b7d2438ab3afc9a17687a
+      internalID: 1469417536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_007
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3840
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2827bd6f86ba7cd4ba653a89ff71555e
+      internalID: -1214433774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3200
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 869d3352218fa764fb57730416ee9fb8
+      internalID: 1972795304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_009
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3200
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fbc5b02bd8059d4294cb5177feb9cf5
+      internalID: 54320391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_010
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3200
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7cd8d34490b3b54b81f48204bb53584
+      internalID: -1646038834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_011
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3200
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8330cfbff47f91c4b810adf42086dfae
+      internalID: -582981342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44917a559f316e148945244fd9df77e0
+      internalID: -974242976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_013
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b07f720b3031c488f138631d44c797
+      internalID: 1683990250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_014
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7038815a5ce72e64098c47879e3e186a
+      internalID: -290249481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_015
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2560
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ed515b246a8cb44b9aeb510884fe2e
+      internalID: -1171729017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb04dfa83c90d0c4f913b89fec0b86a4
+      internalID: -1655646407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_017
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1920
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11961d9b1cbcd4741af064d4616948aa
+      internalID: -609669249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_018
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1920
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538e1cd03a573d949897e330bf3ab2a9
+      internalID: -1027010564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_019
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1920
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a963b8664b3dff44bd157c4cdc5c4bc
+      internalID: -275850234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80a1676b013a7b74c9ef73fe7c8dc02e
+      internalID: -1006531213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_021
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7b2e160a63f9a9428121149024b9b34
+      internalID: 485634071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_022
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1280
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4636e36765072e44ab33dd0b44aa3ee6
+      internalID: -1015969756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_023
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1280
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53fbd973108f9f408c9aad50b5c8a74
+      internalID: -1427923318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f85196162f60964a8f20203bfd3617d
+      internalID: -2068260731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_025
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 640
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ed5655aa9724442931d2a5a93ada62
+      internalID: 379992791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_026
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 640
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f259d4d448d069a41a183ebd0d12f580
+      internalID: -1615854718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_027
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 640
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1264c2d114eba40b49cda5a2d9f1b8
+      internalID: -1668356933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f133523f09ee2d34b86167bffb84bbc8
+      internalID: 1808252931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_029
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee21ab9ba6b2c3488fbccccd296432d
+      internalID: -1422085096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_030
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299dd1c9bc6b1dd4e93ee4ef31dd4dc5
+      internalID: 2055904516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SuctionCrushEffect_031
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 640
+      alignment: 9
+      pivot: {x: 0.7167969, y: 0.040625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b6c2e8846e06e5469564147c82d7228
+      internalID: 1377225853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 029b03364f1977f4094038c7c9365e96
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SuctionCrushEffect_000: 1023874761
+      SuctionCrushEffect_001: 1406291417
+      SuctionCrushEffect_002: -668541310
+      SuctionCrushEffect_003: 2119413851
+      SuctionCrushEffect_004: -422473091
+      SuctionCrushEffect_005: 430549366
+      SuctionCrushEffect_006: 1469417536
+      SuctionCrushEffect_007: -1214433774
+      SuctionCrushEffect_008: 1972795304
+      SuctionCrushEffect_009: 54320391
+      SuctionCrushEffect_010: -1646038834
+      SuctionCrushEffect_011: -582981342
+      SuctionCrushEffect_012: -974242976
+      SuctionCrushEffect_013: 1683990250
+      SuctionCrushEffect_014: -290249481
+      SuctionCrushEffect_015: -1171729017
+      SuctionCrushEffect_016: -1655646407
+      SuctionCrushEffect_017: -609669249
+      SuctionCrushEffect_018: -1027010564
+      SuctionCrushEffect_019: -275850234
+      SuctionCrushEffect_020: -1006531213
+      SuctionCrushEffect_021: 485634071
+      SuctionCrushEffect_022: -1015969756
+      SuctionCrushEffect_023: -1427923318
+      SuctionCrushEffect_024: -2068260731
+      SuctionCrushEffect_025: 379992791
+      SuctionCrushEffect_026: -1615854718
+      SuctionCrushEffect_027: -1668356933
+      SuctionCrushEffect_028: 1808252931
+      SuctionCrushEffect_029: -1422085096
+      SuctionCrushEffect_030: 2055904516
+      SuctionCrushEffect_031: 1377225853
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

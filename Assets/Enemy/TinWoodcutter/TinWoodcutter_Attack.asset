@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8940230411196210224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b4800d02e24320adb07fe106986311, type: 3}
+  m_Name: ProjectilePresentationStep
+  m_EditorClassIdentifier: 
+  target: 0
+  prefab: {fileID: 7489760018855519037, guid: 25ffbc6b31db77b45af7b32aed2d7cd3, type: 3}
+  destination: 1
+  startOffset: {x: 0, y: 82}
+  endOffset: {x: -55, y: 102}
+  duration: 0.48
+--- !u!114 &-7245140929868833875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a162b8437b014715af9f229ac9ae462c, type: 3}
+  m_Name: SpawnVfxPresentationStep
+  m_EditorClassIdentifier: 
+  target: 0
+  prefab: {fileID: 3234859211105833454, guid: 653eafe7a24f1d24c9df90dcde11d4bd, type: 3}
+  offset: {x: 0, y: 82}
+  duration: 0
+  fitToActorFrame: 0
+  normalizedFrame:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+  behindActor: 0
+--- !u!114 &-3477425587837325747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: e7caf136051804d4f9393d5b6361a992, type: 2}
+  waitForCompletion: 0
+--- !u!114 &-2292825887714919522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b4800d02e24320adb07fe106986311, type: 3}
+  m_Name: ProjectilePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  prefab: {fileID: 8975550764668153952, guid: 5837a6779aae73d4780a38fffb994d7c, type: 3}
+  destination: 0
+  startOffset: {x: -55, y: 102}
+  endOffset: {x: 0, y: 82}
+  duration: 0.3
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95406dc8777b282499c8869b64befe2a, type: 3}
+  m_Name: TinWoodcutter_Attack
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: TinWoodcutter_Attack
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: 7778063583145372567}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  followUp: {fileID: 0}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  damage: 14
+--- !u!114 &2975068543962318427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.24
+--- !u!114 &7074660004874096025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.42
+--- !u!114 &7778063583145372567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: TinWoodcutter_Attack_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -3477425587837325747}
+  - {fileID: 7074660004874096025}
+  - {fileID: -2292825887714919522}
+  afterImpact:
+  - {fileID: -7245140929868833875}
+  - {fileID: -8940230411196210224}
+  - {fileID: 2975068543962318427}

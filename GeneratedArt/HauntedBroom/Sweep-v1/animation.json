@@ -1,0 +1,63 @@
+{
+  "name": "haunted-broom-sweep-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1440,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "haunted-broom-sweep-spritesheet.png",
+  "sourceArt": "../haunted-broom-idle-spritesheet.png",
+  "motion": "Lowers the bristles to the floor, leans into one leftward sweeping stroke, and lifts back to its idle pose.",
+  "groundContact": {
+    "firstFrameIndex": 6,
+    "lastFrameIndex": 15,
+    "timeMs": 360
+  },
+  "dustRelease": {
+    "frameIndex": 8,
+    "timeMs": 480
+  },
+  "effects": {
+    "spriteSheet": "haunted-broom-sweep-dust.png",
+    "columns": 2,
+    "rows": 1,
+    "cellWidth": 384,
+    "cellHeight": 384,
+    "pivotOrigin": "bottom-left of each cell",
+    "sprites": [
+      {
+        "name": "dust_pile",
+        "column": 0,
+        "pivotNormalized": [
+          0.5,
+          0.3385417
+        ]
+      },
+      {
+        "name": "swept_dust",
+        "column": 1,
+        "pivotNormalized": [
+          0.8333333,
+          0.3359375
+        ]
+      }
+    ]
+  },
+  "preview": {
+    "file": "haunted-broom-sweep-preview.gif",
+    "loops": true,
+    "endHoldMs": 480,
+    "note": "Adds a short stage slide and demonstrates a pile getting swept into dust."
+  }
+}

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: AxeChop
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -836081216, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 919049021, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 708265162, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -625021267, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 819970858, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -745630260, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 333926974, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -1770918864, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 797343717, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 1212305010, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -350136148, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 1271978577, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 101367377, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 1945022710, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -13632593, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -1907972365, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 1821165401, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -911877802, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -638850256, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 2131316048, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 1425411656, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: 399265578, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -740320865, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  - {fileID: -217666850, guid: 82f013164f20bce4fb27be47381b3629, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.5, y: 0.0625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

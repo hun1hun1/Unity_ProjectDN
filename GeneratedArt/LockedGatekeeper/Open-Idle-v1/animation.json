@@ -1,0 +1,38 @@
+{
+  "name": "locked-gatekeeper-open-idle-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 70,
+  "frameRate": 14.285714285714286,
+  "durationMs": 2520,
+  "loop": true,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "locked-gatekeeper-open-idle-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Door-Open-v2/locked-gatekeeper-door-open-spritesheet.png",
+    "frameIndex": 47
+  },
+  "pose": "wide-open",
+  "sway": {
+    "pivotFromTopLeftPx": [
+      384,
+      720
+    ],
+    "angleAmplitudeDegrees": 0.75,
+    "horizontalAmplitudePx": 1.4
+  },
+  "motion": "문짝을 활짝 연 상태에서 문턱을 중심으로 본체가 좌우로 살짝 흔들립니다.",
+  "preview": {
+    "file": "locked-gatekeeper-open-idle-preview.gif",
+    "loops": true
+  }
+}

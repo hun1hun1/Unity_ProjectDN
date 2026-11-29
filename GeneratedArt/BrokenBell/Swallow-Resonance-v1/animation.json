@@ -1,0 +1,29 @@
+{
+  "name": "broken-bell-swallow-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "broken-bell-swallow-spritesheet.png",
+  "sourceArt": "../broken-bell-idle-spritesheet.png",
+  "motion": "Lowers its mouth, draws residual waves inward, and hides the clapper while briefly holding a low guard pose before returning to idle.",
+  "cues": {
+    "wavesSwallowed": { "frameIndex": 16, "timeMs": 960 },
+    "guardSet": { "frameIndex": 17, "timeMs": 1020 },
+    "guardRelease": { "frameIndex": 24, "timeMs": 1440 }
+  },
+  "preview": {
+    "file": "broken-bell-swallow-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

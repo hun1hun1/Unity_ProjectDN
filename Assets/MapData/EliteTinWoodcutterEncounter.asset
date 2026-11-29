@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: EliteTinWoodcutterEncounter
   m_EditorClassIdentifier: 
   displayName: "\uC5D8\uB9AC\uD2B8 \uC591\uCCA0 \uB098\uBB34\uAFBC"
-  behavior: {fileID: 11400000, guid: 446a5b677568aeb49860f965302336e4, type: 2}
+  behavior: {fileID: 11400000, guid: 178f289412bb4cc4987b578c4ebc986b, type: 2}
   enemyPrefab: {fileID: 1199486177461837661, guid: b9aa8cad1cec8e24f9852e10d389b129, type: 3}
   enemyMaxHP: 50
   goldReward: 20

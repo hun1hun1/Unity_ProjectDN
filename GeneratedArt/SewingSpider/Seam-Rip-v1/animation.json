@@ -1,0 +1,52 @@
+{
+  "name": "sewing-spider-seam-rip-v1",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 70,
+  "frameRate": 14.285714285714286,
+  "durationMs": 1680,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "spriteSheet": "sewing-spider-seam-rip-spritesheet.png",
+  "sourcePose": "../Needle-Thread-v2/sewing-spider-threaded-idle-spritesheet.png",
+  "endPose": "../sewing-spider-idle-spritesheet.png",
+  "action": "The threaded front needle catches a shoulder seam, then the spider retreats while the thread tightens. The seam and thread part, and the spider returns to its unthreaded idle pose.",
+  "cues": {
+    "hook": {
+      "frameIndex": 8,
+      "timeMs": 560
+    },
+    "seamRip": {
+      "frameIndex": 13,
+      "timeMs": 910,
+      "intendedStatus": "DefenseBreak"
+    }
+  },
+  "effects": {
+    "thread": {
+      "file": "sewing-spider-seam-rip-thread.png",
+      "width": 256,
+      "height": 32
+    },
+    "seamFibers": {
+      "file": "sewing-spider-seam-rip-fibers.png",
+      "width": 256,
+      "height": 256
+    }
+  },
+  "preview": {
+    "file": "sewing-spider-seam-rip-preview.gif",
+    "loops": true,
+    "endHoldMs": 560,
+    "note": "The preview adds forward and backward stage movement and attaches the thread to the soldier's shoulder; target-dependent effects are independent of the actor sheet."
+  }
+}

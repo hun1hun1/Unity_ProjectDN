@@ -27,6 +27,127 @@ public class StatusEffectTests
         }
     }
 
+    [TestCase(1, 1)]
+    [TestCase(2, 0)]
+    [TestCase(3, -1)]
+    public void OppositeAttackPowerLeavesOnlyTheDifferenceUntilBattleEnd(int decrease, int expected)
+    {
+        BattleManager battle = CreateBattle(out Player player, out Enemy enemy);
+        StatusEffectData up = CreateAttackPowerStatus(true);
+        StatusEffectData down = CreateAttackPowerStatus(false);
+        Assert.That(player.StatusEffects.Apply(up, 0, 2), Is.True);
+        Assert.That(player.StatusEffects.Apply(down, 0, decrease), Is.True);
+        Assert.That(enemy.StatusEffects.Apply(down, 0, 2), Is.True);
+        player.StatusEffects.ReduceRemainingTurns();
+
+        Assert.That(player.StatusEffects.HasStatus(up.Type), Is.EqualTo(expected > 0));
+        Assert.That(player.StatusEffects.HasStatus(down.Type), Is.EqualTo(expected < 0));
+        Assert.That(player.StatusEffects.ActiveEffects, Has.Count.EqualTo(expected == 0 ? 0 : 1));
+        Assert.That(player.StatusEffects.GetBuffPower(up.Type), Is.EqualTo(Mathf.Max(0, expected)));
+        if (expected != 0) Assert.That(player.StatusEffects.ActiveEffects[0].IsPermanent, Is.True);
+        Assert.That(DamageCalculator.Calculate(5, player, enemy), Is.EqualTo(5 + expected));
+        enemy.TakeDamage(5, player);
+        Assert.That(DamageCalculator.Calculate(5, player, enemy), Is.EqualTo(5 + expected));
+
+        battle.FinishBattle(BattleResult.Cancelled);
+        Assert.That(player.StatusEffects.ActiveEffects, Is.Empty);
+        Assert.That(enemy.StatusEffects.ActiveEffects, Is.Empty);
+    }
+
+    [Test]
+    public void EnemyPreviewAndExecutionModifyEachHitBeforePercentages()
+    {
+        BattleManager battle = CreateBattle(out Player player, out Enemy enemy);
+        enemy.StatusEffects.Apply(CreateAttackPowerStatus(false), 0, 1);
+        enemy.StatusEffects.Apply(CreateStatus(StatusEffectType.Rust), 2);
+        player.StatusEffects.Apply(CreateStatus(StatusEffectType.WeaknessExposure), 2);
+        var gain = CreateAsset<EnemyApplyStatusAction>();
+        SetField(gain, "status", CreateAttackPowerStatus(true));
+        SetField(gain, "target", EnemyTargetType.Self);
+        SetField(gain, "buffPower", 4);
+        var hit = CreateAsset<EnemyAttackAction>();
+        SetField(hit, "damage", 5);
+        var combo = CreateAsset<EnemyCompositeAction>();
+        SetField(combo, "actions", new EnemyAction[] { gain, hit, hit });
+
+        Assert.That(combo.GetActionDescription(battle), Does.EndWith("공격 9\n공격 9"));
+        Assert.That(DamageCalculator.Calculate(5, enemy, player), Is.EqualTo(4), "Preview must not change live attack power.");
+        combo.Execute(battle);
+        Assert.That(player.GetCurrentHP(), Is.EqualTo(62));
+        Assert.That(hit.GetDamage(), Is.EqualTo(5));
+    }
+
+    [Test]
+    public void CardPreviewIncludesItsAttackPowerChangeBeforeTheDamageEffect()
+    {
+        BattleManager battle = CreateBattle(out Player player, out Enemy enemy);
+        player.StatusEffects.Apply(CreateAttackPowerStatus(false), 0, 4);
+        player.StatusEffects.Apply(CreateStatus(StatusEffectType.Rust), 2);
+        enemy.StatusEffects.Apply(CreateStatus(StatusEffectType.WeaknessExposure), 2);
+        ApplyStatusEffect gain = CreateEffect(CreateAttackPowerStatus(true), CardTarget.Player, 0);
+        var hit = CreateAsset<DamageEffect>();
+        hit.damage = 10;
+        SetField(hit, "target", CardTarget.Enemy);
+        var card = CreateAsset<CardData>();
+        card.description = "{damage:1}";
+        card.effects = new CardEffect[] { gain, hit };
+
+        Assert.That(CardDescriptionBuilder.Build(card, battle), Is.EqualTo("<color=#E57373>7</color>"));
+        Assert.That(DamageCalculator.Calculate(10, player, enemy), Is.EqualTo(6));
+        gain.Execute(battle);
+        hit.Execute(battle);
+        Assert.That(enemy.GetCurrentHP(), Is.EqualTo(73));
+    }
+
+    [Test]
+    public void AttackPowerCannotDealNegativeDamageOrChangeSelfDamage()
+    {
+        CreateBattle(out Player player, out Enemy enemy);
+        var down = CreateAttackPowerStatus(false);
+        player.StatusEffects.Apply(down, 0, 9);
+        enemy.AddBlock(3);
+
+        enemy.TakeDamage(5, player);
+        player.TakeDamage(5, player);
+        Assert.That(enemy.GetCurrentHP(), Is.EqualTo(80));
+        Assert.That(enemy.GetBlock(), Is.EqualTo(3));
+        Assert.That(player.GetCurrentHP(), Is.EqualTo(75));
+    }
+
+    [Test]
+    public void AttackPowerHudSwapsItsImportedIconAndShowsTheRemainingAmount()
+    {
+        Player player = CreatePlayer();
+        var up = AssetDatabase.LoadAssetAtPath<StatusEffectData>("Assets/StatusData/AttackPowerUp.asset");
+        var down = AssetDatabase.LoadAssetAtPath<StatusEffectData>("Assets/StatusData/AttackPowerDown.asset");
+        Assert.That(up, Is.Not.Null);
+        Assert.That(down, Is.Not.Null);
+        Assert.That(up.Category, Is.EqualTo(StatusEffectCategory.Buff));
+        Assert.That(down.Category, Is.EqualTo(StatusEffectCategory.Debuff));
+        var upSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Images/UI/StatusIcon/attack-power-up.png");
+        var downSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Images/UI/StatusIcon/attack-power-down.png");
+        GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/UI/CharacterInfoUI.prefab");
+        GameObject instance = Object.Instantiate(prefab);
+        created.Add(instance);
+        StatusEffectsUI ui = instance.GetComponentInChildren<StatusEffectsUI>();
+        ui.Bind(player.StatusEffects);
+        typeof(StatusEffectsUI).GetMethod("OnEnable", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(ui, null);
+
+        player.StatusEffects.Apply(up, 0, 2);
+        var icon = ui.GetComponentInChildren<StatusIconUI>();
+        Assert.That(icon.GetComponent<UnityEngine.UI.Image>().sprite, Is.SameAs(upSprite).And.Not.Null);
+        Assert.That(icon.GetComponentInChildren<TMP_Text>().text, Is.EqualTo("2"));
+
+        player.StatusEffects.Apply(down, 0, 3);
+        icon = ui.GetComponentInChildren<StatusIconUI>();
+        Assert.That(ui.GetComponentsInChildren<StatusIconUI>(), Has.Length.EqualTo(1));
+        Assert.That(icon.GetComponent<UnityEngine.UI.Image>().sprite, Is.SameAs(downSprite).And.Not.Null);
+        Assert.That(icon.GetComponentInChildren<TMP_Text>().text, Is.EqualTo("1"));
+
+        player.StatusEffects.Apply(up, 0, 1);
+        Assert.That(ui.GetComponentInChildren<StatusIconUI>(), Is.Null);
+    }
+
     [TestCase(true)]
     [TestCase(false)]
     public void WardAbsorbsOnlyTheNextIncomingAttackAndPreservesBlock(bool onPlayer)
@@ -446,9 +567,9 @@ public class StatusEffectTests
         yield return new EnterPlayMode();
         yield return SceneManager.LoadSceneAsync("BattleScene");
         yield return null;
-        yield return new WaitForSeconds(0.8f);
         BattleManager manager = Object.FindFirstObjectByType<BattleManager>();
         Assert.That(manager, Is.Not.Null, "BattleScene must finish loading before checking turn order.");
+        yield return WaitForPlayerTurn(manager);
         Player player = manager.GetPlayer();
         Enemy enemy = manager.GetTarget();
         EnemyAttackAction attack = CreateAsset<EnemyAttackAction>();
@@ -464,9 +585,17 @@ public class StatusEffectTests
         int hp = player.GetCurrentHP();
         CardHandController hand = (CardHandController)GetField(manager, "dreamCardHand");
         var observation = new StatusExpiryObservation(manager, player, enemy, hand);
-        manager.EndPlayerTurn();
-        yield return WaitForPlayerTurn(manager);
-        observation.Stop();
+        try
+        {
+            manager.EndPlayerTurn();
+            Assert.That((BattleState)GetField(manager, "currentState"), Is.EqualTo(BattleState.PlayerTurnEnd),
+                "Ending the opening turn must start the turn transition.");
+            yield return WaitForPlayerTurn(manager);
+        }
+        finally
+        {
+            observation.Stop();
+        }
         Assert.That(observation.States, Is.EqualTo(new[] { BattleState.EnemyTurnEnd, BattleState.EnemyTurnEnd }));
         Assert.That(observation.Blocks, Is.EqualTo(new[] { 9, 9 }), "Both one-turn effects must apply during the enemy attack, before the player block reset.");
         Assert.That(observation.CardCounts, Is.EqualTo(new[] { 0, 0 }), "Statuses must expire before drawing the next hand.");
@@ -742,6 +871,14 @@ public class StatusEffectTests
         StatusEffectData data = CreateStatus(StatusEffectType.Thorns);
         SetField(data, "category", StatusEffectCategory.Buff);
         SetField(data, "buffDuration", duration);
+        return data;
+    }
+
+    private StatusEffectData CreateAttackPowerStatus(bool isBuff)
+    {
+        StatusEffectData data = CreateStatus(isBuff ? StatusEffectType.AttackPowerUp : StatusEffectType.AttackPowerDown);
+        SetField(data, "category", isBuff ? StatusEffectCategory.Buff : StatusEffectCategory.Debuff);
+        SetField(data, "buffDuration", BuffDuration.UntilBattleEnd);
         return data;
     }
 

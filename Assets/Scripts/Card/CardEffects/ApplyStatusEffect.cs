@@ -6,7 +6,7 @@ public class ApplyStatusEffect : CardEffect
     [SerializeField] private StatusEffectData status;
     [Tooltip("Duration for timed statuses, or stacks to add for Burn.")]
     [Min(1)] [SerializeField] private int turns = 1;
-    [Tooltip("Magnitude granted when the status is a buff.")]
+    [Tooltip("Magnitude for buffs and permanent attack power changes.")]
     [Min(1)] [SerializeField] private int buffPower = 1;
 
     public override void CollectReferencedStatuses(CardStatusCollector collector)
@@ -23,7 +23,7 @@ public class ApplyStatusEffect : CardEffect
     public override System.Action ActivateContinuous(BattleManager battleManager, ActiveContinuousCard source)
     {
         if (battleManager == null || source == null) return null;
-        if (status != null && (status.Type == StatusEffectType.Burn || status.Category == StatusEffectCategory.Buff))
+        if (status != null && (status.Type == StatusEffectType.Burn || status.Category == StatusEffectCategory.Buff || status.IsAttackPower))
             return base.ActivateContinuous(battleManager, source);
 
         BattleCharacter character = target == CardTarget.Player ? battleManager.GetPlayer() :

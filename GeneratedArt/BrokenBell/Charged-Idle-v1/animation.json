@@ -1,0 +1,27 @@
+{
+  "name": "broken-bell-charged-idle-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1440,
+  "loop": true,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "broken-bell-charged-idle-spritesheet.png",
+  "sourceArt": "../broken-bell-idle-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Crack-Resonance-v1/broken-bell-crack-charge-spritesheet.png",
+    "frameIndex": 35
+  },
+  "motion": "The shell stays still with the whole fissure charged, while the clapper vibrates and the amber light pulses.",
+  "preview": {
+    "file": "broken-bell-charged-idle-preview.gif",
+    "loops": true
+  }
+}

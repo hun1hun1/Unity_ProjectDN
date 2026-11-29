@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: ReturningAxe
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -482585818, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  - {fileID: -1804738823, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  - {fileID: 39069028, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  - {fileID: -1444050316, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  - {fileID: -1667997867, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  - {fileID: -1342784469, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  - {fileID: -1573125098, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  - {fileID: -67224549, guid: 0911b2cec25d8f2429a5e82b0a31cf4c, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.5, y: 0.5}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7021744009490653475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: FoldedPaperSoldier_Attack_1_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: 11400000, guid: a5db9ed4d857493cb09fbd40a2965c93, type: 2}
+  - {fileID: 11400000, guid: 039b5be5a27a4711959032fa36481b7e, type: 2}
+  afterImpact:
+  - {fileID: 11400000, guid: e925a1d69eb44ea4bc5e5d3436939cd0, type: 2}
+  - {fileID: 11400000, guid: 7b41ed0b03694890a76f21621040fa00, type: 2}
+  - {fileID: 3418647401430398744}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95406dc8777b282499c8869b64befe2a, type: 3}
+  m_Name: FoldedPaperSoldier_Attack_1
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: FoldedPaperSoldier_Attack_1
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: -7021744009490653475}
+  replaceIdleAfterAction: 1
+  idleAfterAction: {fileID: 11400000, guid: 02d258e94a5a22043906e0cf0ff8766c, type: 2}
+  damage: 4
+--- !u!114 &3418647401430398744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: 297d7882944db494eb28561a8e11a161, type: 2}
+  waitForCompletion: 1

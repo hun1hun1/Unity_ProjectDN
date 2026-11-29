@@ -65,6 +65,7 @@ public abstract class BattleCharacter : MonoBehaviour
         damage = isAttack && StatusEffects.HasStatus(StatusEffectType.Ward)
             ? 0 : DamageCalculator.Calculate(damage, attacker, this);
         // 방어도가 먼저 피해를 흡수
+        int blockBeforeDamage = block;
         int remainingDamage = damage - block;
 
         if (remainingDamage < 0)
@@ -74,6 +75,9 @@ public abstract class BattleCharacter : MonoBehaviour
 
         if (block < 0)
             block = 0;
+
+        if (currentHP > 0 && block < blockBeforeDamage)
+            GameSfx.Play(block > 0 ? SfxId.BlockImpact : SfxId.BlockBreak);
 
         ApplyDamageToHealth(damage, remainingDamage);
         if (!isAttack) return;

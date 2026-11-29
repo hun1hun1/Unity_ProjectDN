@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4976352404293709329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: aa17df321ba663242a9fc2dcc291b5f9, type: 2}
+  waitForCompletion: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 368ea881b02f05840bdf74604df64df8, type: 3}
+  m_Name: BrokenBell_Block
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: BrokenBell_Block
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: 2930917293855193034}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  followUp: {fileID: 11400000, guid: f52732deb344afb4bb0e34592f1d9ba1, type: 2}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  block: 20
+--- !u!114 &2930917293855193034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: BrokenBell_Block_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -4976352404293709329}
+  - {fileID: 4052317780069696126}
+  afterImpact:
+  - {fileID: 8429098133112729999}
+--- !u!114 &4052317780069696126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 1.02
+--- !u!114 &8429098133112729999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 1.1399999

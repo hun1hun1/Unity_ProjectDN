@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7523734525357570444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.8000001
+--- !u!114 &-1382845513976778735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: 66558b12c9d51d341a2cb5fa1b03186d, type: 2}
+  waitForCompletion: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95406dc8777b282499c8869b64befe2a, type: 3}
+  m_Name: Lizard_Attack_2
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: Lizard_Attack_2
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: 618416443689579896}
+  damage: 14
+--- !u!114 &618416443689579896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: Lizard_Attack_2_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -1382845513976778735}
+  - {fileID: 9153567864970210008}
+  afterImpact:
+  - {fileID: -7523734525357570444}
+--- !u!114 &9153567864970210008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.4

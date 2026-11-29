@@ -8,6 +8,8 @@ public class EnemyCompositeAction : EnemyAction
 {
     [Tooltip("Executed in order as ONE enemy turn. Null entries are skipped; nested composites are allowed without cycles.")]
     [SerializeField] private EnemyAction[] actions = Array.Empty<EnemyAction>();
+    [SerializeField] private bool showHitBreakdown;
+    internal bool ShowHitBreakdown => showHitBreakdown;
 
     internal override void Validate(HashSet<EnemyAction> visiting)
     {

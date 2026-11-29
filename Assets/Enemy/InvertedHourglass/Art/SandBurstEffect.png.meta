@@ -1,0 +1,1307 @@
+fileFormatVersion: 2
+guid: dc7c26c5118d8b942a000ca0e03a5a44
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1943485288823770854
+    second: SandBurstEffect_0
+  - first:
+      213: 3476967392070830014
+    second: SandBurstEffect_1
+  - first:
+      213: -3427314883208031950
+    second: SandBurstEffect_2
+  - first:
+      213: -8506795282386034130
+    second: SandBurstEffect_3
+  - first:
+      213: 943761447043544059
+    second: SandBurstEffect_4
+  - first:
+      213: -7003591287687048394
+    second: SandBurstEffect_5
+  - first:
+      213: -7263231181099385899
+    second: SandBurstEffect_6
+  - first:
+      213: 2092385170425228020
+    second: SandBurstEffect_7
+  - first:
+      213: 3733158741188810302
+    second: SandBurstEffect_8
+  - first:
+      213: -5012670542808854302
+    second: SandBurstEffect_9
+  - first:
+      213: 3878692664739401383
+    second: SandBurstEffect_10
+  - first:
+      213: 2094586158281730886
+    second: SandBurstEffect_11
+  - first:
+      213: 2206887755817425599
+    second: SandBurstEffect_12
+  - first:
+      213: -8774023243010983384
+    second: SandBurstEffect_13
+  - first:
+      213: -4925918960601750188
+    second: SandBurstEffect_14
+  - first:
+      213: 3596593808947178242
+    second: SandBurstEffect_15
+  - first:
+      213: 66708988832834218
+    second: SandBurstEffect_16
+  - first:
+      213: 1906416047849006540
+    second: SandBurstEffect_17
+  - first:
+      213: -5082964649965791831
+    second: SandBurstEffect_18
+  - first:
+      213: -8186337482981658986
+    second: SandBurstEffect_19
+  - first:
+      213: 7598733227052533072
+    second: SandBurstEffect_20
+  - first:
+      213: 5650051836321105206
+    second: SandBurstEffect_21
+  - first:
+      213: 8851621747642562423
+    second: SandBurstEffect_22
+  - first:
+      213: 4213091681491108304
+    second: SandBurstEffect_23
+  - first:
+      213: -5200478459176095149
+    second: SandBurstEffect_24
+  - first:
+      213: 2482268033212050031
+    second: SandBurstEffect_25
+  - first:
+      213: 7150453077476182087
+    second: SandBurstEffect_26
+  - first:
+      213: -4769680148185523096
+    second: SandBurstEffect_27
+  - first:
+      213: -2780879310549299664
+    second: SandBurstEffect_28
+  - first:
+      213: 7187352955979239891
+    second: SandBurstEffect_29
+  - first:
+      213: -6272432419606090085
+    second: SandBurstEffect_30
+  - first:
+      213: 1268656338077044573
+    second: SandBurstEffect_31
+  - first:
+      213: 2882198226436253169
+    second: SandBurstEffect_32
+  - first:
+      213: 5237616231839304604
+    second: SandBurstEffect_33
+  - first:
+      213: -5523714512033440130
+    second: SandBurstEffect_34
+  - first:
+      213: 2984193207956817255
+    second: SandBurstEffect_35
+  - first:
+      213: 6291549984518787309
+    second: SandBurstEffect_36
+  - first:
+      213: -7391369179937843165
+    second: SandBurstEffect_37
+  - first:
+      213: 3529822540387545797
+    second: SandBurstEffect_38
+  - first:
+      213: 3208427500305646391
+    second: SandBurstEffect_39
+  - first:
+      213: -8342864157898690197
+    second: SandBurstEffect_40
+  - first:
+      213: -544656368368340874
+    second: SandBurstEffect_41
+  - first:
+      213: -6960359680461193682
+    second: SandBurstEffect_42
+  - first:
+      213: -2516329121634454525
+    second: SandBurstEffect_43
+  - first:
+      213: -5006978242960151630
+    second: SandBurstEffect_44
+  - first:
+      213: 8914211022412953580
+    second: SandBurstEffect_45
+  - first:
+      213: 9012001454682853487
+    second: SandBurstEffect_46
+  - first:
+      213: -4945376808359130927
+    second: SandBurstEffect_47
+  - first:
+      213: 5562555134739639649
+    second: SandBurstEffect_48
+  - first:
+      213: 3571719055055705674
+    second: SandBurstEffect_49
+  - first:
+      213: 6174947902120394269
+    second: SandBurstEffect_50
+  - first:
+      213: 4913898755687991119
+    second: SandBurstEffect_51
+  - first:
+      213: 6081134387746672801
+    second: SandBurstEffect_52
+  - first:
+      213: -7917394678538632979
+    second: SandBurstEffect_53
+  - first:
+      213: 4667846469982256859
+    second: SandBurstEffect_54
+  - first:
+      213: 4609855568588833615
+    second: SandBurstEffect_55
+  - first:
+      213: -8933753120420598876
+    second: SandBurstEffect_56
+  - first:
+      213: 8346698904937295137
+    second: SandBurstEffect_57
+  - first:
+      213: 1106557530559318340
+    second: SandBurstEffect_58
+  - first:
+      213: 7655699876887203333
+    second: SandBurstEffect_59
+  - first:
+      213: -1481651363868761010
+    second: SandBurstEffect_60
+  - first:
+      213: 5281499225776482130
+    second: SandBurstEffect_61
+  - first:
+      213: -3395753336603084578
+    second: SandBurstEffect_62
+  - first:
+      213: -72386343704509135
+    second: SandBurstEffect_63
+  - first:
+      213: -3213539702809957113
+    second: SandBurstEffect_64
+  - first:
+      213: 4022572085001845749
+    second: SandBurstEffect_65
+  - first:
+      213: 7450623317806872446
+    second: SandBurstEffect_66
+  - first:
+      213: -8543054007002667890
+    second: SandBurstEffect_67
+  - first:
+      213: 3664776661822598791
+    second: SandBurstEffect_68
+  - first:
+      213: 4892649061611580274
+    second: SandBurstEffect_69
+  - first:
+      213: 3646079646383322890
+    second: SandBurstEffect_70
+  - first:
+      213: -8462434256486946431
+    second: SandBurstEffect_71
+  - first:
+      213: 2470262714152846992
+    second: SandBurstEffect_72
+  - first:
+      213: 7032142531268865649
+    second: SandBurstEffect_73
+  - first:
+      213: -1458080841857688610
+    second: SandBurstEffect_74
+  - first:
+      213: -7608094929543552567
+    second: SandBurstEffect_75
+  - first:
+      213: -8449481260367440529
+    second: SandBurstEffect_76
+  - first:
+      213: -9137669535199000457
+    second: SandBurstEffect_77
+  - first:
+      213: 3476378545975197363
+    second: SandBurstEffect_78
+  - first:
+      213: -1772646837892415905
+    second: SandBurstEffect_79
+  - first:
+      213: 2050005887394654844
+    second: SandBurstEffect_80
+  - first:
+      213: -8843078981613227303
+    second: SandBurstEffect_81
+  - first:
+      213: 8069180667811532754
+    second: SandBurstEffect_82
+  - first:
+      213: 1447076198229810272
+    second: SandBurstEffect_83
+  - first:
+      213: 6252482539434912680
+    second: SandBurstEffect_84
+  - first:
+      213: -8939489188868637894
+    second: SandBurstEffect_85
+  - first:
+      213: 2353552988202377441
+    second: SandBurstEffect_86
+  - first:
+      213: -4915519396212687637
+    second: SandBurstEffect_87
+  - first:
+      213: 2670012422243982254
+    second: SandBurstEffect_88
+  - first:
+      213: 3163214540981491883
+    second: SandBurstEffect_89
+  - first:
+      213: -356882232626443077
+    second: SandBurstEffect_90
+  - first:
+      213: -2168999958570313651
+    second: SandBurstEffect_91
+  - first:
+      213: -2038103811113056090
+    second: SandBurstEffect_92
+  - first:
+      213: -4061766400570032248
+    second: SandBurstEffect_93
+  - first:
+      213: 7031746184499226944
+    second: SandBurstEffect_94
+  - first:
+      213: 3505150638268688845
+    second: SandBurstEffect_95
+  - first:
+      213: 888820109832798749
+    second: SandBurstEffect_96
+  - first:
+      213: -7468760728784485766
+    second: SandBurstEffect_97
+  - first:
+      213: 548238644431670769
+    second: SandBurstEffect_98
+  - first:
+      213: -5336076868558151201
+    second: SandBurstEffect_99
+  - first:
+      213: -2142092289031710766
+    second: SandBurstEffect_100
+  - first:
+      213: 6019419219294801553
+    second: SandBurstEffect_101
+  - first:
+      213: 5747347695401913732
+    second: SandBurstEffect_102
+  - first:
+      213: -4342244178429830437
+    second: SandBurstEffect_103
+  - first:
+      213: 8078645514240098204
+    second: SandBurstEffect_104
+  - first:
+      213: 622020772753235670
+    second: SandBurstEffect_105
+  - first:
+      213: 5494977333489802036
+    second: SandBurstEffect_106
+  - first:
+      213: 6829886786926491289
+    second: SandBurstEffect_107
+  - first:
+      213: 5338022741718269241
+    second: SandBurstEffect_108
+  - first:
+      213: -3454789008946805706
+    second: SandBurstEffect_109
+  - first:
+      213: 6618273245170541000
+    second: SandBurstEffect_110
+  - first:
+      213: 4227953466301531269
+    second: SandBurstEffect_111
+  - first:
+      213: 1380692691241937335
+    second: SandBurstEffect_112
+  - first:
+      213: -4770586870207128439
+    second: SandBurstEffect_113
+  - first:
+      213: -2718379937806377052
+    second: SandBurstEffect_114
+  - first:
+      213: 8226865661117049804
+    second: SandBurstEffect_115
+  - first:
+      213: -303716927878340400
+    second: SandBurstEffect_116
+  - first:
+      213: -1400109963963270452
+    second: SandBurstEffect_117
+  - first:
+      213: -6350348144720233340
+    second: SandBurstEffect_118
+  - first:
+      213: -148095071588127994
+    second: SandBurstEffect_119
+  - first:
+      213: -5007515092509286900
+    second: SandBurstEffect_120
+  - first:
+      213: -1927109949985337455
+    second: SandBurstEffect_121
+  - first:
+      213: 7106162580557480036
+    second: SandBurstEffect_122
+  - first:
+      213: -1231021186672916752
+    second: SandBurstEffect_123
+  - first:
+      213: -4479303027920586387
+    second: SandBurstEffect_124
+  - first:
+      213: -3519374365622004217
+    second: SandBurstEffect_125
+  - first:
+      213: -5395509640509519421
+    second: SandBurstEffect_126
+  - first:
+      213: -1222683225524979648
+    second: SandBurstEffect_127
+  - first:
+      213: 8490076172431255874
+    second: SandBurstEffect_128
+  - first:
+      213: -5742222645155503564
+    second: SandBurstEffect_129
+  - first:
+      213: -2865965245933677080
+    second: SandBurstEffect_130
+  - first:
+      213: -5734604854919522256
+    second: SandBurstEffect_131
+  - first:
+      213: -1701988266337726373
+    second: SandBurstEffect_132
+  - first:
+      213: -3671742869243510568
+    second: SandBurstEffect_133
+  - first:
+      213: 3079333945013159906
+    second: SandBurstEffect_134
+  - first:
+      213: 1283374275326395336
+    second: SandBurstEffect_135
+  - first:
+      213: 8027022876340182513
+    second: SandBurstEffect_136
+  - first:
+      213: -8832548341893763559
+    second: SandBurstEffect_137
+  - first:
+      213: 3596032605467900436
+    second: SandBurstEffect_138
+  - first:
+      213: 1140777926767434586
+    second: SandBurstEffect_139
+  - first:
+      213: -800480363304123775
+    second: SandBurstEffect_140
+  - first:
+      213: 2351625735944398756
+    second: SandBurstEffect_141
+  - first:
+      213: -142043655212536810
+    second: SandBurstEffect_142
+  - first:
+      213: 8301116721908528102
+    second: SandBurstEffect_143
+  - first:
+      213: -9039980496972970028
+    second: SandBurstEffect_144
+  - first:
+      213: -6462358019585400222
+    second: SandBurstEffect_145
+  - first:
+      213: -1142759497222182751
+    second: SandBurstEffect_146
+  - first:
+      213: 8615393622401328742
+    second: SandBurstEffect_147
+  - first:
+      213: 5631238328620437425
+    second: SandBurstEffect_148
+  - first:
+      213: 3734799994658343015
+    second: SandBurstEffect_149
+  - first:
+      213: 8000454343543596731
+    second: SandBurstEffect_150
+  - first:
+      213: 145186945274691423
+    second: SandBurstEffect_151
+  - first:
+      213: 8693034498345579564
+    second: SandBurstEffect_152
+  - first:
+      213: 1441897786063782030
+    second: SandBurstEffect_153
+  - first:
+      213: -3465444112931559367
+    second: SandBurstEffect_154
+  - first:
+      213: -5223641619505762037
+    second: SandBurstEffect_155
+  - first:
+      213: 4317706592557033041
+    second: SandBurstEffect_156
+  - first:
+      213: -922753239804570445
+    second: SandBurstEffect_157
+  - first:
+      213: 2838802017324635218
+    second: SandBurstEffect_158
+  - first:
+      213: 2009029090717821568
+    second: SandBurstEffect_159
+  - first:
+      213: -7523250215876000538
+    second: SandBurstEffect_160
+  - first:
+      213: 8022546745979365051
+    second: SandBurstEffect_161
+  - first:
+      213: -3517347136744787206
+    second: SandBurstEffect_162
+  - first:
+      213: -9157892753754857125
+    second: SandBurstEffect_163
+  - first:
+      213: 1385410498921871693
+    second: SandBurstEffect_164
+  - first:
+      213: -3290290940374895328
+    second: SandBurstEffect_165
+  - first:
+      213: 1690579026712442336
+    second: SandBurstEffect_166
+  - first:
+      213: 7142308283624054389
+    second: SandBurstEffect_167
+  - first:
+      213: -98155390709297563
+    second: SandBurstEffect_168
+  - first:
+      213: 4055592708880860752
+    second: SandBurstEffect_169
+  - first:
+      213: -8319127602892158128
+    second: SandBurstEffect_170
+  - first:
+      213: 7923434583954876486
+    second: SandBurstEffect_171
+  - first:
+      213: 2963852441462350044
+    second: SandBurstEffect_172
+  - first:
+      213: 5494705041146695164
+    second: SandBurstEffect_173
+  - first:
+      213: 738483183772899174
+    second: SandBurstEffect_174
+  - first:
+      213: 3432098878801126344
+    second: SandBurstEffect_175
+  - first:
+      213: -7868270833103577181
+    second: SandBurstEffect_176
+  - first:
+      213: 4163523803260182456
+    second: SandBurstEffect_177
+  - first:
+      213: -3782733592265177091
+    second: SandBurstEffect_178
+  - first:
+      213: 2837399882682923841
+    second: SandBurstEffect_179
+  - first:
+      213: -6429955556815048549
+    second: SandBurstEffect_180
+  - first:
+      213: 4489455806161098946
+    second: SandBurstEffect_181
+  - first:
+      213: -4459055906653225316
+    second: SandBurstEffect_182
+  - first:
+      213: -277891699095488235
+    second: SandBurstEffect_183
+  - first:
+      213: -2674114128463474507
+    second: SandBurstEffect_184
+  - first:
+      213: -6557096657287108858
+    second: SandBurstEffect_185
+  - first:
+      213: 8669076291101901148
+    second: SandBurstEffect_186
+  - first:
+      213: 6526956088787678059
+    second: SandBurstEffect_187
+  - first:
+      213: -3998546277051565004
+    second: SandBurstEffect_188
+  - first:
+      213: 5979513136950702410
+    second: SandBurstEffect_189
+  - first:
+      213: -1124260066424922599
+    second: SandBurstEffect_190
+  - first:
+      213: 5783596731871740869
+    second: SandBurstEffect_191
+  - first:
+      213: -3466723346775055797
+    second: SandBurstEffect_192
+  - first:
+      213: 3196916838046726587
+    second: SandBurstEffect_193
+  - first:
+      213: -7323086279791608088
+    second: SandBurstEffect_194
+  - first:
+      213: -6974460766463957821
+    second: SandBurstEffect_195
+  - first:
+      213: -3663958639317464799
+    second: SandBurstEffect_196
+  - first:
+      213: 8013318265903977808
+    second: SandBurstEffect_197
+  - first:
+      213: -4601296258166995053
+    second: SandBurstEffect_198
+  - first:
+      213: 650339478090110344
+    second: SandBurstEffect_199
+  - first:
+      213: -215416844553266792
+    second: SandBurstEffect_200
+  - first:
+      213: -8858397239423096096
+    second: SandBurstEffect_201
+  - first:
+      213: -6165694207555289879
+    second: SandBurstEffect_202
+  - first:
+      213: 4092735936415163724
+    second: SandBurstEffect_203
+  - first:
+      213: -7787437310213334111
+    second: SandBurstEffect_204
+  - first:
+      213: 6320530364970716847
+    second: SandBurstEffect_205
+  - first:
+      213: 3146570254742573090
+    second: SandBurstEffect_206
+  - first:
+      213: 1056697788764195812
+    second: SandBurstEffect_207
+  - first:
+      213: -2999044427667313299
+    second: SandBurstEffect_208
+  - first:
+      213: 5335615135993851763
+    second: SandBurstEffect_209
+  - first:
+      213: 1231634826027875137
+    second: SandBurstEffect_210
+  - first:
+      213: 3161582219817907312
+    second: SandBurstEffect_211
+  - first:
+      213: 9009017422294478800
+    second: SandBurstEffect_212
+  - first:
+      213: -3767895295066863982
+    second: SandBurstEffect_213
+  - first:
+      213: -2530415485798120175
+    second: SandBurstEffect_214
+  - first:
+      213: 8350373054758382613
+    second: SandBurstEffect_215
+  - first:
+      213: -6763555883193050867
+    second: SandBurstEffect_216
+  - first:
+      213: 5540378809688476837
+    second: SandBurstEffect_217
+  - first:
+      213: -6414785713315776611
+    second: SandBurstEffect_218
+  - first:
+      213: -8319685362540824171
+    second: SandBurstEffect_219
+  - first:
+      213: -1905877068494493318
+    second: SandBurstEffect_220
+  - first:
+      213: 6645269841701497496
+    second: SandBurstEffect_221
+  - first:
+      213: -3444632451013573195
+    second: SandBurstEffect_222
+  - first:
+      213: -3473831729243595781
+    second: SandBurstEffect_223
+  - first:
+      213: 9178275514835340110
+    second: SandBurstEffect_224
+  - first:
+      213: 6643550895359801790
+    second: SandBurstEffect_225
+  - first:
+      213: 5821793133644008215
+    second: SandBurstEffect_226
+  - first:
+      213: 4099224870671649151
+    second: SandBurstEffect_227
+  - first:
+      213: 3039421607160877024
+    second: SandBurstEffect_228
+  - first:
+      213: -7477152508512064087
+    second: SandBurstEffect_229
+  - first:
+      213: -313572004503184611
+    second: SandBurstEffect_230
+  - first:
+      213: -5097835442326564956
+    second: SandBurstEffect_231
+  - first:
+      213: 2591815188320213458
+    second: SandBurstEffect_232
+  - first:
+      213: 1228303580471888714
+    second: SandBurstEffect_233
+  - first:
+      213: -3796610823016553470
+    second: SandBurstEffect_234
+  - first:
+      213: -529818930160356372
+    second: SandBurstEffect_235
+  - first:
+      213: -1915338566748673139
+    second: SandBurstEffect_236
+  - first:
+      213: 1856214916013221620
+    second: SandBurstEffect_237
+  - first:
+      213: 5739471818413199567
+    second: SandBurstEffect_238
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SandBurstEffect_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2432
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9373650be567de14584e5835b1a7a90b
+      internalID: 1259884969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_001
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2432
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ef09ae50bb02b47855de8552805190
+      internalID: 934943273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_002
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2432
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc68370b120be6348beed2a54ebea693
+      internalID: 626627582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_003
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 2432
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f8ee2e679056ee45a3c0efcdeb47b63
+      internalID: -406733938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1824
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39a141579bc2d947be33187a15b5b7f
+      internalID: 1137708439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_005
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1824
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9452985a1fbc8774bb9e7c26cb3ae95a
+      internalID: 882495551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_006
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1824
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 006d5fb9ed54cfa43a30e10bd6a62f5d
+      internalID: -41292468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_007
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1824
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ca9630a6ad9024e8b20172ccbfc468
+      internalID: -1780662481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1216
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de8d4c337097de94eb2408a5c8e700cf
+      internalID: 421923940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_009
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1216
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6baeba2275e040f49af719aa8448f0c3
+      internalID: 1844392708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_010
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1216
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a29d1b9c8177c114b8212ee26c5bc1f4
+      internalID: -1945822621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_011
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1216
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b2ea606fea5116439f409ca0b431f04
+      internalID: -210506837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 608
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb15cf9b8fc3ae4cac9271a3e616c05
+      internalID: -248263643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_013
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 608
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a1643e1fb403224caf2d8a3c830ff81
+      internalID: 1166945594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_014
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 608
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdd11d481d973c54385632e89c79024e
+      internalID: -312225908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_015
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 608
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1d4eedb6688f2498880eba2cc65a0f
+      internalID: 837277091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d839aa03b8fa85429be29447bcd9361
+      internalID: 667905000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_017
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 690c0e7d2dcda4246ba9d2f34daed0d9
+      internalID: 1379525046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_018
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc0afe61289ef3d49bb732a792133450
+      internalID: -765208819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandBurstEffect_019
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 960
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0.029605264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9534e3195e0874f8dda0796567368b
+      internalID: -1776853048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a843106d40fc0894988064c9acc5d8e2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SandBurstEffect_000: 1259884969
+      SandBurstEffect_001: 934943273
+      SandBurstEffect_002: 626627582
+      SandBurstEffect_003: -406733938
+      SandBurstEffect_004: 1137708439
+      SandBurstEffect_005: 882495551
+      SandBurstEffect_006: -41292468
+      SandBurstEffect_007: -1780662481
+      SandBurstEffect_008: 421923940
+      SandBurstEffect_009: 1844392708
+      SandBurstEffect_010: -1945822621
+      SandBurstEffect_011: -210506837
+      SandBurstEffect_012: -248263643
+      SandBurstEffect_013: 1166945594
+      SandBurstEffect_014: -312225908
+      SandBurstEffect_015: 837277091
+      SandBurstEffect_016: 667905000
+      SandBurstEffect_017: 1379525046
+      SandBurstEffect_018: -765208819
+      SandBurstEffect_019: -1776853048
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

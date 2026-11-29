@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: AttackStanceTransition
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -482368577, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: 1052425801, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: 1080571799, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: 575665716, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -1475019972, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -1127907930, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -413563642, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -504675809, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -127491899, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -1407152107, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: 293267246, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -1084410758, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -1067356223, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -643984719, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -2139576985, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  - {fileID: -1940044062, guid: 147d0968e0797094e8a4dba2c8ff68f8, type: 3}
+  frameDuration: 0.05
+  groundPivot: {x: 0.5, y: 0.0625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

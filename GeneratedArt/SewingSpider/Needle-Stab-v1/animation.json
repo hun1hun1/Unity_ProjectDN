@@ -1,0 +1,31 @@
+{
+  "name": "sewing-spider-needle-stab-v1",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 1200,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "spriteSheet": "sewing-spider-needle-stab-spritesheet.png",
+  "sourceArt": "../sewing-spider-idle-spritesheet.png",
+  "motion": "Raises both front hinged needles, thrusts them together toward screen left, recoils, and returns to the idle pose.",
+  "impactFrameIndex": 8,
+  "impactTimeMs": 400,
+  "impactDescription": "Both front needle tips reach the target together.",
+  "preview": {
+    "file": "sewing-spider-needle-stab-preview.gif",
+    "loops": true,
+    "endHoldMs": 500,
+    "note": "The preview adds the approach, opponent recoil, and contact glints."
+  }
+}

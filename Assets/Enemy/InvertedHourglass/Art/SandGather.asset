@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: SandGather
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -319253123, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -735574045, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -488928087, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 24150611, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -597351505, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1716721213, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 1702470492, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 1077365917, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -42369820, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -300379940, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -2058689301, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1303544742, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1081907906, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 1720646975, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 1171217253, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -115393259, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 1086840216, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1226406099, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 331692329, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -553037872, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1516199950, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -928485521, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1811524304, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 55656998, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 143139618, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 1410513317, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1150922861, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -672368153, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1335915208, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 873155168, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 109871861, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -95194152, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -1387823682, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -846519432, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: -647263906, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  - {fileID: 1111644128, guid: 25c015e3a4bfbf34dab12a16c0d13d1d, type: 3}
+  frameDuration: 0.07
+  groundPivot: {x: 0.5, y: 0.0625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

@@ -1,0 +1,49 @@
+{
+  "name": "locked-gatekeeper-open-gust-attack-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-open-gust-attack-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Open-Suction-Idle-v2/locked-gatekeeper-open-suction-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "endPose": "wide-open-suction-idle",
+  "motion": "The wide-open gate draws in air and dust, blasts a gust to the left, recoils, and resumes its suction idle.",
+  "cues": {
+    "intakeTightens": { "frameIndex": 5, "timeMs": 300 },
+    "gustReleased": { "frameIndex": 10, "timeMs": 600 },
+    "suctionResumes": { "frameIndex": 22, "timeMs": 1320 },
+    "idleMatched": { "frameIndex": 33, "timeMs": 1980 }
+  },
+  "gustEffect": {
+    "spriteSheet": "locked-gatekeeper-open-gust-attack-fx-spritesheet.png",
+    "frameWidth": 1024,
+    "frameHeight": 608,
+    "columns": 4,
+    "rows": 5,
+    "frameCount": 20,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 10,
+    "lastBodyFrameIndex": 29,
+    "offsetFromBodyTopLeftPx": [-530, 126],
+    "pivotNormalized": [0.892578125, 0.023026315789473683],
+    "layer": "inFrontOfBody"
+  },
+  "preview": {
+    "file": "locked-gatekeeper-open-gust-attack-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

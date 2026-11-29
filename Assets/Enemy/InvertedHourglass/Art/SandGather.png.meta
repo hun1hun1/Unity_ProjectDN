@@ -1,0 +1,1249 @@
+fileFormatVersion: 2
+guid: 25c015e3a4bfbf34dab12a16c0d13d1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3029923226350269401
+    second: SandGather_0
+  - first:
+      213: 2939813587656285694
+    second: SandGather_1
+  - first:
+      213: 4918797371080905364
+    second: SandGather_2
+  - first:
+      213: -4657212476785686035
+    second: SandGather_3
+  - first:
+      213: 7906424564562848015
+    second: SandGather_4
+  - first:
+      213: -3832925229351736810
+    second: SandGather_5
+  - first:
+      213: -2307787826858310918
+    second: SandGather_6
+  - first:
+      213: -2506648763837147000
+    second: SandGather_7
+  - first:
+      213: -6269393105005322041
+    second: SandGather_8
+  - first:
+      213: 6937555345749307489
+    second: SandGather_9
+  - first:
+      213: 5487103613131004570
+    second: SandGather_10
+  - first:
+      213: 6384895853902921138
+    second: SandGather_11
+  - first:
+      213: -6059267702663031710
+    second: SandGather_12
+  - first:
+      213: -6151196062890477634
+    second: SandGather_13
+  - first:
+      213: 8025428624294267053
+    second: SandGather_14
+  - first:
+      213: -5161790454915723098
+    second: SandGather_15
+  - first:
+      213: 7150437909507230498
+    second: SandGather_16
+  - first:
+      213: 506477200082544086
+    second: SandGather_17
+  - first:
+      213: -738331699181297132
+    second: SandGather_18
+  - first:
+      213: -3147626962047437075
+    second: SandGather_19
+  - first:
+      213: 2703515858873882223
+    second: SandGather_20
+  - first:
+      213: 2298108779594880223
+    second: SandGather_21
+  - first:
+      213: -8426350188898200174
+    second: SandGather_22
+  - first:
+      213: 4315249433766685129
+    second: SandGather_23
+  - first:
+      213: 3978932879389366772
+    second: SandGather_24
+  - first:
+      213: -7030082781606465348
+    second: SandGather_25
+  - first:
+      213: -5652105952810442864
+    second: SandGather_26
+  - first:
+      213: 9109943564612488751
+    second: SandGather_27
+  - first:
+      213: -8240358182932877140
+    second: SandGather_28
+  - first:
+      213: -8366364381666171046
+    second: SandGather_29
+  - first:
+      213: 3247306068171912652
+    second: SandGather_30
+  - first:
+      213: -5985353535746190493
+    second: SandGather_31
+  - first:
+      213: 6292486337426535530
+    second: SandGather_32
+  - first:
+      213: 5116347324462999820
+    second: SandGather_33
+  - first:
+      213: -7874567098074274262
+    second: SandGather_34
+  - first:
+      213: 2147818953086288138
+    second: SandGather_35
+  - first:
+      213: -3643370298694926731
+    second: SandGather_36
+  - first:
+      213: 1201495635481036217
+    second: SandGather_37
+  - first:
+      213: -111444270603039074
+    second: SandGather_38
+  - first:
+      213: -2010987883966671457
+    second: SandGather_39
+  - first:
+      213: -4070599265287927850
+    second: SandGather_40
+  - first:
+      213: 7071663167113425929
+    second: SandGather_41
+  - first:
+      213: 6770513501213052740
+    second: SandGather_42
+  - first:
+      213: 1281208159842671149
+    second: SandGather_43
+  - first:
+      213: 6637649832560497731
+    second: SandGather_44
+  - first:
+      213: 5606650088184185262
+    second: SandGather_45
+  - first:
+      213: 7443780335051332578
+    second: SandGather_46
+  - first:
+      213: -8691025089961910247
+    second: SandGather_47
+  - first:
+      213: 8619483643133148163
+    second: SandGather_48
+  - first:
+      213: -2509316051336097437
+    second: SandGather_49
+  - first:
+      213: -1283743158591262261
+    second: SandGather_50
+  - first:
+      213: 6509007069774781905
+    second: SandGather_51
+  - first:
+      213: -8648054015407741717
+    second: SandGather_52
+  - first:
+      213: 8941160252437472959
+    second: SandGather_53
+  - first:
+      213: -6628935990679602598
+    second: SandGather_54
+  - first:
+      213: 141146850952749499
+    second: SandGather_55
+  - first:
+      213: -4303120879446641146
+    second: SandGather_56
+  - first:
+      213: 4363905079548004586
+    second: SandGather_57
+  - first:
+      213: 3738051822088021392
+    second: SandGather_58
+  - first:
+      213: -4036517780551167176
+    second: SandGather_59
+  - first:
+      213: 1917597487944465477
+    second: SandGather_60
+  - first:
+      213: 4770620200245492076
+    second: SandGather_61
+  - first:
+      213: -5781924220733116958
+    second: SandGather_62
+  - first:
+      213: 5124686175079135144
+    second: SandGather_63
+  - first:
+      213: -6663659689107342824
+    second: SandGather_64
+  - first:
+      213: -2659529942963928759
+    second: SandGather_65
+  - first:
+      213: 3864271294049784950
+    second: SandGather_66
+  - first:
+      213: 1952018491373233453
+    second: SandGather_67
+  - first:
+      213: 2807858478073045104
+    second: SandGather_68
+  - first:
+      213: -2744131164915333560
+    second: SandGather_69
+  - first:
+      213: -1241285792097148256
+    second: SandGather_70
+  - first:
+      213: 463586002026019959
+    second: SandGather_71
+  - first:
+      213: -1300537456170291426
+    second: SandGather_72
+  - first:
+      213: -3681941663450943225
+    second: SandGather_73
+  - first:
+      213: 5620770603977916380
+    second: SandGather_74
+  - first:
+      213: 571304797498752697
+    second: SandGather_75
+  - first:
+      213: -5435314852671750372
+    second: SandGather_76
+  - first:
+      213: 4293139623808371289
+    second: SandGather_77
+  - first:
+      213: 6275385997509930410
+    second: SandGather_78
+  - first:
+      213: -4794891075393030437
+    second: SandGather_79
+  - first:
+      213: -648397604671390506
+    second: SandGather_80
+  - first:
+      213: -4098894748371213041
+    second: SandGather_81
+  - first:
+      213: -2261842571239444496
+    second: SandGather_82
+  - first:
+      213: -913809596932720948
+    second: SandGather_83
+  - first:
+      213: -3180657542179078188
+    second: SandGather_84
+  - first:
+      213: 7745346064623803076
+    second: SandGather_85
+  - first:
+      213: 6973624081415989832
+    second: SandGather_86
+  - first:
+      213: 7940072638823575245
+    second: SandGather_87
+  - first:
+      213: -5761139621970364559
+    second: SandGather_88
+  - first:
+      213: 7201432301044121045
+    second: SandGather_89
+  - first:
+      213: -5802074287151729828
+    second: SandGather_90
+  - first:
+      213: 7132811753236404283
+    second: SandGather_91
+  - first:
+      213: 7272280089795322397
+    second: SandGather_92
+  - first:
+      213: 6569279398976734728
+    second: SandGather_93
+  - first:
+      213: 2739193429236219487
+    second: SandGather_94
+  - first:
+      213: 2259809783035279543
+    second: SandGather_95
+  - first:
+      213: 4130005291425715970
+    second: SandGather_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SandGather_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9331835b5790954190aa55dfe4d07da
+      internalID: -319253123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_001
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1933f7486b032e41a6ad68b45a8d7fa
+      internalID: -735574045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_002
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7071505fbbbb69847b16c6b0249b48ae
+      internalID: -488928087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_003
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2af5349603d7c4b93397e42ab8768b
+      internalID: 24150611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_004
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 003ce3807b995f54085826770eb0a30b
+      internalID: -597351505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_005
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262adf9179aa7ca42b2163e4c3ab29cb
+      internalID: -1716721213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 898826acfe90db3438ead98741cfe977
+      internalID: 1702470492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_007
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2a142e923551a740a8b6b1cd2ff03d2
+      internalID: 1077365917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8525f488c459b498072a0299534882
+      internalID: -42369820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_009
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8826c00bc80e34f4eaf8bcb3ea805a78
+      internalID: -300379940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_010
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3216aa2e0a8c02147963bbdf75574ed5
+      internalID: -2058689301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_011
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89eed8f57f28754983581df1972716c
+      internalID: -1303544742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa0ce9beefa5ccc4e94135574b1a7960
+      internalID: -1081907906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_013
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8606b104762abd49b38fa4e5f6bbe8e
+      internalID: 1720646975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_014
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0aff166f49511d40a757e8242af75ad
+      internalID: 1171217253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_015
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90002c85502e41446be27990bd90d2e2
+      internalID: -115393259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_016
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5345146bb5f7c104493301566e26d670
+      internalID: 1086840216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_017
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88291afcdacce9442b2d7b1babdcd0ae
+      internalID: -1226406099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7633586d8f37f3409337012b7a37e4c
+      internalID: 331692329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_019
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431b729cd5d638b44b6f8f32d0b6760a
+      internalID: -553037872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7786da89aa3b5e4da8a851aeee263bc
+      internalID: -1516199950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_021
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 243cbb6601514e84dbdf0e08c9086d00
+      internalID: -928485521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_022
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cecf555a6235ce2438f4c848dea4e9cb
+      internalID: -1811524304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_023
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b25414cc2406964896da4bb8da2b667
+      internalID: 55656998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2895c30a5166c1d4791b8d8c66564961
+      internalID: 143139618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_025
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02bf53ff3b1f8cd4588ee620fe8ec755
+      internalID: 1410513317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_026
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 101dd050b1bcbf0489f40eecdd84ac8f
+      internalID: -1150922861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_027
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2f87e71833bdbb45a6b5ec551b24b5b
+      internalID: -672368153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_028
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970224293ee58394b9abd2819a6c826c
+      internalID: -1335915208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_029
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b92fce64fb76b542845f5393bd303aa
+      internalID: 873155168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994d71ec56afd47438fbd8dd2bb69ac0
+      internalID: 109871861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_031
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6760dbba9dc543940ae0127e746b8553
+      internalID: -95194152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_032
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400203850516473409f388fba0cb38df
+      internalID: -1387823682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_033
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 075b9819fd1e15145b0a1cef6e8fc309
+      internalID: -846519432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_034
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef9d7b5d9d4c4741acdc965792aae9e
+      internalID: -647263906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SandGather_035
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88c68d7c7d3ce04488e91bd7f9887a70
+      internalID: 1111644128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 485563922ec730d4f863a29e11fbc0b7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SandGather_000: -319253123
+      SandGather_001: -735574045
+      SandGather_002: -488928087
+      SandGather_003: 24150611
+      SandGather_004: -597351505
+      SandGather_005: -1716721213
+      SandGather_006: 1702470492
+      SandGather_007: 1077365917
+      SandGather_008: -42369820
+      SandGather_009: -300379940
+      SandGather_010: -2058689301
+      SandGather_011: -1303544742
+      SandGather_012: -1081907906
+      SandGather_013: 1720646975
+      SandGather_014: 1171217253
+      SandGather_015: -115393259
+      SandGather_016: 1086840216
+      SandGather_017: -1226406099
+      SandGather_018: 331692329
+      SandGather_019: -553037872
+      SandGather_020: -1516199950
+      SandGather_021: -928485521
+      SandGather_022: -1811524304
+      SandGather_023: 55656998
+      SandGather_024: 143139618
+      SandGather_025: 1410513317
+      SandGather_026: -1150922861
+      SandGather_027: -672368153
+      SandGather_028: -1335915208
+      SandGather_029: 873155168
+      SandGather_030: 109871861
+      SandGather_031: -95194152
+      SandGather_032: -1387823682
+      SandGather_033: -846519432
+      SandGather_034: -647263906
+      SandGather_035: 1111644128
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

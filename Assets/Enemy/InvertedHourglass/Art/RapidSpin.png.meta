@@ -1,0 +1,1255 @@
+fileFormatVersion: 2
+guid: 284222ea903e50841973afe98cbdaab1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1715536262780846583
+    second: RapidSpin_0
+  - first:
+      213: -4287593739168807989
+    second: RapidSpin_1
+  - first:
+      213: -6922903488959004366
+    second: RapidSpin_2
+  - first:
+      213: 3073492577168197749
+    second: RapidSpin_3
+  - first:
+      213: 199275584934644140
+    second: RapidSpin_4
+  - first:
+      213: -2004431669227607400
+    second: RapidSpin_5
+  - first:
+      213: -4524361432941871840
+    second: RapidSpin_6
+  - first:
+      213: -6342607327395538038
+    second: RapidSpin_7
+  - first:
+      213: -1120585070690555683
+    second: RapidSpin_8
+  - first:
+      213: -671032081897288887
+    second: RapidSpin_9
+  - first:
+      213: 5867447393305482323
+    second: RapidSpin_10
+  - first:
+      213: 4345967175342879719
+    second: RapidSpin_11
+  - first:
+      213: 6175855584476211069
+    second: RapidSpin_12
+  - first:
+      213: -6067735493804569695
+    second: RapidSpin_13
+  - first:
+      213: 3721798115451441765
+    second: RapidSpin_14
+  - first:
+      213: 2576103679830304698
+    second: RapidSpin_15
+  - first:
+      213: -3169843975616215428
+    second: RapidSpin_16
+  - first:
+      213: 6973464803176194152
+    second: RapidSpin_17
+  - first:
+      213: 8908733122427523665
+    second: RapidSpin_18
+  - first:
+      213: -5886103323355589446
+    second: RapidSpin_19
+  - first:
+      213: -7613838110376950
+    second: RapidSpin_20
+  - first:
+      213: -6974295668931113135
+    second: RapidSpin_21
+  - first:
+      213: -8336004832354317047
+    second: RapidSpin_22
+  - first:
+      213: -5722262147867960538
+    second: RapidSpin_23
+  - first:
+      213: -7297405525192530600
+    second: RapidSpin_24
+  - first:
+      213: -5718342938737372921
+    second: RapidSpin_25
+  - first:
+      213: 133528896376694009
+    second: RapidSpin_26
+  - first:
+      213: 1494923559414553597
+    second: RapidSpin_27
+  - first:
+      213: -5571648157831928108
+    second: RapidSpin_28
+  - first:
+      213: -1731918200984538471
+    second: RapidSpin_29
+  - first:
+      213: -3383186348000938252
+    second: RapidSpin_30
+  - first:
+      213: -5698375706241458972
+    second: RapidSpin_31
+  - first:
+      213: -3782279140626870633
+    second: RapidSpin_32
+  - first:
+      213: -7192545530921390941
+    second: RapidSpin_33
+  - first:
+      213: 3368671053038391254
+    second: RapidSpin_34
+  - first:
+      213: -3426212356254833667
+    second: RapidSpin_35
+  - first:
+      213: -9046308996759586497
+    second: RapidSpin_36
+  - first:
+      213: -50290426371504248
+    second: RapidSpin_37
+  - first:
+      213: 5627660499255338782
+    second: RapidSpin_38
+  - first:
+      213: -8328183701340074330
+    second: RapidSpin_39
+  - first:
+      213: 527255090346207815
+    second: RapidSpin_40
+  - first:
+      213: 8593491254491625117
+    second: RapidSpin_41
+  - first:
+      213: -2368211370476035106
+    second: RapidSpin_42
+  - first:
+      213: 8316474488127479749
+    second: RapidSpin_43
+  - first:
+      213: 7264984584883382543
+    second: RapidSpin_44
+  - first:
+      213: -7059050327449305927
+    second: RapidSpin_45
+  - first:
+      213: 6325048441463813645
+    second: RapidSpin_46
+  - first:
+      213: -1812829517820037426
+    second: RapidSpin_47
+  - first:
+      213: 3261366436704564799
+    second: RapidSpin_48
+  - first:
+      213: -6532983526695370652
+    second: RapidSpin_49
+  - first:
+      213: 4650218764794745502
+    second: RapidSpin_50
+  - first:
+      213: 8280933001003846439
+    second: RapidSpin_51
+  - first:
+      213: -1573800872639481690
+    second: RapidSpin_52
+  - first:
+      213: 6203454679548688741
+    second: RapidSpin_53
+  - first:
+      213: 6745594866792949032
+    second: RapidSpin_54
+  - first:
+      213: -300436615205317466
+    second: RapidSpin_55
+  - first:
+      213: 3204755636568379912
+    second: RapidSpin_56
+  - first:
+      213: 1449951185402001451
+    second: RapidSpin_57
+  - first:
+      213: 8345394065752827076
+    second: RapidSpin_58
+  - first:
+      213: -413885272037106522
+    second: RapidSpin_59
+  - first:
+      213: -6200836370100767438
+    second: RapidSpin_60
+  - first:
+      213: -7213223346510860402
+    second: RapidSpin_61
+  - first:
+      213: -1008408942083566644
+    second: RapidSpin_62
+  - first:
+      213: 4806088438308975820
+    second: RapidSpin_63
+  - first:
+      213: 1549531972986575452
+    second: RapidSpin_64
+  - first:
+      213: 5028863660049809614
+    second: RapidSpin_65
+  - first:
+      213: -1197049051299137483
+    second: RapidSpin_66
+  - first:
+      213: 8522825506929651752
+    second: RapidSpin_67
+  - first:
+      213: -5341853551743119694
+    second: RapidSpin_68
+  - first:
+      213: 774553227074210168
+    second: RapidSpin_69
+  - first:
+      213: 6408834519125360005
+    second: RapidSpin_70
+  - first:
+      213: -1125214509761523903
+    second: RapidSpin_71
+  - first:
+      213: 151779118564881428
+    second: RapidSpin_72
+  - first:
+      213: -8519620721579549103
+    second: RapidSpin_73
+  - first:
+      213: -5622667702548014473
+    second: RapidSpin_74
+  - first:
+      213: -7208691284969354525
+    second: RapidSpin_75
+  - first:
+      213: 234365338669972557
+    second: RapidSpin_76
+  - first:
+      213: -6050640878466853646
+    second: RapidSpin_77
+  - first:
+      213: 2111785126896673905
+    second: RapidSpin_78
+  - first:
+      213: -5588407686850293449
+    second: RapidSpin_79
+  - first:
+      213: 3697913029389282713
+    second: RapidSpin_80
+  - first:
+      213: 5813527624537824035
+    second: RapidSpin_81
+  - first:
+      213: 3193281428738116111
+    second: RapidSpin_82
+  - first:
+      213: 1738324247336061210
+    second: RapidSpin_83
+  - first:
+      213: -6656657722471266089
+    second: RapidSpin_84
+  - first:
+      213: 1819334383146612248
+    second: RapidSpin_85
+  - first:
+      213: -8234139710554974938
+    second: RapidSpin_86
+  - first:
+      213: -5884429863094073093
+    second: RapidSpin_87
+  - first:
+      213: 7175070880514517294
+    second: RapidSpin_88
+  - first:
+      213: -7172811417235151569
+    second: RapidSpin_89
+  - first:
+      213: 2582354128926209951
+    second: RapidSpin_90
+  - first:
+      213: 2363856304672467226
+    second: RapidSpin_91
+  - first:
+      213: -3439487034147242761
+    second: RapidSpin_92
+  - first:
+      213: 4111080978367587515
+    second: RapidSpin_93
+  - first:
+      213: 1854930623510815572
+    second: RapidSpin_94
+  - first:
+      213: -6176533648347110497
+    second: RapidSpin_95
+  - first:
+      213: -5578643978763571461
+    second: RapidSpin_96
+  - first:
+      213: -4722077357275143988
+    second: RapidSpin_97
+  - first:
+      213: -6559734286365624054
+    second: RapidSpin_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RapidSpin_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8c0081b2172df1468c258e2d5b11718
+      internalID: -820192723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_001
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a386dceec37d67642bc6a5226f682f45
+      internalID: 1530284546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_002
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a76e6ee3641246b489072357ae1366e4
+      internalID: 1677897894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_003
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddc0d085d231604439fc84852cdbea74
+      internalID: -307846807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_004
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a0c250fe11881d4fa78505fc3ddba93
+      internalID: 2072922499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_005
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c943f42fd6d4fa469b80cf187a334d5
+      internalID: 1571664275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4cc9e6c08a318743a5d224296d2c847
+      internalID: -242721975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_007
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0137b9cfad3ca024399e2005d97629a2
+      internalID: 2133963712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3edc64cac0dd94a4abd448e191af9bbf
+      internalID: 200338088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_009
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a69e7ab99cbdb4c8b9b988aab3c6d3
+      internalID: -826974331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_010
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d631583500d80e4f8959250f851e68d
+      internalID: 2046017873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_011
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbacc655548c5434e9ce2d65cf91554e
+      internalID: 154183507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e41c6ce4c6114fe4ab1b8c9f172dfbfb
+      internalID: -1710712263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_013
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0cb4956acd0a09428f1fe4aecb70a3c
+      internalID: 1523731397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_014
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c0a6ff286c07040931ae926d3a3a3b
+      internalID: -1389826127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_015
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8558927049eab9f46a883387824084a6
+      internalID: 1127395258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_016
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1bf3f17dfb3c464f99ebb218628cd83
+      internalID: 1686831645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_017
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 943cafed13c1006468eb725ecdcfaf5c
+      internalID: -1207405354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6176ba0708104f240ae47b9f5cfc4b9a
+      internalID: -1164645461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_019
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae96762b43c46b4c9af66af056fa178
+      internalID: -1589235589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abed26774541e9489a93319bc8df334
+      internalID: -1251180337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_021
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d997a7cf6faa76c4f9547632bc86f8cb
+      internalID: 1074143335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_022
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49c344ca34c364b479a916e5c288c744
+      internalID: -1600330320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_023
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c49c3d7aa00217444a239844066f4cec
+      internalID: 1415300690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a49e0601945b92641a94f421cecc56fe
+      internalID: 1003209658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_025
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a2b59402a75bb4f998c1f086ba4d04
+      internalID: -249446971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_026
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca310545386f55d4fbc65a5195106685
+      internalID: 1192661957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_027
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f828e99cdee6efb42aa642ab252eaaf6
+      internalID: -1358017994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_028
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9999b8bce035cb747baad1867edc5296
+      internalID: -125959553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_029
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 251e23d18cda8ec4182b0002be6f51ef
+      internalID: 2036251860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f4b679fc0cbd5c408cc8a7f9f2e92fa
+      internalID: 470713297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_031
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72dfee259c3bbca409903a27222beb38
+      internalID: 1582911472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_032
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4116083c7bac7ba49a312c5bff90ab41
+      internalID: 1538480601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_033
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86700f31261df14bafcda85862e477c
+      internalID: 1338090132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_034
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c0229bde3823d499158a52cea7ed8c
+      internalID: -1806185361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RapidSpin_035
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 522cf93b06283954eb98ae5bc2f3b630
+      internalID: -536148677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9c5bb35a68f2ab948998990aab167f21
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RapidSpin_000: -820192723
+      RapidSpin_001: 1530284546
+      RapidSpin_002: 1677897894
+      RapidSpin_003: -307846807
+      RapidSpin_004: 2072922499
+      RapidSpin_005: 1571664275
+      RapidSpin_006: -242721975
+      RapidSpin_007: 2133963712
+      RapidSpin_008: 200338088
+      RapidSpin_009: -826974331
+      RapidSpin_010: 2046017873
+      RapidSpin_011: 154183507
+      RapidSpin_012: -1710712263
+      RapidSpin_013: 1523731397
+      RapidSpin_014: -1389826127
+      RapidSpin_015: 1127395258
+      RapidSpin_016: 1686831645
+      RapidSpin_017: -1207405354
+      RapidSpin_018: -1164645461
+      RapidSpin_019: -1589235589
+      RapidSpin_020: -1251180337
+      RapidSpin_021: 1074143335
+      RapidSpin_022: -1600330320
+      RapidSpin_023: 1415300690
+      RapidSpin_024: 1003209658
+      RapidSpin_025: -249446971
+      RapidSpin_026: 1192661957
+      RapidSpin_027: -1358017994
+      RapidSpin_028: -125959553
+      RapidSpin_029: 2036251860
+      RapidSpin_030: 470713297
+      RapidSpin_031: 1582911472
+      RapidSpin_032: 1538480601
+      RapidSpin_033: 1338090132
+      RapidSpin_034: -1806185361
+      RapidSpin_035: -536148677
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

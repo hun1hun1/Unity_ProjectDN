@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4325985094262228914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 1.47
+--- !u!114 &-2584616282508897833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: InvertedHourglass_Special_2_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -843412865441604753}
+  - {fileID: 4712083908344307457}
+  afterImpact:
+  - {fileID: -4325985094262228914}
+--- !u!114 &-843412865441604753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: 9fdb4978523e30e4eb0908b09c566a33, type: 2}
+  waitForCompletion: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13e0c7a8823df7f4491456d3790f402e, type: 3}
+  m_Name: InvertedHourglass_Special_2
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 21300000, guid: 2da86c7759df1f9418ff467c1cd58b43, type: 3}
+  actionName: InvertedHourglass_Special_2
+  iconSet: {fileID: 0}
+  presentation: {fileID: -2584616282508897833}
+  replaceIdleAfterAction: 1
+  idleAfterAction: {fileID: 11400000, guid: f925e7de4d24d9e4a87eb1360f44fd3e, type: 2}
+  followUp: {fileID: 11400000, guid: 16a38b1eab60fa64288dd15cff0a29df, type: 2}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  description: "\uBAA8\uB798\uB97C \uBAA8\uC544 \uB2E4\uC74C \uD134\uC758 \uBAA8\uB798
+    \uD3ED\uBC1C\uC744 \uC900\uBE44\uD569\uB2C8\uB2E4"
+--- !u!114 &4712083908344307457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 1.05

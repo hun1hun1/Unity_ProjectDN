@@ -1,0 +1,865 @@
+fileFormatVersion: 2
+guid: 1ebbc0f4b8159064ba542a1932009002
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5665547860507594454
+    second: OpenDefeat_0
+  - first:
+      213: -5429071493970800477
+    second: OpenDefeat_1
+  - first:
+      213: -7988331478192706219
+    second: OpenDefeat_2
+  - first:
+      213: 2679358864373991311
+    second: OpenDefeat_3
+  - first:
+      213: 1940650098030288223
+    second: OpenDefeat_4
+  - first:
+      213: 6732869743387884768
+    second: OpenDefeat_5
+  - first:
+      213: 3393781065428163845
+    second: OpenDefeat_6
+  - first:
+      213: 6236331042314089189
+    second: OpenDefeat_7
+  - first:
+      213: 4273217742475696621
+    second: OpenDefeat_8
+  - first:
+      213: -7135611928516144517
+    second: OpenDefeat_9
+  - first:
+      213: 8467229591104619436
+    second: OpenDefeat_10
+  - first:
+      213: -2978447290554483925
+    second: OpenDefeat_11
+  - first:
+      213: 935554120545864043
+    second: OpenDefeat_12
+  - first:
+      213: -1724201244411498945
+    second: OpenDefeat_13
+  - first:
+      213: -7676139589203536185
+    second: OpenDefeat_14
+  - first:
+      213: -2729789213437614935
+    second: OpenDefeat_15
+  - first:
+      213: -8856406100780092751
+    second: OpenDefeat_16
+  - first:
+      213: 93384185735391441
+    second: OpenDefeat_17
+  - first:
+      213: -6665251484903018743
+    second: OpenDefeat_18
+  - first:
+      213: -7070934526400628527
+    second: OpenDefeat_19
+  - first:
+      213: -3884160901049509540
+    second: OpenDefeat_20
+  - first:
+      213: -3561849463996204272
+    second: OpenDefeat_21
+  - first:
+      213: -6123094105017359174
+    second: OpenDefeat_22
+  - first:
+      213: -1638535316267158983
+    second: OpenDefeat_23
+  - first:
+      213: -7050363651963312110
+    second: OpenDefeat_24
+  - first:
+      213: 8344354402224237677
+    second: OpenDefeat_25
+  - first:
+      213: 7083976978611241555
+    second: OpenDefeat_26
+  - first:
+      213: -6129546881674173123
+    second: OpenDefeat_27
+  - first:
+      213: -8432314977739025363
+    second: OpenDefeat_28
+  - first:
+      213: -1927109017978481863
+    second: OpenDefeat_29
+  - first:
+      213: -1691666026777637566
+    second: OpenDefeat_30
+  - first:
+      213: -6224477190796710737
+    second: OpenDefeat_31
+  - first:
+      213: 1545617627115255525
+    second: OpenDefeat_32
+  - first:
+      213: -1007357476791008915
+    second: OpenDefeat_33
+  - first:
+      213: -3114606849492468173
+    second: OpenDefeat_34
+  - first:
+      213: -8529809058985987497
+    second: OpenDefeat_35
+  - first:
+      213: 7908408824986481896
+    second: OpenDefeat_36
+  - first:
+      213: -7870310993456725182
+    second: OpenDefeat_37
+  - first:
+      213: 4302458416220948614
+    second: OpenDefeat_38
+  - first:
+      213: 5182153349981524615
+    second: OpenDefeat_39
+  - first:
+      213: 904608729498222913
+    second: OpenDefeat_40
+  - first:
+      213: -1474533163758632712
+    second: OpenDefeat_41
+  - first:
+      213: 3755110067106256884
+    second: OpenDefeat_42
+  - first:
+      213: 4664654022108571353
+    second: OpenDefeat_43
+  - first:
+      213: 3051425432624656578
+    second: OpenDefeat_44
+  - first:
+      213: 5735196390822227314
+    second: OpenDefeat_45
+  - first:
+      213: -2790203852421003967
+    second: OpenDefeat_46
+  - first:
+      213: 858113776220404300
+    second: OpenDefeat_47
+  - first:
+      213: -4723549994185953213
+    second: OpenDefeat_48
+  - first:
+      213: -5480102582485322392
+    second: OpenDefeat_49
+  - first:
+      213: 2016904333278711088
+    second: OpenDefeat_50
+  - first:
+      213: -535383911529434847
+    second: OpenDefeat_51
+  - first:
+      213: -2477852250980345235
+    second: OpenDefeat_52
+  - first:
+      213: -5710469124151344192
+    second: OpenDefeat_53
+  - first:
+      213: 5328618920594644023
+    second: OpenDefeat_54
+  - first:
+      213: -84092664612970038
+    second: OpenDefeat_55
+  - first:
+      213: 1081485586849959783
+    second: OpenDefeat_56
+  - first:
+      213: -1400480244174342822
+    second: OpenDefeat_57
+  - first:
+      213: -2337545096839850734
+    second: OpenDefeat_58
+  - first:
+      213: -2373369277528151815
+    second: OpenDefeat_59
+  - first:
+      213: 1776572982340710112
+    second: OpenDefeat_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OpenDefeat_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a9d100d821d1cc4189c38cc5f4436ea
+      internalID: 1455588661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_001
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8128154e757064e4c87865bdbd807cd8
+      internalID: -1538048328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_002
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87f4e0fbb05c4fd49bcf8c632a5bda0c
+      internalID: 361415124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_003
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f90dc7230e5d3924cbd3190443c04179
+      internalID: 937147483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_004
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d36880211f52f49895c96923283234
+      internalID: 1252716441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_005
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d161d057f9e8949b3507b8f08151d5
+      internalID: -238067394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc11a37c553dae64fa055275519f77cb
+      internalID: 824500904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_007
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ab75ac992e839840b453b9b510db3a9
+      internalID: 811756441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5361fe6367bbc468d305e185200031
+      internalID: -845816836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_009
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a110757d50584e5439a64e71af446226
+      internalID: 1668735714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_010
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c7cace6c77c8c4ca24b04c3383327c
+      internalID: 1567908373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_011
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fce296e5ed13654883ec640f2fd3c11
+      internalID: -1157034957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b78babbf72ecf4bae4d96abdecd190
+      internalID: 1983557417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_013
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07a2e339b8ea484aa7abaddf67fad60
+      internalID: -1333383701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_014
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f3af992fa48b347b550f2b1a6fe36c
+      internalID: -238505701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_015
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda462f75df96fb4b877d6dac75fc2ce
+      internalID: -1737231446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_016
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10fc7929ae3760f4b8d36ed9bbb1f429
+      internalID: 2016669387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_017
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40a9f99ae59f8b744aa92ea9d44186e2
+      internalID: 2026870339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021c48d3d1cb3e74ca638573cd3efd29
+      internalID: -1317392787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_019
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3dab56dce6f934684c7495a41879b7
+      internalID: 891673164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f58099ab791ef564f8c56bb6eeb48b0c
+      internalID: -510378927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_021
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320152a2e3df77746bbdf5dee85aad5e
+      internalID: 338358265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_022
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ddbec531a23fd64187e76b33885afb4
+      internalID: -1568245360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenDefeat_023
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e540db17965b3504c8e6d6189c3dfd07
+      internalID: -1805689750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0fcb4da1fd2489d45b515fb01756fcdc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OpenDefeat_000: 1455588661
+      OpenDefeat_001: -1538048328
+      OpenDefeat_002: 361415124
+      OpenDefeat_003: 937147483
+      OpenDefeat_004: 1252716441
+      OpenDefeat_005: -238067394
+      OpenDefeat_006: 824500904
+      OpenDefeat_007: 811756441
+      OpenDefeat_008: -845816836
+      OpenDefeat_009: 1668735714
+      OpenDefeat_010: 1567908373
+      OpenDefeat_011: -1157034957
+      OpenDefeat_012: 1983557417
+      OpenDefeat_013: -1333383701
+      OpenDefeat_014: -238505701
+      OpenDefeat_015: -1737231446
+      OpenDefeat_016: 2016669387
+      OpenDefeat_017: 2026870339
+      OpenDefeat_018: -1317392787
+      OpenDefeat_019: 891673164
+      OpenDefeat_020: -510378927
+      OpenDefeat_021: 338358265
+      OpenDefeat_022: -1568245360
+      OpenDefeat_023: -1805689750
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

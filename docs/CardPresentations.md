@@ -13,9 +13,9 @@
 - `MoveVisualPresentationStep`: 기준 위치에 상대적인 이동과 Z 회전. `relativeToSize`이면 오프셋은 표시 크기의 비율입니다. `(0, 0)`과 회전 0으로 복귀합니다.
 - `WaitPresentationStep`: 지정한 시간만큼 대기합니다.
 - `PlaySpritePresentationStep`: `UISpriteAnimation`을 한 번 재생하며 완료를 기다릴 수 있습니다. 연출 종료 시 이전 재생 상태를 복원합니다.
-- `SpawnVfxPresentationStep`: 선택한 Visual 아래에 효과 프리팹을 생성합니다. 장식용 효과이며 피해 판정은 포함하지 않습니다.
+- `SpawnVfxPresentationStep`은 선택한 Visual에 효과 프리팹을 생성합니다. `Fit To Actor Frame`으로 본체 프레임에 대한 상대 위치·크기를 지정하고, `Behind Actor`로 본체 뒤에 배치할 수 있습니다. 피해 판정은 행동 효과에서 처리합니다.
 - `ProjectilePresentationStep`: 플레이어/적의 Visual 사이를 이동하는 효과입니다. 도착 후 원래 카드 효과가 실행되도록 앞 연출에 배치할 수 있습니다.
-- `PlaySoundPresentationStep`은 2D 효과음을 재생합니다. `Wait For Completion`을 끄면 나머지 연출과 겹쳐 재생합니다. 기본 재생은 연출 정리 시 종료하며, `Finish Playing After Presentation`을 켜면 전투 씬에 머무는 동안 클립 끝까지 재생합니다.
+- `PlaySoundPresentationStep`은 `Sfx Id` 또는 직접 지정한 클립으로 2D 효과음을 재생합니다. `Wait For Completion`을 끄면 나머지 연출과 겹쳐 재생합니다. 기본 재생은 연출 정리 시 종료합니다. `Finish Playing After Presentation`을 켜면 공용 재생기에서 재생하므로 연출 종료나 씬 전환 뒤에도 클립이 끝까지 이어집니다.
 
 ## 에셋 설정
 
@@ -29,7 +29,7 @@ Project 창의 Create > Card > Presentation 메뉴에서 정의와 단계 에셋
 
 `SoldierFire`의 `Before Impact` 배열은 `FireSprite` → `FireImpact`(0.1초 대기) → `FireSound` 순서입니다. 총구 섬광이 시작할 때 재생하며, `Wait For Completion`을 꺼서 피해와 뒤 연출이 이어집니다. `SoldierFire`를 공유하는 공격·저격·재충전과 각 강화 카드에 공통 적용됩니다. [사격 연출 에셋](../Assets/CardPresentations/SoldierFire.asset) · [총구 섬광 프레임](../GeneratedArt/Soldier/Fire-v2/animation.json)
 
-`FireSound`는 `Finish Playing After Presentation`을 사용합니다. 전투의 2D `AudioSource`에서 `PlayOneShot`으로 재생하며, 처치 후에도 잔향이 이어지고 Effects 음량 설정을 따릅니다. [사격음 단계](../Assets/CardPresentations/Steps/FireSound.asset)
+`FireSound`는 `SfxLibrary`의 `SoldierFire` 클립을 사용하고 `Finish Playing After Presentation`을 켭니다. 공용 `GameSfx`에서 `PlayOneShot`으로 재생하며, 처치 후에도 잔향이 이어지고 Effects 음량 설정을 따릅니다. [사격음 단계](../Assets/CardPresentations/Steps/FireSound.asset) · [효과음 라이브러리](../Assets/Resources/SfxLibrary.asset)
 
 2026-11-26 Unity 6000.0.85f2에서 처치 직후 사격음이 재생 중이며 효과음 0% 설정이 재생기에 적용되는 것을 확인했습니다. [사격음 재생 테스트](../Assets/Tests/Editor/CardUsePresentationFlowTests.cs#L79)
 
@@ -45,8 +45,25 @@ Project 창의 Create > Card > Presentation 메뉴에서 정의와 단계 에셋
 
 `EnemyAction`의 `Presentation`에도 같은 연출 에셋을 지정할 수 있습니다. 적 차례 배너가 사라지면 앞 연출 → 행동 효과 → 뒤 연출 순서로 실행합니다. 이후 다음 행동 예고를 갱신하고 플레이어 턴으로 진행합니다. 복합 행동은 하위 행동에 지정한 연출도 순서대로 기다립니다. 연출이 비어 있으면 기존 행동 효과를 즉시 실행합니다. 직접 호출하는 `EnemyAction.Execute`는 연출 없는 게임 규칙 처리용이며, 연출을 포함하려면 `ExecuteRoutine` 또는 적의 턴 실행 경로를 사용합니다. [턴 전환 배너](CharacterPresentation.md#턴-전환-배너)
 
-적 전용 근접 돌진 프리셋은 `Assets/CardPresentations/EnemyMelee.asset`입니다. 적용할 적 행동 에셋을 선택하고 `Presentation`에 연결합니다. 오른쪽의 적이 왼쪽을 바라보는 배치를 기준으로, 살짝 뒤로 준비 → 왼쪽으로 돌진 → 공격 효과 적용 → 잠깐 유지 → 원위치 복귀 순서입니다. 각 이동 단계의 대상은 `Enemy`이며 플레이어용 근접 단계와 별도 에셋으로 구성되어 있습니다.
+적 근접 돌진은 행동 에셋의 `Presentation` 필드에서 프리셋을 지정합니다.
 
-연결 예제는 `Assets/Enemy/Examples/MeleeAttack.asset`에 있습니다. 기존 공격과 동일한 피해 10에 적 근접 연출을 지정한 독립 예제입니다. 사용하려면 적 행동 패턴의 원하는 항목에 이 에셋을 지정합니다. 기존 행동 패턴과 공격 에셋에는 자동으로 연출을 연결하지 않습니다.
+- **기본형**은 화면 오른쪽의 적이 살짝 뒤로 물러났다가 스프라이트 너비의 8%만큼 왼쪽으로 돌진하며 3° 기울어집니다. 공격 효과를 적용한 뒤 잠깐 멈췄다가 원위치로 돌아옵니다. 기존 1층 적의 공용 기본 공격이 이 프리셋을 사용합니다. [기본 근접 공격](../Assets/CardPresentations/EnemyMelee.asset)
+- **반동형**은 너비의 3.5%만큼 오른쪽으로 물러났다가 0.075초 동안 시작점에서 왼쪽으로 17% 지점까지 돌진합니다. 공격 효과를 적용하고 잠깐 멈춘 뒤 시작점을 오른쪽으로 2.5% 지나쳤다가 제자리에 안착합니다. 이동 내내 이미지 크기와 각도를 고정합니다. 두 프리셋은 각각의 이동 단계 에셋을 사용하며, 반동형은 행동의 `Presentation`에 지정해 적용합니다. [반동형 근접 공격](../Assets/CardPresentations/EnemyMeleeWithRecoil.asset)
+
+접힌 종이병정 첫 공격은 기본형의 준비·돌진·복귀를 공유합니다. 복귀가 끝나면 공격 자세 전환을 재생하고, `Replace Idle After Action`과 `Idle After Action`으로 새 대기 자세를 유지합니다. 같은 방식으로 재봉거미의 실을 꿴 자세와 깨진 종의 충전 자세를 연결합니다. 기본형을 연결한 별도 예제도 있습니다. [종이병정 첫 공격](../Assets/Enemy/FoldedPaperSoldier/FoldedPaperSoldier_Attack_1.asset) · [기본형 예제](../Assets/Enemy/Examples/MeleeAttack.asset)
+
+### 1층 적 행동에 연결한 효과음
+
+| 행동 | 클립 |
+|---|---|
+| 접힌 종이병정 타격, 움직이는 빗자루 손잡이 타격 | [impact-hit.wav](../Assets/Audio/Battle/impact-hit.wav) |
+| 움직이는 빗자루 쓸기 | [medium-wind-gust.wav](../Assets/Audio/Battle/medium-wind-gust.wav) |
+| 잠긴 문지기 열린 돌풍 | [strong-wind-gust.wav](../Assets/Audio/Battle/strong-wind-gust.wav) |
+
+위 네 행동은 연출 단계에서 클립을 직접 참조합니다. 다른 행동의 추가 효과음은 [제작 목록](../ToDo_List.md#게임-효과음)에 있습니다.
+
+### 적 연출 검증
+
+2026-11-29 Unity 6000.0.85f2에서 근접 프리셋 분리와 1층 패턴 검사 28/28이 통과했습니다. 이후 같은 슬라임 조우의 두 연출을 Unity에서 캡처하여 이동 거리·각도·반동과 원위치 복귀를 확인했습니다. 로컬 결과는 `.utmp/enemy-melee-separate/after.xml`, 비교 영상은 `.utmp/enemy-melee-comparison/side-by-side.gif`와 `side-by-side-slow.gif`입니다.
 
 적이 비활성화되거나 전투가 종료되면 남은 연출과 대기 중인 공격을 중단합니다. 실행 코루틴을 정리할 때 원래 위치·회전·스프라이트 상태를 복원하며, 같은 적의 턴을 중복 실행하지 않습니다. 체력 UI와 상태 UI는 이동하지 않습니다.

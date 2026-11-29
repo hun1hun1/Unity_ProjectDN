@@ -1,0 +1,26 @@
+{
+  "name": "folded-paper-soldier-guard-idle-v2",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 100,
+  "frameRate": 10,
+  "durationMs": 2400,
+  "loop": true,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "folded-paper-soldier-guard-idle-spritesheet.png",
+  "sourceArt": "../folded-paper-soldier-v1.png",
+  "pose": "Both folded-paper forearms overlap horizontally on the same line in front of the torso, with one forearm in front of the other.",
+  "motion": "Continuous weight shift, slight knee flex, and slight shoulder and head movement with the same planted foot positions.",
+  "preview": {
+    "file": "folded-paper-soldier-guard-idle-preview.gif",
+    "loops": true
+  }
+}

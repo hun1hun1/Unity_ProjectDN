@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4438393590336816507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95406dc8777b282499c8869b64befe2a, type: 3}
+  m_Name: Attack
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: 
+  iconSet: {fileID: 0}
+  presentation: {fileID: 0}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  followUp: {fileID: 0}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  damage: 8
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7faa536cd042e4cb3cec2dd1e75a61, type: 3}
+  m_Name: SheetGhost_AttackBlock
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: SheetGhost_AttackBlock
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: 11400000, guid: e31d25317174432986531d6d5c1b3506, type: 2}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  followUp: {fileID: 0}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  actions:
+  - {fileID: -4438393590336816507}
+  - {fileID: 643648957477360986}
+--- !u!114 &643648957477360986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 368ea881b02f05840bdf74604df64df8, type: 3}
+  m_Name: Block
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: 
+  iconSet: {fileID: 0}
+  presentation: {fileID: 0}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  followUp: {fileID: 0}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  block: 10

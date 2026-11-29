@@ -171,6 +171,83 @@ public class EnemyBehaviorTests
         Assert.That(UnityEngine.Random.state, Is.EqualTo(state), "Refreshing intent must not consume random draws.");
     }
 
+    [Test] public void WeightedMothSelectsBothActionsAndFavorsAttackWhenBothAreEligible()
+    {
+        EnemyBehavior behavior = AssetDatabase.LoadAssetAtPath<BattleEncounterDefinition>(
+            "Assets/MapData/LanternMothEncounter.asset").behavior;
+        BattleManager battle = CreateBattle(behavior);
+        Enemy enemy = battle.GetTarget();
+        const int samples = 600;
+        int attacks = 0;
+        for (int i = 0; i < samples; i++)
+        {
+            enemy.ConfigureEncounter(Encounter(behavior));
+            if (enemy.NextAction == behavior.GetAction(0)) attacks++;
+            else Assert.That(enemy.NextAction, Is.SameAs(behavior.GetAction(1)));
+        }
+        Assert.That((float)attacks / samples, Is.InRange(.60f, .73f));
+    }
+
+    [Test] public void BrokenBellFollowsGuardWithChargeThenStrike()
+    {
+        EnemyBehavior behavior = AssetDatabase.LoadAssetAtPath<BattleEncounterDefinition>(
+            "Assets/MapData/EliteBrokenBellEncounter.asset").behavior;
+        BattleManager battle = CreateBattle(behavior);
+        Enemy enemy = battle.GetTarget();
+        int patterns = 0;
+        for (int i = 0; i < 30; i++)
+        {
+            if (enemy.NextAction == behavior.GetAction(0))
+            {
+                patterns++;
+                enemy.EnemyTurn(battle);
+                Assert.That(enemy.NextAction, Is.SameAs(behavior.GetAction(1)));
+                enemy.EnemyTurn(battle);
+                Assert.That(enemy.NextAction, Is.SameAs(behavior.GetAction(2)));
+            }
+            else Assert.That(enemy.NextAction, Is.SameAs(behavior.GetAction(3)));
+            enemy.EnemyTurn(battle);
+        }
+        Assert.That(patterns, Is.GreaterThan(0));
+    }
+
+    [Test] public void HourglassOnlySprinklesAfterTurningAndNeverSprinklesThreeTimes()
+    {
+        var behavior = AssetDatabase.LoadAssetAtPath<BattleEncounterDefinition>(
+            "Assets/MapData/EliteInvertedHourglassEncounter.asset").behavior;
+        BattleManager battle = CreateBattle(behavior);
+        Enemy enemy = battle.GetTarget();
+        int sprinkles = 0, repeats = 0, bursts = 0;
+        for (int i = 0; i < 60; i++)
+        {
+            if (enemy.NextAction == behavior.GetAction(0))
+            {
+                sprinkles++;
+                enemy.EnemyTurn(battle);
+                Assert.That(enemy.NextAction, Is.SameAs(behavior.GetAction(1)));
+                enemy.EnemyTurn(battle);
+                if (enemy.NextAction == behavior.GetAction(1))
+                {
+                    repeats++;
+                    enemy.EnemyTurn(battle);
+                    Assert.That(enemy.NextAction, Is.Not.SameAs(behavior.GetAction(1)));
+                }
+                continue;
+            }
+            if (enemy.NextAction == behavior.GetAction(3))
+            {
+                bursts++;
+                enemy.EnemyTurn(battle);
+                Assert.That(enemy.NextAction, Is.SameAs(behavior.GetAction(4)));
+            }
+            else Assert.That(enemy.NextAction, Is.SameAs(behavior.GetAction(2)));
+            enemy.EnemyTurn(battle);
+        }
+        Assert.That(sprinkles, Is.GreaterThan(0));
+        Assert.That(repeats, Is.GreaterThan(0).And.LessThan(sprinkles));
+        Assert.That(bursts, Is.GreaterThan(0));
+    }
+
     [UnityTest] public IEnumerator BattleSceneDisplaysAndExecutesTheSameRandomIntentAfterStatusChanges()
     {
         yield return new EnterPlayMode();

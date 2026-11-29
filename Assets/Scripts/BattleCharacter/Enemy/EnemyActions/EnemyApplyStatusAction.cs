@@ -8,7 +8,7 @@ public class EnemyApplyStatusAction : EnemyAction
     [SerializeField] private StatusEffectData status;
     [Tooltip("Duration for timed statuses, or stacks to add for Burn.")]
     [Min(1)] [SerializeField] private int turns = 2;
-    [Tooltip("Magnitude granted when the status is a buff.")]
+    [Tooltip("Magnitude for buffs and permanent attack power changes.")]
     [Min(1)] [SerializeField] private int buffPower = 1;
     [SerializeField] private EnemyTargetType target = EnemyTargetType.Player;
 
@@ -44,11 +44,12 @@ public class EnemyApplyStatusAction : EnemyAction
         string detail = status.Type == StatusEffectType.Burn
             ? $"{recipient}에게 {status.DisplayName} {turns}중첩을 부여합니다"
             : $"{recipient}에게 {status.DisplayName} 효과를 {turns}턴 동안 부여합니다";
-        if (status.Category == StatusEffectCategory.Buff)
+        if (status.Category == StatusEffectCategory.Buff || status.IsAttackPower)
             detail = $"{recipient}에게 {status.DisplayName} {status.FormatApplication(turns, buffPower)} 효과를 부여합니다";
         context.AddIntent(detail);
         if (!context.SummarizeStatuses) return text;
-        return status.Category == StatusEffectCategory.Buff ? $"{status.DisplayName} {buffPower} 부여" : "디버프";
+        return status.Category == StatusEffectCategory.Buff || status.IsAttackPower
+            ? $"{status.DisplayName} {buffPower} 부여" : "디버프";
     }
     public override void Execute(BattleManager battle)
     {

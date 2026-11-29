@@ -1,0 +1,38 @@
+{
+  "name": "locked-gatekeeper-door-close-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1800,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-door-close-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Ready-To-Close-Idle-v1/locked-gatekeeper-close-ready-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "exitPose": {
+    "spriteSheet": "../locked-gatekeeper-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "endPose": "closed-idle",
+  "motion": "The door leaves swing inward and meet. The frame gives a slight recoil, then the locking plate slides to center and its keyhole flashes as it seats.",
+  "cues": {
+    "closeStarts": { "frameIndex": 4, "timeMs": 240 },
+    "doorsMeet": { "frameIndex": 12, "timeMs": 720 },
+    "lockEngaged": { "frameIndex": 18, "timeMs": 1080 },
+    "idleMatched": { "frameIndex": 25, "timeMs": 1500 }
+  },
+  "preview": {
+    "file": "locked-gatekeeper-door-close-preview.gif",
+    "loops": true,
+    "endHoldMs": 540
+  }
+}

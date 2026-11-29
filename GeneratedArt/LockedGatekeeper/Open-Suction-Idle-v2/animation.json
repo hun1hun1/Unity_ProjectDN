@@ -1,0 +1,29 @@
+{
+  "name": "locked-gatekeeper-open-suction-idle-v2",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 70,
+  "frameRate": 14.285714285714286,
+  "durationMs": 2520,
+  "loop": true,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-open-suction-idle-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Door-Open-v1/locked-gatekeeper-door-open-spritesheet.png",
+    "frameIndex": 35
+  },
+  "pose": "wide-open",
+  "suctionFocusFromTopLeftPx": [355, 388],
+  "sway": { "pivotFromTopLeftPx": [384, 720], "angleAmplitudeDegrees": 0.75, "horizontalAmplitudePx": 1.4 },
+  "motion": "The wide-open gate gently rocks left and right around its threshold. Inward air and dust follow the moving recess and fade into the dark.",
+  "preview": {
+    "file": "locked-gatekeeper-open-suction-idle-preview.gif",
+    "loops": true
+  }
+}

@@ -2052,6 +2052,7 @@ GameObject:
   - component: {fileID: 206500579}
   - component: {fileID: 206500576}
   - component: {fileID: 206500578}
+  - component: {fileID: 206500581}
   m_Layer: 5
   m_Name: OptionsButton
   m_TagString: Untagged
@@ -2151,6 +2152,20 @@ MonoBehaviour:
   visual: {fileID: 176021937}
   hoverAngle: 45
   duration: 0.15
+--- !u!114 &206500581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 206500575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  hoverSfx: 11
+  clickSfx: 12
 --- !u!114 &206500579
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13876,6 +13891,7 @@ GameObject:
   - component: {fileID: 2030220870}
   - component: {fileID: 2030220867}
   - component: {fileID: 2030220869}
+  - component: {fileID: 2030220872}
   m_Layer: 5
   m_Name: DeckButton
   m_TagString: Untagged
@@ -13982,6 +13998,20 @@ MonoBehaviour:
   tooltipPrefab: {fileID: 2387235631110520238, guid: e1c4136c1c84bbe4ba6dfe87820b534d, type: 3}
   tooltipDelay: 0.2
   allowWhileDeckOverviewOpen: 0
+--- !u!114 &2030220872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030220866}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  hoverSfx: 9
+  clickSfx: 10
 --- !u!114 &2030220870
 MonoBehaviour:
   m_ObjectHideFlags: 0

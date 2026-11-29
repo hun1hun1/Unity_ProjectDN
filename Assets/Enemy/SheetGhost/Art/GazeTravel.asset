@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: GazeTravel
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -1389210698, guid: 4e0a1f12a9235384698c3252f0ae16ce, type: 3}
+  - {fileID: -1684098333, guid: 4e0a1f12a9235384698c3252f0ae16ce, type: 3}
+  - {fileID: 896571576, guid: 4e0a1f12a9235384698c3252f0ae16ce, type: 3}
+  - {fileID: -1623229290, guid: 4e0a1f12a9235384698c3252f0ae16ce, type: 3}
+  - {fileID: -1388604495, guid: 4e0a1f12a9235384698c3252f0ae16ce, type: 3}
+  - {fileID: 2024569770, guid: 4e0a1f12a9235384698c3252f0ae16ce, type: 3}
+  - {fileID: -1870215600, guid: 4e0a1f12a9235384698c3252f0ae16ce, type: 3}
+  frameDuration: 0.07
+  groundPivot: {x: 0.5, y: 0.5}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

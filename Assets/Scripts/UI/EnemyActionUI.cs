@@ -67,11 +67,25 @@ public class EnemyActionUI : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
         }
 
         long? totalDamage = null;
+        int hitCount = 0, firstHit = 0;
+        bool equalHits = true;
+        var hitBreakdown = action is EnemyCompositeAction composite && composite.ShowHitBreakdown ? new StringBuilder() : null;
         var description = new StringBuilder("이번 턴에 적이 ");
         for (int i = 0; i < preview.Count; i++)
         {
             EnemyIntentEntry entry = preview[i];
-            if (entry.Damage.HasValue) totalDamage = (totalDamage ?? 0) + entry.Damage.Value;
+            if (entry.Damage is int damage)
+            {
+                totalDamage = (totalDamage ?? 0) + damage;
+                if (hitBreakdown != null)
+                {
+                    if (hitCount == 0) firstHit = damage;
+                    else hitBreakdown.Append(" + ");
+                    equalHits &= damage == firstHit;
+                    hitBreakdown.Append(damage);
+                    hitCount++;
+                }
+            }
             if (i > 0) description.Append("\n이어서 ");
             description.Append(entry.Description).Append('.');
         }
@@ -79,7 +93,10 @@ public class EnemyActionUI : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
         tooltipText = description.ToString();
         Sprite sprite = action.GetActionIcon();
         if (sprite == null && fallbackIcons != null) sprite = fallbackIcons.GetIcon(action.GetActionKinds());
-        UpdateBadge(sprite, totalDamage?.ToString() ?? "");
+        string damageLabel = hitCount > 1
+            ? (equalHits ? $"{firstHit} x {hitCount}" : hitBreakdown.ToString())
+            : totalDamage?.ToString() ?? "";
+        UpdateBadge(sprite, damageLabel);
         if (tooltip != null) tooltip.RefreshText(this, tooltipText);
     }
 

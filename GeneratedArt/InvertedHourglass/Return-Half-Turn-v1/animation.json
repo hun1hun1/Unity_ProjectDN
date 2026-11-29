@@ -1,0 +1,40 @@
+{
+  "name": "inverted-hourglass-return-half-turn-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "inverted-hourglass-return-half-turn-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Half-Turn-Idle-v1/inverted-hourglass-half-turn-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "exitPose": {
+    "spriteSheet": "../inverted-hourglass-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "turnDegrees": 180,
+  "turnDirection": "clockwise",
+  "rotationPivotFromTopLeftPx": [384, 392],
+  "endPose": "default-idle",
+  "motion": "The inverted hourglass continues clockwise for another half turn. The sand runs through the neck as the hourglass settles into its default idle pose.",
+  "cues": {
+    "returnTurnStarts": { "frameIndex": 3, "timeMs": 180 },
+    "uprightReached": { "frameIndex": 22, "timeMs": 1320 },
+    "defaultIdleMatched": { "frameIndex": 33, "timeMs": 1980 }
+  },
+  "preview": {
+    "file": "inverted-hourglass-return-half-turn-preview.gif",
+    "loops": true,
+    "endHoldMs": 540
+  }
+}

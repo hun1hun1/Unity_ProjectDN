@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7730666297317812019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a162b8437b014715af9f229ac9ae462c, type: 3}
+  m_Name: SpawnVfxPresentationStep
+  m_EditorClassIdentifier: 
+  target: 0
+  prefab: {fileID: 9164997479715360163, guid: ca91888c53977ef43935adf510296205, type: 3}
+  offset: {x: 0, y: 82}
+  duration: 0.4
+--- !u!114 &-4736198747754918207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.3
+--- !u!114 &-4300053147407365259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: 465efd86771393d44b8445da8a89bb4d, type: 2}
+  waitForCompletion: 0
+--- !u!114 &-2477203553518386681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: InkCrow_Debuff_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -4300053147407365259}
+  - {fileID: -4736198747754918207}
+  - {fileID: 4835489044910765095}
+  afterImpact:
+  - {fileID: -7730666297317812019}
+  - {fileID: 5526202056533999288}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5406f5db20089d841b129677ae76cfa3, type: 3}
+  m_Name: InkCrow_Debuff
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: InkCrow_Debuff
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: -2477203553518386681}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  status: {fileID: 11400000, guid: 6048f9085e064561b906850179c1186d, type: 2}
+  turns: 0
+  buffPower: 1
+  target: 1
+--- !u!114 &4835489044910765095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b4800d02e24320adb07fe106986311, type: 3}
+  m_Name: ProjectilePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  prefab: {fileID: 6939650403228632109, guid: 94caf16c4a4d76340a0739afc6af5272, type: 3}
+  destination: 0
+  startOffset: {x: 0, y: 65}
+  endOffset: {x: 0, y: 82}
+  duration: 0.3
+--- !u!114 &5526202056533999288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.2

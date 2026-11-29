@@ -16,11 +16,15 @@ public sealed class CardPresentationContext : IDisposable
     private bool disposed;
     private readonly BattleCharacter actor;
     private readonly bool hadActor;
+    private readonly Func<bool> shouldContinue;
     public bool CanContinue => !disposed && battle != null && battle.CanContinueEffects &&
-        (player == null || player.isActiveAndEnabled) && (!hadActor || actor != null && actor.isActiveAndEnabled);
-    public CardPresentationContext(BattleManager owner, PresentationTarget actingTarget = PresentationTarget.Player)
+        (player == null || player.isActiveAndEnabled) && (!hadActor || actor != null && actor.isActiveAndEnabled) &&
+        (shouldContinue == null || shouldContinue());
+    public CardPresentationContext(BattleManager owner, PresentationTarget actingTarget = PresentationTarget.Player,
+        Func<bool> shouldContinue = null)
     {
         battle = owner;
+        this.shouldContinue = shouldContinue;
         player = owner != null ? owner.GetPlayer() : null;
         enemy = owner != null ? owner.GetTarget() : null;
         actor = actingTarget == PresentationTarget.Player ? player : enemy;
@@ -80,11 +84,6 @@ public sealed class CardPresentationContext : IDisposable
         source.Play();
         return source;
     }
-    internal void PlaySoundToEnd(AudioClip clip, float volume)
-    {
-        if (battle != null) battle.PlayPresentationOneShot(clip, volume);
-    }
-
     public void Release(GameObject item)
     {
         if (item == null) return;

@@ -1,0 +1,39 @@
+{
+  "name": "sewing-spider-needle-thread-v2",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "animatedNeedle": "near front needle",
+  "sourceArt": "../sewing-spider-idle-spritesheet.png",
+  "threading": {
+    "spriteSheet": "sewing-spider-thread-needle-spritesheet.png",
+    "preview": "sewing-spider-thread-needle-preview.gif",
+    "frameDurationMs": 60,
+    "durationMs": 1440,
+    "loop": false,
+    "threadedFrameIndex": 16,
+    "threadedTimeMs": 960,
+    "previewEndHoldMs": 480,
+    "motion": "Lifts one front needle while red thread feeds from the original spool and passes through its eye."
+  },
+  "threadedIdle": {
+    "spriteSheet": "sewing-spider-threaded-idle-spritesheet.png",
+    "preview": "sewing-spider-threaded-idle-preview.gif",
+    "frameDurationMs": 100,
+    "durationMs": 2400,
+    "loop": true,
+    "previewEndHoldMs": 0,
+    "motion": "Keeps the thread through the needle eye while the raised needle, loop, and body sway slightly."
+  },
+  "transition": "The last threading frame matches the first threaded idle frame.",
+  "threadMaterial": "The feed strand and eye connector use texture sampled from the original attached yarn. The loose loop matches its matte burgundy fibers."
+}

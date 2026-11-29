@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 442b980a20d253442b5c5b025f621ae5, type: 3}
+  m_Name: LanternMoth_Behavior
+  m_EditorClassIdentifier: 
+  actions:
+  - {fileID: 11400000, guid: ef1a35978cb242c40b1550f8830c501c, type: 2}
+  - {fileID: 11400000, guid: 6b59d3bd6ddea1a4a8e24bf54a99435c, type: 2}
+  selectionMode: 1
+  actionWeights:
+  - 66.6
+  - 33.4

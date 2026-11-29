@@ -1,0 +1,986 @@
+fileFormatVersion: 2
+guid: 9676bd57d00c20d47be782e868e0091d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5050843370185882183
+    second: OpenGustEffect_0
+  - first:
+      213: -3165461690438691144
+    second: OpenGustEffect_1
+  - first:
+      213: 4904434555359796865
+    second: OpenGustEffect_2
+  - first:
+      213: -8280685803395338023
+    second: OpenGustEffect_3
+  - first:
+      213: 8296788862464486145
+    second: OpenGustEffect_4
+  - first:
+      213: -3801664776033203809
+    second: OpenGustEffect_5
+  - first:
+      213: 2819188110847706763
+    second: OpenGustEffect_6
+  - first:
+      213: 3033912199209227958
+    second: OpenGustEffect_7
+  - first:
+      213: -5997503731112073972
+    second: OpenGustEffect_8
+  - first:
+      213: 6474553784112790235
+    second: OpenGustEffect_9
+  - first:
+      213: 5995255047840009459
+    second: OpenGustEffect_10
+  - first:
+      213: 2184815784690143637
+    second: OpenGustEffect_11
+  - first:
+      213: 1237535471832472890
+    second: OpenGustEffect_12
+  - first:
+      213: 7489133389263270611
+    second: OpenGustEffect_13
+  - first:
+      213: -1966097648528878510
+    second: OpenGustEffect_14
+  - first:
+      213: -6007864869370384494
+    second: OpenGustEffect_15
+  - first:
+      213: -3096854624762056387
+    second: OpenGustEffect_16
+  - first:
+      213: -279652191327076551
+    second: OpenGustEffect_17
+  - first:
+      213: -8835851998548926717
+    second: OpenGustEffect_18
+  - first:
+      213: -7159222619426599637
+    second: OpenGustEffect_19
+  - first:
+      213: -8608534457007252617
+    second: OpenGustEffect_20
+  - first:
+      213: -3404688299158224542
+    second: OpenGustEffect_21
+  - first:
+      213: -4588305876259845268
+    second: OpenGustEffect_22
+  - first:
+      213: 9111278819555585250
+    second: OpenGustEffect_23
+  - first:
+      213: -1272171283114919732
+    second: OpenGustEffect_24
+  - first:
+      213: 1160627243540562719
+    second: OpenGustEffect_25
+  - first:
+      213: 2565280619842871080
+    second: OpenGustEffect_26
+  - first:
+      213: 8249739167292828770
+    second: OpenGustEffect_27
+  - first:
+      213: -260513927293746125
+    second: OpenGustEffect_28
+  - first:
+      213: -2228711891078243188
+    second: OpenGustEffect_29
+  - first:
+      213: -5564515720542827416
+    second: OpenGustEffect_30
+  - first:
+      213: 752249173248342516
+    second: OpenGustEffect_31
+  - first:
+      213: -7673166536868264771
+    second: OpenGustEffect_32
+  - first:
+      213: -5020034111508111489
+    second: OpenGustEffect_33
+  - first:
+      213: 6529503764284994382
+    second: OpenGustEffect_34
+  - first:
+      213: -3546090176025740522
+    second: OpenGustEffect_35
+  - first:
+      213: 927382611942441574
+    second: OpenGustEffect_36
+  - first:
+      213: 7757785976299170412
+    second: OpenGustEffect_37
+  - first:
+      213: -1998038652962692444
+    second: OpenGustEffect_38
+  - first:
+      213: 6964584614870454031
+    second: OpenGustEffect_39
+  - first:
+      213: -361640718457208095
+    second: OpenGustEffect_40
+  - first:
+      213: -15636370427746051
+    second: OpenGustEffect_41
+  - first:
+      213: -8982862664520208602
+    second: OpenGustEffect_42
+  - first:
+      213: -3984672068662123134
+    second: OpenGustEffect_43
+  - first:
+      213: 5539076233412738120
+    second: OpenGustEffect_44
+  - first:
+      213: -6591659443348121129
+    second: OpenGustEffect_45
+  - first:
+      213: -6948691056175035839
+    second: OpenGustEffect_46
+  - first:
+      213: -6106256273182064077
+    second: OpenGustEffect_47
+  - first:
+      213: -1152388820362653591
+    second: OpenGustEffect_48
+  - first:
+      213: 2631451187639842177
+    second: OpenGustEffect_49
+  - first:
+      213: -4561147930996138420
+    second: OpenGustEffect_50
+  - first:
+      213: -7462548178169507083
+    second: OpenGustEffect_51
+  - first:
+      213: -3265597922309946331
+    second: OpenGustEffect_52
+  - first:
+      213: 6500055103571549764
+    second: OpenGustEffect_53
+  - first:
+      213: 2340271704571294747
+    second: OpenGustEffect_54
+  - first:
+      213: 3113619584158733696
+    second: OpenGustEffect_55
+  - first:
+      213: 6859019007997910402
+    second: OpenGustEffect_56
+  - first:
+      213: -2252797433967233561
+    second: OpenGustEffect_57
+  - first:
+      213: 7992266153631444772
+    second: OpenGustEffect_58
+  - first:
+      213: -4734031069471777272
+    second: OpenGustEffect_59
+  - first:
+      213: 5297807821886619266
+    second: OpenGustEffect_60
+  - first:
+      213: -5543310082113416630
+    second: OpenGustEffect_61
+  - first:
+      213: -2487539104103895867
+    second: OpenGustEffect_62
+  - first:
+      213: -100685344066106830
+    second: OpenGustEffect_63
+  - first:
+      213: -3500762660207694254
+    second: OpenGustEffect_64
+  - first:
+      213: -5175915750389579015
+    second: OpenGustEffect_65
+  - first:
+      213: -8331709882512479215
+    second: OpenGustEffect_66
+  - first:
+      213: -2658303983831506953
+    second: OpenGustEffect_67
+  - first:
+      213: 2022459552205762462
+    second: OpenGustEffect_68
+  - first:
+      213: 861928777605511947
+    second: OpenGustEffect_69
+  - first:
+      213: 268155041179674061
+    second: OpenGustEffect_70
+  - first:
+      213: 9109536031296140352
+    second: OpenGustEffect_71
+  - first:
+      213: 3124467217816809847
+    second: OpenGustEffect_72
+  - first:
+      213: 2617412670191696861
+    second: OpenGustEffect_73
+  - first:
+      213: -229775465963506120
+    second: OpenGustEffect_74
+  - first:
+      213: -8635747403342280439
+    second: OpenGustEffect_75
+  - first:
+      213: 2814439744499532775
+    second: OpenGustEffect_76
+  - first:
+      213: -7737237318424751507
+    second: OpenGustEffect_77
+  - first:
+      213: -569874956454831686
+    second: OpenGustEffect_78
+  - first:
+      213: -1022528031095700091
+    second: OpenGustEffect_79
+  - first:
+      213: 4307508500357523605
+    second: OpenGustEffect_80
+  - first:
+      213: -8016236904563499119
+    second: OpenGustEffect_81
+  - first:
+      213: -8155680709557501683
+    second: OpenGustEffect_82
+  - first:
+      213: 1277551790937352996
+    second: OpenGustEffect_83
+  - first:
+      213: -6653471361210132132
+    second: OpenGustEffect_84
+  - first:
+      213: 456969986149613773
+    second: OpenGustEffect_85
+  - first:
+      213: -8813491767171939156
+    second: OpenGustEffect_86
+  - first:
+      213: -5825626951705043257
+    second: OpenGustEffect_87
+  - first:
+      213: 599653531606847036
+    second: OpenGustEffect_88
+  - first:
+      213: -3244309896708749219
+    second: OpenGustEffect_89
+  - first:
+      213: -136403107194699181
+    second: OpenGustEffect_90
+  - first:
+      213: -3483497274724334630
+    second: OpenGustEffect_91
+  - first:
+      213: -5969873615902947859
+    second: OpenGustEffect_92
+  - first:
+      213: 767410998190291747
+    second: OpenGustEffect_93
+  - first:
+      213: -938645813665535556
+    second: OpenGustEffect_94
+  - first:
+      213: -2168956734204698003
+    second: OpenGustEffect_95
+  - first:
+      213: 126963714111944569
+    second: OpenGustEffect_96
+  - first:
+      213: 7952683442825152175
+    second: OpenGustEffect_97
+  - first:
+      213: 8747288986313585804
+    second: OpenGustEffect_98
+  - first:
+      213: -8382435583619892550
+    second: OpenGustEffect_99
+  - first:
+      213: -3825049291733547660
+    second: OpenGustEffect_100
+  - first:
+      213: -310959369908685847
+    second: OpenGustEffect_101
+  - first:
+      213: 3987851619612960279
+    second: OpenGustEffect_102
+  - first:
+      213: -6773958681332031052
+    second: OpenGustEffect_103
+  - first:
+      213: 8006392469680305965
+    second: OpenGustEffect_104
+  - first:
+      213: -3687648668887937420
+    second: OpenGustEffect_105
+  - first:
+      213: 4588885497014520874
+    second: OpenGustEffect_106
+  - first:
+      213: -5363959500750700682
+    second: OpenGustEffect_107
+  - first:
+      213: 7631565208585552749
+    second: OpenGustEffect_108
+  - first:
+      213: 2579310743488905892
+    second: OpenGustEffect_109
+  - first:
+      213: 5062114553710470579
+    second: OpenGustEffect_110
+  - first:
+      213: -2565482334585045977
+    second: OpenGustEffect_111
+  - first:
+      213: 6101401997892856325
+    second: OpenGustEffect_112
+  - first:
+      213: -8083484072619584827
+    second: OpenGustEffect_113
+  - first:
+      213: -3171874039440336020
+    second: OpenGustEffect_114
+  - first:
+      213: 7212230084507148495
+    second: OpenGustEffect_115
+  - first:
+      213: 3260527470303427091
+    second: OpenGustEffect_116
+  - first:
+      213: -4559891735945674867
+    second: OpenGustEffect_117
+  - first:
+      213: 9196133919639765987
+    second: OpenGustEffect_118
+  - first:
+      213: 8061746959368453096
+    second: OpenGustEffect_119
+  - first:
+      213: 9213125358365370479
+    second: OpenGustEffect_120
+  - first:
+      213: 3537106047020628573
+    second: OpenGustEffect_121
+  - first:
+      213: -5047564124269423044
+    second: OpenGustEffect_122
+  - first:
+      213: 581100942867942548
+    second: OpenGustEffect_123
+  - first:
+      213: -8562375611275195080
+    second: OpenGustEffect_124
+  - first:
+      213: -8107488666735965884
+    second: OpenGustEffect_125
+  - first:
+      213: 8069600733418441074
+    second: OpenGustEffect_126
+  - first:
+      213: -6074436286790396439
+    second: OpenGustEffect_127
+  - first:
+      213: 5464585616108161060
+    second: OpenGustEffect_128
+  - first:
+      213: -2514869875116090635
+    second: OpenGustEffect_129
+  - first:
+      213: 7582436596614714062
+    second: OpenGustEffect_130
+  - first:
+      213: -4705010388161975780
+    second: OpenGustEffect_131
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OpenGustEffect_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2432
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6b1753ba7b49d4aa56d9dce75b87fa
+      internalID: -1738666086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_001
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2432
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d303a5303386bf04cb97f657b8c1b167
+      internalID: -1813522931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_002
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2432
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b38462c0079b8049aaa29250199822d
+      internalID: 223420884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_003
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2432
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c2db2af0598a604c8dfac8c912b6a97
+      internalID: 517676445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1824
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1852c00caa174e04fa491f8ed907e007
+      internalID: 535161049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_005
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1824
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e5bf2dbb92460e479df19998ecb1ea9
+      internalID: 546629164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_006
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1824
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a07bae218baecc45bc58d5e812334bb
+      internalID: 295970115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_007
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1824
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 662437d23b672fb4d9cbbbf7fca6946f
+      internalID: 785258587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1216
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c8a745971b39d40b90a7f36cfe9e71
+      internalID: -2017487332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_009
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1216
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70c7d69d43160a49af0175ff9512b8e
+      internalID: 375166929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_010
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1216
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad6248b39e19414ba1af2ad193f1b53
+      internalID: 1354479152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_011
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1216
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f69f6e9be1a1f294fada0934b0016e4a
+      internalID: 1709884341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 608
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab7e875ca68d594285d89cee6cd757e
+      internalID: 1785773357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_013
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 608
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50907aeee138e9a4fa29ababbdbc54e3
+      internalID: -1780822633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_014
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 608
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de784b5cf3cd55b48aa76b3466b8e37e
+      internalID: -668087816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_015
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 608
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10d24493eb5e9d448ce085131b5da61
+      internalID: 1434160498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee69a184b7ef258458ec1afb8140fd49
+      internalID: -1752079100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_017
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f81f23d662abf4882e222611fdca05
+      internalID: 389122247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_018
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e3a9108078dcb1478a8b671f3c4e73f
+      internalID: 1434710947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenGustEffect_019
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 608
+      alignment: 9
+      pivot: {x: 0.8925781, y: 0.023026315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a85d6821e543f4996aeec62f9556a6
+      internalID: 1101878573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 22e71abd38ff59f40a29d1e680ff466f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OpenGustEffect_000: -1738666086
+      OpenGustEffect_001: -1813522931
+      OpenGustEffect_002: 223420884
+      OpenGustEffect_003: 517676445
+      OpenGustEffect_004: 535161049
+      OpenGustEffect_005: 546629164
+      OpenGustEffect_006: 295970115
+      OpenGustEffect_007: 785258587
+      OpenGustEffect_008: -2017487332
+      OpenGustEffect_009: 375166929
+      OpenGustEffect_010: 1354479152
+      OpenGustEffect_011: 1709884341
+      OpenGustEffect_012: 1785773357
+      OpenGustEffect_013: -1780822633
+      OpenGustEffect_014: -668087816
+      OpenGustEffect_015: 1434160498
+      OpenGustEffect_016: -1752079100
+      OpenGustEffect_017: 389122247
+      OpenGustEffect_018: 1434710947
+      OpenGustEffect_019: 1101878573
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

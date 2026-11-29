@@ -11,9 +11,10 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ec1dfd9560543dd4ab48922fcfc38429, type: 3}
   m_Name: LizardEncounter
-  m_EditorClassIdentifier:
-  displayName: "도마뱀"
-  behavior: {fileID: 11400000, guid: 446a5b677568aeb49860f965302336e4, type: 2}
+  m_EditorClassIdentifier: 
+  displayName: "\uB3C4\uB9C8\uBC40"
+  behavior: {fileID: 11400000, guid: 293ff07f0cda90649b05e717cd31eafe, type: 2}
   enemyPrefab: {fileID: 5708284767357650150, guid: 0db2f4e2c4ee1664aaa70559026b99fc, type: 3}
   enemyMaxHP: 50
   goldReward: 20
+  victoryConduit: {fileID: 0}

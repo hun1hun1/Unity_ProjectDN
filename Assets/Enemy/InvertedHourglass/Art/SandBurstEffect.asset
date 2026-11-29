@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: SandBurstEffect
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: 1259884969, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 934943273, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 626627582, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -406733938, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 1137708439, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 882495551, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -41292468, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -1780662481, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 421923940, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 1844392708, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -1945822621, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -210506837, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -248263643, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 1166945594, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -312225908, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 837277091, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 667905000, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: 1379525046, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -765208819, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  - {fileID: -1776853048, guid: dc7c26c5118d8b942a000ca0e03a5a44, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.95, y: 0.029605264}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

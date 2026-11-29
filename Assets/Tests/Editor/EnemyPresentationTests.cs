@@ -161,10 +161,74 @@ public class EnemyPresentationTests
         { Assert.That(step, Is.Not.Null); Assert.That(step.target, Is.EqualTo(PresentationTarget.Enemy)); }
         foreach (CardPresentationStep step in preset.afterImpact)
         { Assert.That(step, Is.Not.Null); Assert.That(step.target, Is.EqualTo(PresentationTarget.Enemy)); }
-        Assert.That(((MoveVisualPresentationStep)preset.beforeImpact[1]).offset.x, Is.LessThan(0));
+        Assert.That(preset.beforeImpact, Has.Length.EqualTo(2));
+        Assert.That(preset.afterImpact, Has.Length.EqualTo(2));
+        var prepare = (MoveVisualPresentationStep)preset.beforeImpact[0];
+        var lunge = (MoveVisualPresentationStep)preset.beforeImpact[1];
+        var hold = (WaitPresentationStep)preset.afterImpact[0];
+        var recover = (MoveVisualPresentationStep)preset.afterImpact[1];
+        Assert.That(prepare.offset, Is.EqualTo(new Vector2(.02f, 0)));
+        Assert.That(prepare.duration, Is.EqualTo(.05f));
+        Assert.That(lunge.offset, Is.EqualTo(new Vector2(-.08f, 0)));
+        Assert.That(lunge.rotation, Is.EqualTo(3));
+        Assert.That(lunge.duration, Is.EqualTo(.08f));
+        Assert.That(hold.duration, Is.EqualTo(.04f));
+        Assert.That(recover.offset, Is.EqualTo(Vector2.zero));
+        Assert.That(recover.duration, Is.EqualTo(.15f));
+
         EnemyAttackAction example = AssetDatabase.LoadAssetAtPath<EnemyAttackAction>("Assets/Enemy/Examples/MeleeAttack.asset");
         Assert.That(example, Is.Not.Null);
-        Assert.That(typeof(EnemyAction).GetField("presentation").GetValue(example), Is.SameAs(preset));
+        Assert.That(example.presentation, Is.SameAs(preset));
+        var slime = AssetDatabase.LoadAssetAtPath<EnemyAttackAction>("Assets/Enemy/Slime/Slime_Attack.asset");
+        Assert.That(slime, Is.Not.Null);
+        Assert.That(slime.presentation, Is.SameAs(preset));
+
+        var paperSoldier = AssetDatabase.LoadAssetAtPath<EnemyAttackAction>(
+            "Assets/Enemy/FoldedPaperSoldier/FoldedPaperSoldier_Attack_1.asset");
+        Assert.That(paperSoldier, Is.Not.Null);
+        CollectionAssert.AreEqual(preset.beforeImpact, paperSoldier.presentation.beforeImpact);
+        Assert.That(paperSoldier.presentation.afterImpact, Has.Length.EqualTo(preset.afterImpact.Length + 1));
+        for (int i = 0; i < preset.afterImpact.Length; i++)
+            Assert.That(paperSoldier.presentation.afterImpact[i], Is.SameAs(preset.afterImpact[i]));
+        Assert.That(paperSoldier.presentation.afterImpact[preset.afterImpact.Length], Is.TypeOf<PlaySpritePresentationStep>());
+    }
+
+    [Test] public void EnemyMeleeWithRecoilHasItsOwnStepsAndKeepsTheImageAngleFixed()
+    {
+        var original = AssetDatabase.LoadAssetAtPath<CardPresentation>("Assets/CardPresentations/EnemyMelee.asset");
+        var preset = AssetDatabase.LoadAssetAtPath<CardPresentation>("Assets/CardPresentations/EnemyMeleeWithRecoil.asset");
+        Assert.That(preset, Is.Not.Null);
+        preset.Validate();
+        Assert.That(preset.beforeImpact, Has.Length.EqualTo(2));
+        Assert.That(preset.afterImpact, Has.Length.EqualTo(3));
+        Assert.That(preset.afterImpact[0], Is.TypeOf<WaitPresentationStep>());
+        var originalSteps = new HashSet<CardPresentationStep>(original.beforeImpact);
+        originalSteps.UnionWith(original.afterImpact);
+        foreach (var step in preset.beforeImpact)
+        {
+            Assert.That(step.target, Is.EqualTo(PresentationTarget.Enemy));
+            Assert.That(originalSteps.Contains(step), Is.False, step.name);
+        }
+        foreach (var step in preset.afterImpact)
+        {
+            Assert.That(step.target, Is.EqualTo(PresentationTarget.Enemy));
+            Assert.That(originalSteps.Contains(step), Is.False, step.name);
+        }
+        var prepare = (MoveVisualPresentationStep)preset.beforeImpact[0];
+        var lunge = (MoveVisualPresentationStep)preset.beforeImpact[1];
+        var recoil = (MoveVisualPresentationStep)preset.afterImpact[1];
+        var settle = (MoveVisualPresentationStep)preset.afterImpact[2];
+        Assert.That(prepare.offset.x, Is.EqualTo(.035f));
+        Assert.That(lunge.offset.x, Is.EqualTo(-.17f));
+        Assert.That(lunge.duration, Is.EqualTo(.075f));
+        Assert.That(recoil.offset.x, Is.EqualTo(.025f));
+        Assert.That(settle.offset, Is.EqualTo(Vector2.zero));
+        foreach (var step in new[] { prepare, lunge, recoil, settle })
+        {
+            Assert.That(step.offset.y, Is.Zero);
+            Assert.That(step.rotation, Is.Zero);
+            Assert.That(step.relativeToSize, Is.True);
+        }
     }
     [UnityTest] public IEnumerator SceneTurnWaitsForEnemyRecoveryBeforePlayerTurn()
     {

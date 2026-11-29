@@ -1,0 +1,51 @@
+{
+  "name": "broken-bell-charged-strike-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "broken-bell-charged-strike-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Charged-Idle-v1/broken-bell-charged-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "exitPose": {
+    "spriteSheet": "../broken-bell-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "motion": "Recoils from a charged hold and strikes left in a bright discharge. A large pressure wave and a shorter echo spread left as the fissure fades back to idle.",
+  "cues": {
+    "discharge": { "frameIndex": 10, "timeMs": 600 },
+    "echoWave": { "frameIndex": 14, "timeMs": 840 },
+    "recoverySettled": { "frameIndex": 33, "timeMs": 1980 }
+  },
+  "shockwave": {
+    "spriteSheet": "broken-bell-charged-strike-wave-spritesheet.png",
+    "frameWidth": 960,
+    "frameHeight": 576,
+    "columns": 4,
+    "rows": 5,
+    "frameCount": 20,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 10,
+    "lastBodyFrameIndex": 29,
+    "offsetFromBodyTopLeftPx": [-496, 154],
+    "pivotNormalized": [0.9166666666666666, 0.017361111111111112],
+    "layer": "behindBody"
+  },
+  "preview": {
+    "file": "broken-bell-charged-strike-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7392275923092239149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.59999996
+--- !u!114 &-6986258797744796822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: a198867f52803f048b7a31cc6a284900, type: 2}
+  waitForCompletion: 0
+--- !u!114 &-1118828577508955838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 1.1999999
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5406f5db20089d841b129677ae76cfa3, type: 3}
+  m_Name: LockedGatekeeper_Closed_Debuff
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: LockedGatekeeper_Closed_Debuff
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: 6189468407764733061}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  followUp: {fileID: 0}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  status: {fileID: 11400000, guid: 40d2adcdec0a416c93bc81c875bc353b, type: 2}
+  turns: 3
+  buffPower: 1
+  target: 1
+--- !u!114 &4479556788620817329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.000000059604645
+--- !u!114 &5647039019373789769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a162b8437b014715af9f229ac9ae462c, type: 3}
+  m_Name: SpawnVfxPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  prefab: {fileID: 1156347260912855987, guid: 13c3653d2ba59ea4bb1f9bb8aa538ca5, type: 3}
+  offset: {x: 0, y: 0}
+  duration: 0
+  fitToActorFrame: 1
+  normalizedFrame:
+    serializedVersion: 2
+    x: -0.7291667
+    y: 0.041666668
+    width: 1.3333334
+    height: 0.8125
+  behindActor: 0
+--- !u!114 &6189468407764733061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: LockedGatekeeper_Closed_Debuff_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -6986258797744796822}
+  - {fileID: -7392275923092239149}
+  - {fileID: 5647039019373789769}
+  - {fileID: 4479556788620817329}
+  afterImpact:
+  - {fileID: -1118828577508955838}

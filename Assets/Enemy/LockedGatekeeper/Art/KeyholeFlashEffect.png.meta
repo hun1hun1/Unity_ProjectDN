@@ -1,0 +1,549 @@
+fileFormatVersion: 2
+guid: 209ce846e0ab5304da1a719939fee8af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2725269310033702214
+    second: KeyholeFlashEffect_0
+  - first:
+      213: -2871382044744749219
+    second: KeyholeFlashEffect_1
+  - first:
+      213: -4734355551510936854
+    second: KeyholeFlashEffect_2
+  - first:
+      213: 2219366794151059430
+    second: KeyholeFlashEffect_3
+  - first:
+      213: 5833817149179247309
+    second: KeyholeFlashEffect_4
+  - first:
+      213: 7311101224046551461
+    second: KeyholeFlashEffect_5
+  - first:
+      213: -7489450651900526243
+    second: KeyholeFlashEffect_6
+  - first:
+      213: 7478700807746761577
+    second: KeyholeFlashEffect_7
+  - first:
+      213: -2695842946436813132
+    second: KeyholeFlashEffect_8
+  - first:
+      213: -2789040822187412366
+    second: KeyholeFlashEffect_9
+  - first:
+      213: 8384625582524151133
+    second: KeyholeFlashEffect_10
+  - first:
+      213: 3212492775748083480
+    second: KeyholeFlashEffect_11
+  - first:
+      213: -490419650410343125
+    second: KeyholeFlashEffect_12
+  - first:
+      213: 6705347969334406457
+    second: KeyholeFlashEffect_13
+  - first:
+      213: 5735341878464686026
+    second: KeyholeFlashEffect_14
+  - first:
+      213: -1646587187820595401
+    second: KeyholeFlashEffect_15
+  - first:
+      213: 6708155370669502617
+    second: KeyholeFlashEffect_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1872
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa82849485167d48a66f453d19c5b30
+      internalID: -823466605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_001
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1872
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a6cb6764c90c374b990783a4d0fb953
+      internalID: 1291515057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_002
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1872
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cbe0cd5c1a01624c9f820216e1c0995
+      internalID: 940178579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_003
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1872
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2922b9bdff45c44a8ca7f7416236e0f
+      internalID: 1336116477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba185d99c0031af49a176551d8f586f1
+      internalID: 392764827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_005
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1248
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cad14d0e366d024eb85ae92acb79d19
+      internalID: 1732990361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_006
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1248
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fabbf63157b4bed40a426a29d3e6b4e6
+      internalID: 482176923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_007
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1248
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7adf979d10ce7644a9c43e6c023a311
+      internalID: -958776054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc6b247e8eea99644a040e7ed3f0a738
+      internalID: 396896957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_009
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 624
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 762970a6bf7c6f747a49c04bff12dff9
+      internalID: -988090684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_010
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 624
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6491691c6017de8488b6a7d8e9fdfab5
+      internalID: -1351227778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_011
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 624
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8815a62c249b83c49babe25c62804b1d
+      internalID: 1715565817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41b044bb5e700294a81680a3e705d312
+      internalID: -901136443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_013
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd999b3f97d38554992d409a511fcee3
+      internalID: -918168899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_014
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88e603e1bd5a9a4d8486c26fc81f104
+      internalID: 262577278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KeyholeFlashEffect_015
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 624
+      alignment: 9
+      pivot: {x: 0.921875, y: 0.025641026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451e6968215d50d4a9fdddfa421e8305
+      internalID: -303638832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f60430d05c350a2408f1fbed51f1f8de
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KeyholeFlashEffect_000: -823466605
+      KeyholeFlashEffect_001: 1291515057
+      KeyholeFlashEffect_002: 940178579
+      KeyholeFlashEffect_003: 1336116477
+      KeyholeFlashEffect_004: 392764827
+      KeyholeFlashEffect_005: 1732990361
+      KeyholeFlashEffect_006: 482176923
+      KeyholeFlashEffect_007: -958776054
+      KeyholeFlashEffect_008: 396896957
+      KeyholeFlashEffect_009: -988090684
+      KeyholeFlashEffect_010: -1351227778
+      KeyholeFlashEffect_011: 1715565817
+      KeyholeFlashEffect_012: -901136443
+      KeyholeFlashEffect_013: -918168899
+      KeyholeFlashEffect_014: 262577278
+      KeyholeFlashEffect_015: -303638832
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

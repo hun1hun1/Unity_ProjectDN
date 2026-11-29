@@ -1,0 +1,52 @@
+{
+  "name": "locked-gatekeeper-debris-vortex-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 7,
+  "frameCount": 42,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2520,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-debris-vortex-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Open-Suction-Idle-v2/locked-gatekeeper-open-suction-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "endPose": "wide-open-suction-idle",
+  "motion": "The wide-open gate pulls in wood and metal fragments. They circle in front of the gate, sweep left three times, and disappear into the doorway as the orbit tightens.",
+  "cues": {
+    "debrisDrawnIn": { "frameIndex": 2, "timeMs": 120 },
+    "vortexFormed": { "frameIndex": 10, "timeMs": 600 },
+    "firstSweep": { "frameIndex": 14, "timeMs": 840 },
+    "secondSweep": { "frameIndex": 20, "timeMs": 1200 },
+    "thirdSweep": { "frameIndex": 25, "timeMs": 1500 },
+    "collapseBegins": { "frameIndex": 28, "timeMs": 1680 },
+    "idleMatched": { "frameIndex": 38, "timeMs": 2280 }
+  },
+  "vortexEffect": {
+    "spriteSheet": "locked-gatekeeper-debris-vortex-fx-spritesheet.png",
+    "frameWidth": 960,
+    "frameHeight": 576,
+    "columns": 4,
+    "rows": 9,
+    "frameCount": 36,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 2,
+    "lastBodyFrameIndex": 37,
+    "offsetFromBodyTopLeftPx": [-306, 158],
+    "pivotNormalized": [0.71875, 0.024305555555555556],
+    "layer": "inFrontOfBody"
+  },
+  "preview": {
+    "file": "locked-gatekeeper-debris-vortex-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

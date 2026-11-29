@@ -1,6 +1,6 @@
 # 적 프리팹과 전투 화면
 
-구성 확인일 2026-11-25
+구성 확인일은 2026-11-30입니다.
 
 맵에서 선택한 전투 데이터의 적 프리팹을 BattleScene에 생성한다. 이미지·애니메이션·캐릭터 HP와 상태창은 프리팹에 포함하고, 전투 화면 공통 행동 예고는 생성한 적에 다시 연결한다.
 
@@ -12,13 +12,13 @@
 - 생성과 전투 대상 연결: `BattleManager.ConfigureEncounter()`
 - 맵에서 선택한 전투 적용: `RunBattleBridge`
 
-슬라임·허수아비·도마뱀과 신규 적 9종의 프리팹에 `BattleCharacterPresentation`과 `UISpriteAnimator`를 연결했다. 적은 실루엣에 따라 Small·Normal·Large 프로필을 선택하고 공용 전투 HUD를 사용한다. 깨진 종은 Small, 접힌 종이병정은 Normal, 양철 나무꾼은 Large를 사용한다. 전투 패턴이 정해질 때까지 프리팹에는 기존 테스트 행동을 사용한다. [신규 적 스프라이트와 대기 애니메이션](CharacterPresentation.md#신규-적-스프라이트와-대기-애니메이션)
+슬라임·허수아비·도마뱀과 신규 적 9종의 프리팹에 `BattleCharacterPresentation`과 `UISpriteAnimator`를 연결했다. 적은 실루엣에 따라 Small·Normal·Large 프로필을 선택하고 공용 전투 HUD를 사용한다. 깨진 종은 Small, 접힌 종이병정은 Normal, 양철 나무꾼은 Large를 사용한다. 프리팹의 기본 `Behavior_Test` 참조는 단독 실행에 쓰이며, 런에서 조우가 설정되면 해당 적의 전용 행동을 적용한다. [신규 적 스프라이트와 대기 애니메이션](CharacterPresentation.md#신규-적-스프라이트와-대기-애니메이션)
 
 1층에는 전반부 일반 4종, 후반부 일반 5종, 엘리트 전용 3종의 프리팹을 각 조우 풀에 연결했다. 허수아비는 후반부 일반 조우에 등장한다. 13번 보스 조우는 `LockedGatekeeper.prefab`을 사용한다. 잠긴 문지기에는 왼쪽을 향한 대기 애니메이션과 Large 크기 프로필을 연결했다. [1층 조우 목록](MapSystem.md#조우-순서) · [보스 조우 에셋](../Assets/MapData/FirstFloorBossEncounter.asset)
 
 ## 사망 모션 연결
 
-현재 1층 적 프리팹 13종의 `BattleCharacterPresentation`에 각 사망 애니메이션을 지정했다. `Assets/CharacterPresentation/Animations/<적 이름>Defeat.asset`은 해당 적의 `Defeat.png`에서 분할한 스프라이트 16개를 참조한다. 전투에서 적이 죽으면 이 순서대로 한 번 재생한 뒤 보상창이 나타난다. [적별 동작과 재생 시간](CharacterPresentation.md#적-사망-모션) · [보스 사망 애니메이션 에셋 예시](../Assets/CharacterPresentation/Animations/LockedGatekeeperDefeat.asset)
+1층 적 프리팹 13종의 `BattleCharacterPresentation`에 기본 사망 애니메이션을 지정했다. `Assets/CharacterPresentation/Animations/<적 이름>Defeat.asset`은 각 적의 `Defeat.png`에서 분할한 16프레임을 참조한다. 잠긴 문지기는 문 열기를 끝낸 뒤부터 단계 에셋에 지정한 24프레임 열린 사망 모션을 사용한다. 사망 모션이 끝나면 보상창이 표시된다. [적별 동작과 재생 시간](CharacterPresentation.md#적-사망-모션) · [문지기 단계 에셋](../Assets/Enemy/LockedGatekeeper/LockedGatekeeper_HealthPhase.asset)
 
 ## 다른 적 추가
 
@@ -29,7 +29,7 @@
 5. `Create → Map → Battle Encounter`로 전투 데이터를 만들고 `Enemy Prefab`, `Behavior`, `Enemy Max HP`, `Gold Reward`를 지정한다.
 6. 사용할 층의 `FloorMapDefinition` 전투 풀에 전투 데이터를 등록한다. 노드에 선택된 전투 데이터와 프리팹은 전투 화면에서도 그대로 사용한다.
 
-전투 데이터의 HP와 행동 설정이 해당 전투의 기준이다. 1층 적의 HP와 행동을 바꾸려면 [1층 에셋](../Assets/MapData/FirstFloor.asset)의 `Normal Battles`, `Late Normal Battles`, `Elite Battles`, `Boss Battles`에서 해당 조우를 열어 `Enemy Max HP`와 `Behavior`를 수정한다. 현재 1층에 등록된 조우는 HP 50과 공용 `Behavior_Test`를 사용한다. 특정 적의 패턴만 바꾸려면 그 조우의 `Behavior`에 별도 행동 목록을 지정한다. 프리팹의 기본 HP나 행동이 다르더라도 선택된 전투 데이터를 먼저 적용하고 활성화한다. 이미지·애니메이션과 내부 오브젝트 구조는 프리팹의 구성을 그대로 사용한다. 기본 애니메이션은 활성화 후 재생되며, 공격·피격 등 행동별 트리거 호출은 별도 연결이 필요하다.
+전투 데이터의 HP와 행동 설정이 해당 전투의 기준이다. 1층 적의 HP와 행동을 바꾸려면 [1층 에셋](../Assets/MapData/FirstFloor.asset)의 `Normal Battles`, `Late Normal Battles`, `Elite Battles`, `Boss Battles`에서 해당 조우를 열어 `Enemy Max HP`와 `Behavior`를 수정한다. 1층 조우 13개는 최대 HP 50과 적별 전용 행동 목록을 사용한다. 선택한 전투 데이터를 인스턴스에 먼저 적용한 뒤 활성화하고, 행동별 공격·자세 전환 연출은 각 행동의 `Presentation`에서 재생한다. [적 행동 연출](CardPresentations.md#적-행동-연출)
 
 루트는 공통 생성 영역 안에서 배치하고, 외형의 별도 이동·확대가 필요하면 시각 요소를 자식으로 구성하여 그 자식에 애니메이션을 적용할 수 있다. HP UI까지 함께 움직이게 할지는 프리팹 구조에서 결정한다.
 

@@ -1,0 +1,33 @@
+{
+  "name": "inverted-hourglass-self-sprinkle-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "inverted-hourglass-self-sprinkle-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Half-Turn-v1/inverted-hourglass-half-turn-spritesheet.png",
+    "frameIndex": 35
+  },
+  "endPose": "inverted",
+  "motion": "The inverted hourglass sends two short jets of sand upward, then the grains arc inward and land on its own glass and frame before fading.",
+  "cues": {
+    "sandSprayed": { "frameIndex": 9, "timeMs": 540 },
+    "sandLands": { "frameIndex": 21, "timeMs": 1260 },
+    "sandSettled": { "frameIndex": 34, "timeMs": 2040 }
+  },
+  "preview": {
+    "file": "inverted-hourglass-self-sprinkle-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

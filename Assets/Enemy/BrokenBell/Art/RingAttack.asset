@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: RingAttack
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: 2118610527, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 490416171, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -1495978087, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -1220327391, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -377944841, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1501053529, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1183800150, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 340899494, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1124401160, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1001530824, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -628916245, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1598490911, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -566461357, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1995289698, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -650430446, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 620376811, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -162078952, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 432827263, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -1241887098, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1578628740, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 185901012, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 2039811531, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -1121843, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -1932319095, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -1861773280, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 117725958, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1040102621, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1967055462, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: -894059995, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  - {fileID: 1224264582, guid: 745f95e317b3e9c4f8fafad440570f82, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.5, y: 0.0625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

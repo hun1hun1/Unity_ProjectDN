@@ -47,18 +47,24 @@ public class MapChoiceCardUI : MonoBehaviour, IPointerEnterHandler, IPointerExit
 
     public void OnPointerEnter(PointerEventData eventData)
     {
-        if (!pointerInside) hoverMistElapsed = 0f;
+        if (!pointerInside)
+        {
+            hoverMistElapsed = 0f;
+            if (!revealing && CanHover()) GameSfx.Play(SfxId.MapChoiceHover);
+        }
         pointerInside = true;
     }
 
     public void OnPointerExit(PointerEventData eventData) => pointerInside = false;
 
+    private bool CanHover() => button != null && button.isActiveAndEnabled && button.IsInteractable() &&
+        !DeckOverviewUI.BlocksBattleInput && !SettingsUI.BlocksBattleInput && !CardInspectionUI.BlocksGameplayInput;
+
     private void LateUpdate()
     {
         if (revealing || (!pointerInside && hoverProgress == 0f)) return;
 
-        if (!button.isActiveAndEnabled || !button.IsInteractable() || DeckOverviewUI.BlocksBattleInput ||
-            SettingsUI.BlocksBattleInput || CardInspectionUI.BlocksGameplayInput)
+        if (!CanHover())
         {
             SetHoverProgress(0f);
             hoverMistElapsed = HoverMistDuration;

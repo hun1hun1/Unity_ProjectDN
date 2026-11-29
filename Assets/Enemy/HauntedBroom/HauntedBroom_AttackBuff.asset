@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6633405447038268863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: 1c9a4dda7ca127644a1eee743126325d, type: 2}
+  waitForCompletion: 0
+--- !u!114 &-4912577304890348883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.36
+--- !u!114 &-4303609009007773303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a162b8437b014715af9f229ac9ae462c, type: 3}
+  m_Name: SpawnVfxPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  prefab: {fileID: 4342712069547238037, guid: 3726cad756429114aa5e54624251c3cd, type: 3}
+  offset: {x: 0, y: 0}
+  duration: 0.35
+--- !u!114 &-2385939351837263935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5406f5db20089d841b129677ae76cfa3, type: 3}
+  m_Name: Ward
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: 
+  iconSet: {fileID: 0}
+  presentation: {fileID: 0}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  status: {fileID: 11400000, guid: 189d2f4e25a54dda883ff652dd785ab5, type: 2}
+  turns: 0
+  buffPower: 1
+  target: 0
+--- !u!114 &-511761263457284233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: HauntedBroom_AttackBuff_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -6633405447038268863}
+  - {fileID: -4912577304890348883}
+  - {fileID: 2465548708871553546}
+  afterImpact:
+  - {fileID: -4303609009007773303}
+  - {fileID: 616238611496891314}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7faa536cd042e4cb3cec2dd1e75a61, type: 3}
+  m_Name: HauntedBroom_AttackBuff
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 21300000, guid: 542c14f7ab980c740aff895cff8deea4, type: 3}
+  actionName: HauntedBroom_AttackBuff
+  iconSet: {fileID: 0}
+  presentation: {fileID: -511761263457284233}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  actions:
+  - {fileID: 9216430888709493766}
+  - {fileID: -2385939351837263935}
+--- !u!114 &616238611496891314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.72999996
+--- !u!114 &2465548708871553546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ac82979531e4355bfcba8788c0ed454, type: 3}
+  m_Name: PlaySoundPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  sfxId: 0
+  clip: {fileID: 8300000, guid: 19ab01a4f28904540902185a34e33a08, type: 3}
+  volume: 1
+  waitForCompletion: 0
+  finishPlayingAfterPresentation: 1
+--- !u!114 &9216430888709493766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95406dc8777b282499c8869b64befe2a, type: 3}
+  m_Name: Attack
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: 
+  iconSet: {fileID: 0}
+  presentation: {fileID: 0}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  damage: 5

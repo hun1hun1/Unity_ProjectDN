@@ -35,7 +35,15 @@ public class DeckCardHoverUI : MonoBehaviour, IPointerEnterHandler, IPointerExit
         initialized = true;
     }
 
-    public void OnPointerEnter(PointerEventData eventData) { if (!CardInspectionUI.BlocksGameplayInput && !SettingsUI.BlocksBattleInput) pointerInside = true; }
+    public void OnPointerEnter(PointerEventData eventData)
+    {
+        if (!isActiveAndEnabled || pointerInside || CardInspectionUI.BlocksGameplayInput || SettingsUI.BlocksBattleInput)
+            return;
+
+        pointerInside = true;
+        GameSfx.Play(SfxId.CardHover);
+    }
+
     public void OnPointerExit(PointerEventData eventData) { pointerInside = false; }
 
     public void ResetHover()

@@ -1,0 +1,31 @@
+{
+  "name": "locked-gatekeeper-door-open-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-door-open-spritesheet.png",
+  "sourceArt": "../locked-gatekeeper-idle-spritesheet.png",
+  "endPose": "wide-open",
+  "openAnglesDegrees": { "left": 121, "right": 126 },
+  "motion": "The keyhole brightens as the locking plate slides right. Both doors swing past the jambs and hold wide open, fully revealing the dark doorway.",
+  "cues": {
+    "lockSlides": { "frameIndex": 5, "timeMs": 300 },
+    "doorsStartOpening": { "frameIndex": 9, "timeMs": 540 },
+    "wideOpenReached": { "frameIndex": 27, "timeMs": 1620 }
+  },
+  "preview": {
+    "file": "locked-gatekeeper-door-open-preview.gif",
+    "loops": true,
+    "endHoldMs": 600
+  }
+}

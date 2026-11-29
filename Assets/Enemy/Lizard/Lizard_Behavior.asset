@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 442b980a20d253442b5c5b025f621ae5, type: 3}
+  m_Name: Lizard_Behavior
+  m_EditorClassIdentifier: 
+  actions:
+  - {fileID: 11400000, guid: b405f23d941239146855a5a157016675, type: 2}
+  - {fileID: 11400000, guid: 89c7c323b54456a43a3e2ac485b174d4, type: 2}
+  - {fileID: 11400000, guid: ed8a7f2454502ea4ca2d2584c59a50ed, type: 2}
+  selectionMode: 0

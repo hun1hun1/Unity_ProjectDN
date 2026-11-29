@@ -1,0 +1,40 @@
+{
+  "name": "lizard-tail-slam-v1",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 1200,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "spriteSheet": "lizard-tail-slam-spritesheet.png",
+  "sourceArt": "../Idle-v1/frames/lizard-idle-00.png",
+  "motion": "Raises the tail, slaps the floor behind the body once, rebounds, and returns to the idle pose.",
+  "impactFrameIndex": 8,
+  "impactTimeMs": 400,
+  "dustEffect": {
+    "file": "lizard-tail-slam-dust.png",
+    "width": 384,
+    "height": 384,
+    "pivotNormalized": [
+      0.5,
+      0.3125
+    ],
+    "startTimeMs": 400,
+    "previewDurationMs": 350
+  },
+  "preview": {
+    "file": "lizard-tail-slam-preview.gif",
+    "loops": true,
+    "endHoldMs": 550
+  }
+}

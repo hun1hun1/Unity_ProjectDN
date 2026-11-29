@@ -1,0 +1,1681 @@
+fileFormatVersion: 2
+guid: ffd92ea8c6b89694499b8fb65068fb26
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1756670051935732977
+    second: SelfSandSprinkle_0
+  - first:
+      213: -6604581498230921077
+    second: SelfSandSprinkle_1
+  - first:
+      213: 8287373698446446411
+    second: SelfSandSprinkle_2
+  - first:
+      213: 1345105834907609533
+    second: SelfSandSprinkle_3
+  - first:
+      213: -6830067882912984781
+    second: SelfSandSprinkle_4
+  - first:
+      213: -4359653328087249846
+    second: SelfSandSprinkle_5
+  - first:
+      213: 8144049791711048429
+    second: SelfSandSprinkle_6
+  - first:
+      213: 8175939683784221912
+    second: SelfSandSprinkle_7
+  - first:
+      213: 800857586040548324
+    second: SelfSandSprinkle_8
+  - first:
+      213: -9066333151103652919
+    second: SelfSandSprinkle_9
+  - first:
+      213: 1555580084398944271
+    second: SelfSandSprinkle_10
+  - first:
+      213: -5608037174450499170
+    second: SelfSandSprinkle_11
+  - first:
+      213: 7052794971512963798
+    second: SelfSandSprinkle_12
+  - first:
+      213: -1681083015615786458
+    second: SelfSandSprinkle_13
+  - first:
+      213: 6622400360515108765
+    second: SelfSandSprinkle_14
+  - first:
+      213: -8580155623242932535
+    second: SelfSandSprinkle_15
+  - first:
+      213: 7494015793905181716
+    second: SelfSandSprinkle_16
+  - first:
+      213: -5980109854061648545
+    second: SelfSandSprinkle_17
+  - first:
+      213: -9109589923504263442
+    second: SelfSandSprinkle_18
+  - first:
+      213: 857283164069018425
+    second: SelfSandSprinkle_19
+  - first:
+      213: -8236181628547135358
+    second: SelfSandSprinkle_20
+  - first:
+      213: -6921227049673304708
+    second: SelfSandSprinkle_21
+  - first:
+      213: -8792492230483860960
+    second: SelfSandSprinkle_22
+  - first:
+      213: -2286596544576397259
+    second: SelfSandSprinkle_23
+  - first:
+      213: -2736838545988917934
+    second: SelfSandSprinkle_24
+  - first:
+      213: -7210303454623047087
+    second: SelfSandSprinkle_25
+  - first:
+      213: -1759250294864323758
+    second: SelfSandSprinkle_26
+  - first:
+      213: -7054124502690877754
+    second: SelfSandSprinkle_27
+  - first:
+      213: -6171022831221272908
+    second: SelfSandSprinkle_28
+  - first:
+      213: 3652347738801824609
+    second: SelfSandSprinkle_29
+  - first:
+      213: 5139486344611880142
+    second: SelfSandSprinkle_30
+  - first:
+      213: 8531976309450974351
+    second: SelfSandSprinkle_31
+  - first:
+      213: -7419449525605319108
+    second: SelfSandSprinkle_32
+  - first:
+      213: 7340315695405657787
+    second: SelfSandSprinkle_33
+  - first:
+      213: -5640254008354885953
+    second: SelfSandSprinkle_34
+  - first:
+      213: -4897075354405427290
+    second: SelfSandSprinkle_35
+  - first:
+      213: -6105289973367163717
+    second: SelfSandSprinkle_36
+  - first:
+      213: -5450810424197300573
+    second: SelfSandSprinkle_37
+  - first:
+      213: 8844098485254299685
+    second: SelfSandSprinkle_38
+  - first:
+      213: 3590947058045720944
+    second: SelfSandSprinkle_39
+  - first:
+      213: -6215360543099220315
+    second: SelfSandSprinkle_40
+  - first:
+      213: 4190285442977693483
+    second: SelfSandSprinkle_41
+  - first:
+      213: -7623840135968112284
+    second: SelfSandSprinkle_42
+  - first:
+      213: -6924397748228991438
+    second: SelfSandSprinkle_43
+  - first:
+      213: 3433645738262605184
+    second: SelfSandSprinkle_44
+  - first:
+      213: -8211708830674101508
+    second: SelfSandSprinkle_45
+  - first:
+      213: 3753375552325155228
+    second: SelfSandSprinkle_46
+  - first:
+      213: 7096477446351141868
+    second: SelfSandSprinkle_47
+  - first:
+      213: 3064860886331961227
+    second: SelfSandSprinkle_48
+  - first:
+      213: 8308171284158939947
+    second: SelfSandSprinkle_49
+  - first:
+      213: 6498104541117577179
+    second: SelfSandSprinkle_50
+  - first:
+      213: 4798106999754205794
+    second: SelfSandSprinkle_51
+  - first:
+      213: 4380561984036384906
+    second: SelfSandSprinkle_52
+  - first:
+      213: 4218852572194019096
+    second: SelfSandSprinkle_53
+  - first:
+      213: -9009602503632824145
+    second: SelfSandSprinkle_54
+  - first:
+      213: 9014592748206181485
+    second: SelfSandSprinkle_55
+  - first:
+      213: 8717126567833700800
+    second: SelfSandSprinkle_56
+  - first:
+      213: 3526638274594194283
+    second: SelfSandSprinkle_57
+  - first:
+      213: -2576620525308008909
+    second: SelfSandSprinkle_58
+  - first:
+      213: 9182325639595778299
+    second: SelfSandSprinkle_59
+  - first:
+      213: -4398341484942276481
+    second: SelfSandSprinkle_60
+  - first:
+      213: -6807136823897845814
+    second: SelfSandSprinkle_61
+  - first:
+      213: -563303189337451368
+    second: SelfSandSprinkle_62
+  - first:
+      213: 8938882342493489729
+    second: SelfSandSprinkle_63
+  - first:
+      213: -1326268051063951225
+    second: SelfSandSprinkle_64
+  - first:
+      213: 8605873740656005900
+    second: SelfSandSprinkle_65
+  - first:
+      213: 1698337504618728583
+    second: SelfSandSprinkle_66
+  - first:
+      213: 6040544109582470930
+    second: SelfSandSprinkle_67
+  - first:
+      213: 5795379505804382334
+    second: SelfSandSprinkle_68
+  - first:
+      213: -5857250316463068240
+    second: SelfSandSprinkle_69
+  - first:
+      213: 7410312819001082006
+    second: SelfSandSprinkle_70
+  - first:
+      213: 7412507229628712687
+    second: SelfSandSprinkle_71
+  - first:
+      213: -4584931316944407885
+    second: SelfSandSprinkle_72
+  - first:
+      213: -60506412136430000
+    second: SelfSandSprinkle_73
+  - first:
+      213: -1328378544564547887
+    second: SelfSandSprinkle_74
+  - first:
+      213: 2447172503513571103
+    second: SelfSandSprinkle_75
+  - first:
+      213: 8168458442160342813
+    second: SelfSandSprinkle_76
+  - first:
+      213: 6192186793299748604
+    second: SelfSandSprinkle_77
+  - first:
+      213: -8653241888589529260
+    second: SelfSandSprinkle_78
+  - first:
+      213: 2572364505360042121
+    second: SelfSandSprinkle_79
+  - first:
+      213: 5990056424266699715
+    second: SelfSandSprinkle_80
+  - first:
+      213: -4019089657233899826
+    second: SelfSandSprinkle_81
+  - first:
+      213: -4467003570118324024
+    second: SelfSandSprinkle_82
+  - first:
+      213: 3626442301813279358
+    second: SelfSandSprinkle_83
+  - first:
+      213: -5498196705052204320
+    second: SelfSandSprinkle_84
+  - first:
+      213: 6223511384141963356
+    second: SelfSandSprinkle_85
+  - first:
+      213: -82742972047024411
+    second: SelfSandSprinkle_86
+  - first:
+      213: 2172369739452743402
+    second: SelfSandSprinkle_87
+  - first:
+      213: -3494655511558839842
+    second: SelfSandSprinkle_88
+  - first:
+      213: -5683993746328250886
+    second: SelfSandSprinkle_89
+  - first:
+      213: 3030818357844300567
+    second: SelfSandSprinkle_90
+  - first:
+      213: -5724512136320347254
+    second: SelfSandSprinkle_91
+  - first:
+      213: -2259075328676371815
+    second: SelfSandSprinkle_92
+  - first:
+      213: -8184832605326789990
+    second: SelfSandSprinkle_93
+  - first:
+      213: -7557629481511832334
+    second: SelfSandSprinkle_94
+  - first:
+      213: -3217454883944007149
+    second: SelfSandSprinkle_95
+  - first:
+      213: 4933881520671355034
+    second: SelfSandSprinkle_96
+  - first:
+      213: -8271745131344391604
+    second: SelfSandSprinkle_97
+  - first:
+      213: 1622325737474432834
+    second: SelfSandSprinkle_98
+  - first:
+      213: 6395833722689127130
+    second: SelfSandSprinkle_99
+  - first:
+      213: -7552616303228545130
+    second: SelfSandSprinkle_100
+  - first:
+      213: 1406308319737228430
+    second: SelfSandSprinkle_101
+  - first:
+      213: -2336167822590295559
+    second: SelfSandSprinkle_102
+  - first:
+      213: 3519034525505501841
+    second: SelfSandSprinkle_103
+  - first:
+      213: 3118702250753952614
+    second: SelfSandSprinkle_104
+  - first:
+      213: -1568179650567573064
+    second: SelfSandSprinkle_105
+  - first:
+      213: -6523903650378490196
+    second: SelfSandSprinkle_106
+  - first:
+      213: 7203434524196782014
+    second: SelfSandSprinkle_107
+  - first:
+      213: 5794143942368015200
+    second: SelfSandSprinkle_108
+  - first:
+      213: -5841196338528583529
+    second: SelfSandSprinkle_109
+  - first:
+      213: 9223289808643412810
+    second: SelfSandSprinkle_110
+  - first:
+      213: -2769142694577636565
+    second: SelfSandSprinkle_111
+  - first:
+      213: -3992674992794259873
+    second: SelfSandSprinkle_112
+  - first:
+      213: -7798284834037893669
+    second: SelfSandSprinkle_113
+  - first:
+      213: -7755286322894756859
+    second: SelfSandSprinkle_114
+  - first:
+      213: -4635797415010769408
+    second: SelfSandSprinkle_115
+  - first:
+      213: -9063307231692979632
+    second: SelfSandSprinkle_116
+  - first:
+      213: -407834879748836869
+    second: SelfSandSprinkle_117
+  - first:
+      213: 8151661777202349715
+    second: SelfSandSprinkle_118
+  - first:
+      213: 9144107454810641039
+    second: SelfSandSprinkle_119
+  - first:
+      213: 2431927681279354353
+    second: SelfSandSprinkle_120
+  - first:
+      213: -8447056255228493998
+    second: SelfSandSprinkle_121
+  - first:
+      213: 5613130671016585518
+    second: SelfSandSprinkle_122
+  - first:
+      213: 4894564807163406398
+    second: SelfSandSprinkle_123
+  - first:
+      213: -8816022748630840273
+    second: SelfSandSprinkle_124
+  - first:
+      213: -5405792437517228730
+    second: SelfSandSprinkle_125
+  - first:
+      213: -4495247875912682371
+    second: SelfSandSprinkle_126
+  - first:
+      213: -3875398752190348814
+    second: SelfSandSprinkle_127
+  - first:
+      213: -8465957916290577387
+    second: SelfSandSprinkle_128
+  - first:
+      213: -4804190078326585061
+    second: SelfSandSprinkle_129
+  - first:
+      213: 3160803430297833513
+    second: SelfSandSprinkle_130
+  - first:
+      213: -2115629364905291421
+    second: SelfSandSprinkle_131
+  - first:
+      213: -6432383345205184310
+    second: SelfSandSprinkle_132
+  - first:
+      213: -3063525814573933674
+    second: SelfSandSprinkle_133
+  - first:
+      213: -4677901166941776712
+    second: SelfSandSprinkle_134
+  - first:
+      213: -2361134392929757576
+    second: SelfSandSprinkle_135
+  - first:
+      213: 4130710901236060032
+    second: SelfSandSprinkle_136
+  - first:
+      213: 4603054307888486085
+    second: SelfSandSprinkle_137
+  - first:
+      213: -6060208019828502193
+    second: SelfSandSprinkle_138
+  - first:
+      213: 2890632061223250523
+    second: SelfSandSprinkle_139
+  - first:
+      213: 75273771370269679
+    second: SelfSandSprinkle_140
+  - first:
+      213: 8671103321091694765
+    second: SelfSandSprinkle_141
+  - first:
+      213: -4430361650615400600
+    second: SelfSandSprinkle_142
+  - first:
+      213: -6188896537300457292
+    second: SelfSandSprinkle_143
+  - first:
+      213: -6920685192911257023
+    second: SelfSandSprinkle_144
+  - first:
+      213: 7072900226200209530
+    second: SelfSandSprinkle_145
+  - first:
+      213: 7837967013102629089
+    second: SelfSandSprinkle_146
+  - first:
+      213: 1581836156303759911
+    second: SelfSandSprinkle_147
+  - first:
+      213: -1828779921285949177
+    second: SelfSandSprinkle_148
+  - first:
+      213: -8567801773067020419
+    second: SelfSandSprinkle_149
+  - first:
+      213: -5109051280921475083
+    second: SelfSandSprinkle_150
+  - first:
+      213: -8236434883999381317
+    second: SelfSandSprinkle_151
+  - first:
+      213: -218772184180895862
+    second: SelfSandSprinkle_152
+  - first:
+      213: -8641826184533240687
+    second: SelfSandSprinkle_153
+  - first:
+      213: 7172859268109130067
+    second: SelfSandSprinkle_154
+  - first:
+      213: -2479431561046426202
+    second: SelfSandSprinkle_155
+  - first:
+      213: 8154430416028409000
+    second: SelfSandSprinkle_156
+  - first:
+      213: -8308722282944403250
+    second: SelfSandSprinkle_157
+  - first:
+      213: 7745580705810339350
+    second: SelfSandSprinkle_158
+  - first:
+      213: 6354422293141177472
+    second: SelfSandSprinkle_159
+  - first:
+      213: -7820224740018389551
+    second: SelfSandSprinkle_160
+  - first:
+      213: 5800373370242154626
+    second: SelfSandSprinkle_161
+  - first:
+      213: 6389211327867075499
+    second: SelfSandSprinkle_162
+  - first:
+      213: -481633558551763256
+    second: SelfSandSprinkle_163
+  - first:
+      213: -1197704583265075074
+    second: SelfSandSprinkle_164
+  - first:
+      213: 2378932370424688899
+    second: SelfSandSprinkle_165
+  - first:
+      213: 9189185719394590879
+    second: SelfSandSprinkle_166
+  - first:
+      213: 5571763622969932348
+    second: SelfSandSprinkle_167
+  - first:
+      213: -684069913936481234
+    second: SelfSandSprinkle_168
+  - first:
+      213: -8490230250062748554
+    second: SelfSandSprinkle_169
+  - first:
+      213: -4130230581220047809
+    second: SelfSandSprinkle_170
+  - first:
+      213: 1797883767151779617
+    second: SelfSandSprinkle_171
+  - first:
+      213: 2718637103048190185
+    second: SelfSandSprinkle_172
+  - first:
+      213: -9032790923957773115
+    second: SelfSandSprinkle_173
+  - first:
+      213: 5209692241274134275
+    second: SelfSandSprinkle_174
+  - first:
+      213: -6364250470065441042
+    second: SelfSandSprinkle_175
+  - first:
+      213: 4088309803278716274
+    second: SelfSandSprinkle_176
+  - first:
+      213: 5270924817399650001
+    second: SelfSandSprinkle_177
+  - first:
+      213: -6840656987399274444
+    second: SelfSandSprinkle_178
+  - first:
+      213: -177502693244850720
+    second: SelfSandSprinkle_179
+  - first:
+      213: 3890930709005339505
+    second: SelfSandSprinkle_180
+  - first:
+      213: 4553693322831754307
+    second: SelfSandSprinkle_181
+  - first:
+      213: 3769867080334169181
+    second: SelfSandSprinkle_182
+  - first:
+      213: 8634625937021988085
+    second: SelfSandSprinkle_183
+  - first:
+      213: 5921502841678096617
+    second: SelfSandSprinkle_184
+  - first:
+      213: 3210498424703618208
+    second: SelfSandSprinkle_185
+  - first:
+      213: -1740163223531442298
+    second: SelfSandSprinkle_186
+  - first:
+      213: -5287620497383697924
+    second: SelfSandSprinkle_187
+  - first:
+      213: -4035125909624203183
+    second: SelfSandSprinkle_188
+  - first:
+      213: -1435327837350873574
+    second: SelfSandSprinkle_189
+  - first:
+      213: 9194087588128382731
+    second: SelfSandSprinkle_190
+  - first:
+      213: -7388026128068671681
+    second: SelfSandSprinkle_191
+  - first:
+      213: 845156118270268601
+    second: SelfSandSprinkle_192
+  - first:
+      213: 5147238298448794159
+    second: SelfSandSprinkle_193
+  - first:
+      213: 1009561130344616402
+    second: SelfSandSprinkle_194
+  - first:
+      213: -3619976200195185879
+    second: SelfSandSprinkle_195
+  - first:
+      213: -8760568068015395695
+    second: SelfSandSprinkle_196
+  - first:
+      213: 7337685798323387496
+    second: SelfSandSprinkle_197
+  - first:
+      213: 4661543212496152492
+    second: SelfSandSprinkle_198
+  - first:
+      213: -8242093766650549950
+    second: SelfSandSprinkle_199
+  - first:
+      213: -8558552128962667556
+    second: SelfSandSprinkle_200
+  - first:
+      213: -1846564995753920861
+    second: SelfSandSprinkle_201
+  - first:
+      213: 1300676618679584063
+    second: SelfSandSprinkle_202
+  - first:
+      213: 4317953621356580203
+    second: SelfSandSprinkle_203
+  - first:
+      213: 5857817201956456420
+    second: SelfSandSprinkle_204
+  - first:
+      213: 8758214342283728003
+    second: SelfSandSprinkle_205
+  - first:
+      213: 8246320707688930120
+    second: SelfSandSprinkle_206
+  - first:
+      213: -2146679575647914461
+    second: SelfSandSprinkle_207
+  - first:
+      213: -7462668508018071118
+    second: SelfSandSprinkle_208
+  - first:
+      213: 1772018744515105412
+    second: SelfSandSprinkle_209
+  - first:
+      213: -8031769029809860868
+    second: SelfSandSprinkle_210
+  - first:
+      213: -3213182215780570712
+    second: SelfSandSprinkle_211
+  - first:
+      213: 9010337571378615237
+    second: SelfSandSprinkle_212
+  - first:
+      213: 3969005557416848685
+    second: SelfSandSprinkle_213
+  - first:
+      213: -271583173872862483
+    second: SelfSandSprinkle_214
+  - first:
+      213: -6352263811442771801
+    second: SelfSandSprinkle_215
+  - first:
+      213: -5735182005972400701
+    second: SelfSandSprinkle_216
+  - first:
+      213: 1243735680984457238
+    second: SelfSandSprinkle_217
+  - first:
+      213: -6158102457780199944
+    second: SelfSandSprinkle_218
+  - first:
+      213: 6352205731095082623
+    second: SelfSandSprinkle_219
+  - first:
+      213: 8907294744794003675
+    second: SelfSandSprinkle_220
+  - first:
+      213: -8940456390295501559
+    second: SelfSandSprinkle_221
+  - first:
+      213: 484298026420717872
+    second: SelfSandSprinkle_222
+  - first:
+      213: -3988045896597952044
+    second: SelfSandSprinkle_223
+  - first:
+      213: -2245079868212245314
+    second: SelfSandSprinkle_224
+  - first:
+      213: -1003803814188581163
+    second: SelfSandSprinkle_225
+  - first:
+      213: 683696553766783351
+    second: SelfSandSprinkle_226
+  - first:
+      213: 1209132337036069502
+    second: SelfSandSprinkle_227
+  - first:
+      213: 5280011941940631758
+    second: SelfSandSprinkle_228
+  - first:
+      213: 8640501764221931999
+    second: SelfSandSprinkle_229
+  - first:
+      213: -4575447055372570711
+    second: SelfSandSprinkle_230
+  - first:
+      213: -912884262972157581
+    second: SelfSandSprinkle_231
+  - first:
+      213: -8218381961501429505
+    second: SelfSandSprinkle_232
+  - first:
+      213: 7117620573278714713
+    second: SelfSandSprinkle_233
+  - first:
+      213: -3236645812748261910
+    second: SelfSandSprinkle_234
+  - first:
+      213: -3432593678576314948
+    second: SelfSandSprinkle_235
+  - first:
+      213: -3262215208663615019
+    second: SelfSandSprinkle_236
+  - first:
+      213: -7695287898648082477
+    second: SelfSandSprinkle_237
+  - first:
+      213: -7318759073277436932
+    second: SelfSandSprinkle_238
+  - first:
+      213: 1580665459499534398
+    second: SelfSandSprinkle_239
+  - first:
+      213: 3437958760177013099
+    second: SelfSandSprinkle_240
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SelfSandSprinkle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ddccc8cea38e045b66b18db641f4f0
+      internalID: -480239200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_001
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c50c3a1cb01cc50458a81421adc585e6
+      internalID: 2045844156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_002
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bffb720ace3b534a9b34abc0c73367e
+      internalID: 1619630300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_003
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4966018f394b38248bc1a2292053ff03
+      internalID: -2052390283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_004
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ab013114029f414a99d9a88dead9243
+      internalID: 2006082834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_005
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e31b06c7e8d9cf04badd313aa73fe88b
+      internalID: 1449953341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ad2e4c4be354534586523b09b90e2aa
+      internalID: 2031897436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_007
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8feb0734050c19248ab7b17f6fe3bfaa
+      internalID: 1107257206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda5fd589db61ed4ca22ab60cd677d2a
+      internalID: 1548337766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_009
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cec21ffe2aac734fb69a48a5699fae4
+      internalID: 800991788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_010
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2376b51c54d6547ba091f8010ad6e5
+      internalID: -1182260021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_011
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0de8206c77c45d145906c4286adcb829
+      internalID: 1819189872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e2f591ca76d0e42b7a18fa4b57a976
+      internalID: 426768356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_013
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c3a9eacec52fc4cb4746933d1996f6
+      internalID: 182574340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_014
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b9fa16d0918b7a49b6ef84e50e849ff
+      internalID: 1028985304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_015
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a301a59164d754a8603e44fecdf8e8
+      internalID: -2110499979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_016
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75785503604db54ca4366fa7d1e9dce
+      internalID: -186046678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_017
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d214147ce5c7dd4895eb53b63e5258f
+      internalID: 1350978129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2108835f57bf740b5fdf18f6841393
+      internalID: -2075866769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_019
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ab422384f6ae7408e1a644823d614e
+      internalID: 670660172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80efe944321c94b4fa5b47893c811604
+      internalID: -1751672413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_021
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92999965ea19efd4ea4c804db6a70dd9
+      internalID: 821245558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_022
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2472eb98ef6079b4b9fadfec52cebb40
+      internalID: 653341478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_023
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4877518698e139e4d8887723b07a35a4
+      internalID: -1486530289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 476bc7421008c00429c7f7a27d18ea04
+      internalID: -1762541504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_025
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7038d2d9042d8443b96f0a4171d54e5
+      internalID: -2036747397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_026
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd579befdf9e454a909bd8ecf2f2645
+      internalID: 727096179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_027
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db6d23e32efe7a94f8d29220aab5e1fa
+      internalID: -1177053350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_028
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1fdb0dacdcf6d6488f6814fb693bbc5
+      internalID: 719202253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_029
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4cdde2c13fd5e846802a913bea881c1
+      internalID: 1748464523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3b7299ae37041499266f1ee716f4aa
+      internalID: 1689092327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_031
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6898d8ac36dd0df4381cd7e3754cf137
+      internalID: 517623061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_032
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d2288f596bf1934692fab7b5768a8ab
+      internalID: -1582042310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_033
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29d31a47eaffa7a45b1c77fc531be5a4
+      internalID: -845172744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_034
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09cf27ac8c5a92941bd535616a8ffc70
+      internalID: 1133519187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelfSandSprinkle_035
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a807f449b76a74c957b4a9aaa4aaf3
+      internalID: -559633497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a57b90e846cfb8e48ad784a251e56a32
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SelfSandSprinkle_000: -480239200
+      SelfSandSprinkle_001: 2045844156
+      SelfSandSprinkle_002: 1619630300
+      SelfSandSprinkle_003: -2052390283
+      SelfSandSprinkle_004: 2006082834
+      SelfSandSprinkle_005: 1449953341
+      SelfSandSprinkle_006: 2031897436
+      SelfSandSprinkle_007: 1107257206
+      SelfSandSprinkle_008: 1548337766
+      SelfSandSprinkle_009: 800991788
+      SelfSandSprinkle_010: -1182260021
+      SelfSandSprinkle_011: 1819189872
+      SelfSandSprinkle_012: 426768356
+      SelfSandSprinkle_013: 182574340
+      SelfSandSprinkle_014: 1028985304
+      SelfSandSprinkle_015: -2110499979
+      SelfSandSprinkle_016: -186046678
+      SelfSandSprinkle_017: 1350978129
+      SelfSandSprinkle_018: -2075866769
+      SelfSandSprinkle_019: 670660172
+      SelfSandSprinkle_020: -1751672413
+      SelfSandSprinkle_021: 821245558
+      SelfSandSprinkle_022: 653341478
+      SelfSandSprinkle_023: -1486530289
+      SelfSandSprinkle_024: -1762541504
+      SelfSandSprinkle_025: -2036747397
+      SelfSandSprinkle_026: 727096179
+      SelfSandSprinkle_027: -1177053350
+      SelfSandSprinkle_028: 719202253
+      SelfSandSprinkle_029: 1748464523
+      SelfSandSprinkle_030: 1689092327
+      SelfSandSprinkle_031: 517623061
+      SelfSandSprinkle_032: -1582042310
+      SelfSandSprinkle_033: -845172744
+      SelfSandSprinkle_034: 1133519187
+      SelfSandSprinkle_035: -559633497
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

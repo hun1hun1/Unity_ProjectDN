@@ -1,0 +1,30 @@
+{
+  "name": "broken-bell-crack-charge-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "broken-bell-crack-charge-spritesheet.png",
+  "sourceArt": "../broken-bell-idle-spritesheet.png",
+  "motion": "The shell holds still while the clapper vibrates. Amber light builds from the chipped lip to the top of the fissure, and the bell stays charged.",
+  "endPose": "charged",
+  "cues": {
+    "clapperVibration": { "frameIndex": 3, "timeMs": 180 },
+    "fissureIgnition": { "frameIndex": 4, "timeMs": 240 },
+    "chargeReady": { "frameIndex": 24, "timeMs": 1440 }
+  },
+  "preview": {
+    "file": "broken-bell-crack-charge-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

@@ -41,12 +41,13 @@ public class BattleManager : MonoBehaviour
     private CardUI resolvingCard;
     private Player boundPlayer;
     private Enemy boundEnemy;
-    private AudioSource presentationAudio;
     private readonly MulliganSystem mulligans = new MulliganSystem();
     public MulliganSystem Mulligans => mulligans;
     public DelayedEffectSystem DelayedEffects { get; } = new DelayedEffectSystem();
     public CardData CurrentEffectCard { get; private set; }
-    public bool BlocksCardInteraction => isResolvingEffects || (turnBanner != null && turnBanner.IsShowing);
+    public bool BlocksCardInteraction => isResolvingEffects || target != null && target.IsChangingPhase ||
+        (turnBanner != null && turnBanner.IsShowing);
+    internal bool IsResolvingCard => resolvingCard != null;
     public bool CanContinueEffects => isActiveAndEnabled && currentState != BattleState.BattleEnd;
     public bool HasOtherCardUses => activeCardUses > (resolvingCard != null ? 1 : 0);
     public bool HandsAreMoving => HandIsMoving(dreamCardHand) || HandIsMoving(nightmareCardHand);
@@ -123,21 +124,6 @@ public class BattleManager : MonoBehaviour
         }
     }
 
-    internal void PlayPresentationOneShot(AudioClip clip, float volume)
-    {
-        if (presentationAudio == null)
-        {
-            var audioObject = new GameObject("Battle Presentation Audio");
-            audioObject.transform.SetParent(transform, false);
-            presentationAudio = audioObject.AddComponent<AudioSource>();
-            presentationAudio.playOnAwake = false;
-            presentationAudio.spatialBlend = 0f;
-            audioObject.AddComponent<SettingsAudioSource>();
-        }
-
-        presentationAudio.PlayOneShot(clip, volume);
-    }
-
     public void RunEffectRoutine(IEnumerator sequence) => EffectSequence.Start(this, LockedEffects(sequence));
 
     private IEnumerator LockedEffects(IEnumerator sequence)
@@ -187,8 +173,8 @@ public class BattleManager : MonoBehaviour
         mulligans.Cancel();
         if (player != null) player.ContinuousCards.ResetForBattle();
         if (target != null) target.ContinuousCards.ResetForBattle();
-        if (player != null) player.StatusEffects.ClearBuffs();
-        if (target != null) target.StatusEffects.ClearBuffs();
+        if (player != null) player.StatusEffects.ClearBattleEndStatuses();
+        if (target != null) target.StatusEffects.ClearBattleEndStatuses();
         isResolvingEffects = false;
         CardInspectionUI.CloseForBattleEnd();
         BattleEnded?.Invoke(Result);
@@ -654,6 +640,7 @@ public class BattleManager : MonoBehaviour
         }
 
         ChangeState(BattleState.PlayerTurnEnd);
+        GameSfx.Play(SfxId.TurnEnd);
 
         while (activeCardUses > 0)
             yield return null;
@@ -768,9 +755,12 @@ public class BattleManager : MonoBehaviour
             if (turnBanner != null) yield return turnBanner.ShowEnemyTurn();
             if (!CanContinueEffects) yield break;
 
+            while (CanContinueEffects && target.IsChangingPhase) yield return null;
+            if (!CanContinueEffects) yield break;
             ChangeState(BattleState.EnemyTurn);
             target.ResetBlock();
             yield return target.EnemyTurnRoutine(this);
+            while (CanContinueEffects && target.IsChangingPhase) yield return null;
             if (CanContinueEffects) EndEnemyTurn();
         }
         finally { isResolvingEffects = previousResolving; }

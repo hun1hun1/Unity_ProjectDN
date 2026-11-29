@@ -1,0 +1,26 @@
+{
+  "name": "inverted-hourglass-sand-gathered-idle-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 100,
+  "frameRate": 10,
+  "durationMs": 2400,
+  "loop": true,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "inverted-hourglass-sand-gathered-idle-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Sand-Gather-v1/inverted-hourglass-sand-gather-spritesheet.png",
+    "frameIndex": 35
+  },
+  "motion": "The hourglass gently hovers. Sand stays in the upper bulb, with a few loose grains drifting near the tip.",
+  "preview": {
+    "file": "inverted-hourglass-sand-gathered-idle-preview.gif",
+    "loops": true
+  }
+}

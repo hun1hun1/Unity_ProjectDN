@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: TailSlam
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: 759798462, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -1099788515, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -1389832807, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -424626829, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -222940743, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 1209252567, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 13126169, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 1401407353, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 2009616699, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 1324136528, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -222714608, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 510002202, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 1094481947, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 718935335, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -606062949, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -1543481985, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -2037999784, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -429775553, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -106794985, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: 917050967, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -258588676, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -405051132, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -1612308279, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  - {fileID: -2116222020, guid: ec48f67617d9ef543aaaaca31dc9c215, type: 3}
+  frameDuration: 0.05
+  groundPivot: {x: 0.5, y: 0.0625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5406f5db20089d841b129677ae76cfa3, type: 3}
+  m_Name: TinWoodcutter_Buff
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 21300000, guid: b87b9a4b8d70e1a45a345125df1a60bc, type: 3}
+  actionName: TinWoodcutter_Buff
+  iconSet: {fileID: 0}
+  presentation: {fileID: 2296759450131853441}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  followUp: {fileID: 0}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  status: {fileID: 11400000, guid: de6908b4e216433fbc014f03e07d1f38, type: 2}
+  turns: 0
+  buffPower: 2
+  target: 0
+--- !u!114 &2004849557963791387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.6999999
+--- !u!114 &2296759450131853441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: TinWoodcutter_Buff_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: 6171138885287612655}
+  - {fileID: 4168885794781971069}
+  afterImpact:
+  - {fileID: 2004849557963791387}
+--- !u!114 &4168885794781971069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 1.4
+--- !u!114 &6171138885287612655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: 3ea77c4e28a25f44eb97b7bb24f8b6c8, type: 2}
+  waitForCompletion: 0

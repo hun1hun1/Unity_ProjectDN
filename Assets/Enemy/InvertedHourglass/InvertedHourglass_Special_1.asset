@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6912531703165739299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: InvertedHourglass_Special_1_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -6003047077674277536}
+  - {fileID: 1918202070559351524}
+  afterImpact:
+  - {fileID: 2548906024759790670}
+--- !u!114 &-6003047077674277536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: cd0ba2b50a2148841a6f3c54fabfa478, type: 2}
+  waitForCompletion: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13e0c7a8823df7f4491456d3790f402e, type: 3}
+  m_Name: InvertedHourglass_Special_1
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 21300000, guid: 2da86c7759df1f9418ff467c1cd58b43, type: 3}
+  actionName: InvertedHourglass_Special_1
+  iconSet: {fileID: 0}
+  presentation: {fileID: -6912531703165739299}
+  replaceIdleAfterAction: 1
+  idleAfterAction: {fileID: 11400000, guid: 09796c395f6d86f42ac4f0df0f5e26cd, type: 2}
+  followUp: {fileID: 11400000, guid: de97d83aa551c384780958e592da86aa, type: 2}
+  followUpChance: 1
+  returnToDefaultIdle: {fileID: 0}
+  description: "\uBAA8\uB798\uC2DC\uACC4\uAC00 \uB4A4\uC9D1\uD788\uACE0 \uB2E4\uC74C
+    \uD134\uC5D0 \uC790\uC2E0\uC5D0\uAC8C \uBAA8\uB798\uB97C \uBFCC\uB9BD\uB2C8\uB2E4"
+--- !u!114 &1918202070559351524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.72
+--- !u!114 &2548906024759790670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 1.4399998

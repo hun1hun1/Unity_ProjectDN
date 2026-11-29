@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: 12266013be1c5d94a9a7a123d2c6311e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2544841501708222919
+    second: ThresholdHandEffect_0
+  - first:
+      213: 8224461779156001502
+    second: ThresholdHandEffect_1
+  - first:
+      213: 5402786145145974081
+    second: ThresholdHandEffect_2
+  - first:
+      213: -422323925152583047
+    second: ThresholdHandEffect_3
+  - first:
+      213: 1207249930792718191
+    second: ThresholdHandEffect_4
+  - first:
+      213: -7568899434891234099
+    second: ThresholdHandEffect_5
+  - first:
+      213: -4559873641494095552
+    second: ThresholdHandEffect_6
+  - first:
+      213: 70148640976910558
+    second: ThresholdHandEffect_7
+  - first:
+      213: -4165252497638008639
+    second: ThresholdHandEffect_8
+  - first:
+      213: -2378935027533715826
+    second: ThresholdHandEffect_9
+  - first:
+      213: -6481033682363633188
+    second: ThresholdHandEffect_10
+  - first:
+      213: -105398193436979876
+    second: ThresholdHandEffect_11
+  - first:
+      213: 4015846874353952735
+    second: ThresholdHandEffect_12
+  - first:
+      213: 313796197157257095
+    second: ThresholdHandEffect_13
+  - first:
+      213: -6357926731114479131
+    second: ThresholdHandEffect_14
+  - first:
+      213: -8826077533766985475
+    second: ThresholdHandEffect_15
+  - first:
+      213: -2148570703189731914
+    second: ThresholdHandEffect_16
+  - first:
+      213: 8937348950464379231
+    second: ThresholdHandEffect_17
+  - first:
+      213: 6112362492162196230
+    second: ThresholdHandEffect_18
+  - first:
+      213: -8286519499787756782
+    second: ThresholdHandEffect_19
+  - first:
+      213: 4275019325714472225
+    second: ThresholdHandEffect_20
+  - first:
+      213: 1269630523756561349
+    second: ThresholdHandEffect_21
+  - first:
+      213: -1169382765670419000
+    second: ThresholdHandEffect_22
+  - first:
+      213: -3384760552105229812
+    second: ThresholdHandEffect_23
+  - first:
+      213: -1374204375928502112
+    second: ThresholdHandEffect_24
+  - first:
+      213: -3903615866111711435
+    second: ThresholdHandEffect_25
+  - first:
+      213: 3069659148958055975
+    second: ThresholdHandEffect_26
+  - first:
+      213: 3790655008851211627
+    second: ThresholdHandEffect_27
+  - first:
+      213: 7138560538344259040
+    second: ThresholdHandEffect_28
+  - first:
+      213: -2066343477178387915
+    second: ThresholdHandEffect_29
+  - first:
+      213: 6842719859438598212
+    second: ThresholdHandEffect_30
+  - first:
+      213: -3159529829145884140
+    second: ThresholdHandEffect_31
+  - first:
+      213: -1089678355677134129
+    second: ThresholdHandEffect_32
+  - first:
+      213: 1021286854002134832
+    second: ThresholdHandEffect_33
+  - first:
+      213: 3773588986031167515
+    second: ThresholdHandEffect_34
+  - first:
+      213: 3591407254533046826
+    second: ThresholdHandEffect_35
+  - first:
+      213: 1487329059746509649
+    second: ThresholdHandEffect_36
+  - first:
+      213: 2512474265956359984
+    second: ThresholdHandEffect_37
+  - first:
+      213: 6541365127843671312
+    second: ThresholdHandEffect_38
+  - first:
+      213: -2146211480974515900
+    second: ThresholdHandEffect_39
+  - first:
+      213: -4154057618712780110
+    second: ThresholdHandEffect_40
+  - first:
+      213: 6241142552965394532
+    second: ThresholdHandEffect_41
+  - first:
+      213: 3769843246122040079
+    second: ThresholdHandEffect_42
+  - first:
+      213: 5700535709350139474
+    second: ThresholdHandEffect_43
+  - first:
+      213: -5168289479106744734
+    second: ThresholdHandEffect_44
+  - first:
+      213: -5565456918095638617
+    second: ThresholdHandEffect_45
+  - first:
+      213: -2880882312268181583
+    second: ThresholdHandEffect_46
+  - first:
+      213: -7875121519338738211
+    second: ThresholdHandEffect_47
+  - first:
+      213: -6998168941145221183
+    second: ThresholdHandEffect_48
+  - first:
+      213: 4281612095475666582
+    second: ThresholdHandEffect_49
+  - first:
+      213: -7988943515815540296
+    second: ThresholdHandEffect_50
+  - first:
+      213: -3421231610584598057
+    second: ThresholdHandEffect_51
+  - first:
+      213: -955942270213200170
+    second: ThresholdHandEffect_52
+  - first:
+      213: -1996314977156979120
+    second: ThresholdHandEffect_53
+  - first:
+      213: -2532273256335889691
+    second: ThresholdHandEffect_54
+  - first:
+      213: 6363277353017575742
+    second: ThresholdHandEffect_55
+  - first:
+      213: 7267975078167176080
+    second: ThresholdHandEffect_56
+  - first:
+      213: 6115436160795044800
+    second: ThresholdHandEffect_57
+  - first:
+      213: 8746348898144687482
+    second: ThresholdHandEffect_58
+  - first:
+      213: -6453633226975546248
+    second: ThresholdHandEffect_59
+  - first:
+      213: -144550524417478292
+    second: ThresholdHandEffect_60
+  - first:
+      213: -5117109948544102463
+    second: ThresholdHandEffect_61
+  - first:
+      213: 3461762489115853080
+    second: ThresholdHandEffect_62
+  - first:
+      213: -2937836098139362993
+    second: ThresholdHandEffect_63
+  - first:
+      213: 3776843571677076688
+    second: ThresholdHandEffect_64
+  - first:
+      213: -3307751856066179351
+    second: ThresholdHandEffect_65
+  - first:
+      213: -3602842250894486735
+    second: ThresholdHandEffect_66
+  - first:
+      213: -228129504011777908
+    second: ThresholdHandEffect_67
+  - first:
+      213: -7897034174730386346
+    second: ThresholdHandEffect_68
+  - first:
+      213: -3806111039150789246
+    second: ThresholdHandEffect_69
+  - first:
+      213: -1295420355902488217
+    second: ThresholdHandEffect_70
+  - first:
+      213: -426386826744366905
+    second: ThresholdHandEffect_71
+  - first:
+      213: -142708272263479532
+    second: ThresholdHandEffect_72
+  - first:
+      213: 3467961128924006884
+    second: ThresholdHandEffect_73
+  - first:
+      213: -4705375844515466359
+    second: ThresholdHandEffect_74
+  - first:
+      213: -916616863905676120
+    second: ThresholdHandEffect_75
+  - first:
+      213: 751911381575556987
+    second: ThresholdHandEffect_76
+  - first:
+      213: 2615584844330616295
+    second: ThresholdHandEffect_77
+  - first:
+      213: -921461434389861808
+    second: ThresholdHandEffect_78
+  - first:
+      213: 824919780474243381
+    second: ThresholdHandEffect_79
+  - first:
+      213: 1611130918619679450
+    second: ThresholdHandEffect_80
+  - first:
+      213: 6710141424025980527
+    second: ThresholdHandEffect_81
+  - first:
+      213: -5654787773171050020
+    second: ThresholdHandEffect_82
+  - first:
+      213: -8575051077205899488
+    second: ThresholdHandEffect_83
+  - first:
+      213: -3370345064045061619
+    second: ThresholdHandEffect_84
+  - first:
+      213: -310546618376434336
+    second: ThresholdHandEffect_85
+  - first:
+      213: 5804169999624715976
+    second: ThresholdHandEffect_86
+  - first:
+      213: -7321171123680880538
+    second: ThresholdHandEffect_87
+  - first:
+      213: 3231908418749896888
+    second: ThresholdHandEffect_88
+  - first:
+      213: -649968228630140856
+    second: ThresholdHandEffect_89
+  - first:
+      213: 5818136064266484062
+    second: ThresholdHandEffect_90
+  - first:
+      213: 8062539112623577320
+    second: ThresholdHandEffect_91
+  - first:
+      213: 6440486900506426213
+    second: ThresholdHandEffect_92
+  - first:
+      213: 594363260183514862
+    second: ThresholdHandEffect_93
+  - first:
+      213: 4301484926702288178
+    second: ThresholdHandEffect_94
+  - first:
+      213: -4568813500514077294
+    second: ThresholdHandEffect_95
+  - first:
+      213: 78897070626461444
+    second: ThresholdHandEffect_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ThresholdHandEffect_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3808
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2039960b2d537b46b920e18fda293db
+      internalID: -1829248218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_001
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 3808
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157782210b1c2e04e93af167628eeb67
+      internalID: -45521971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_002
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3808
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2081f3d1335f894b939d836cb20e372
+      internalID: 556061366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_003
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 3808
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdbf90f770638f94f8b0f05021847f23
+      internalID: -328118947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3264
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c584390c518a3a4abf61d3b65419c21
+      internalID: -1126570490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_005
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 3264
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec097e5a578fda9489a5788e5ee64e7e
+      internalID: -731653034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_006
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3264
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e44bd78de7f6b4699e986740c02449
+      internalID: -1602139121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_007
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 3264
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e5f02124147642458e34df3eb18fd22
+      internalID: 235446806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2720
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 900d12d230cec8d4bb5950da4b916837
+      internalID: 517082421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_009
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2720
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8459d5dff8a2e3244bec6fb53d006859
+      internalID: 794759632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_010
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2720
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74aa0b1ddadd95c4d81fd8a70f983d73
+      internalID: -97069465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_011
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 2720
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c4ed90b8863994d8803b9c5a718ccb
+      internalID: -543143276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2176
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2a294a1f8ddea3469135d7cda4c5102
+      internalID: -988068738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_013
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2176
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9184edaa7e5a094faf9bc6055385a33
+      internalID: 107736366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_014
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2176
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6663693e7a2abc48b441bbf3de17e73
+      internalID: 839483491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_015
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 2176
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2543e2461ebc11b459a1250cde1f033a
+      internalID: -2010762625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1632
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe77e941e45a5db42910c3a67a0fa048
+      internalID: -960157832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_017
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1632
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 277fb66610aea804c9bd38e1a2c4000d
+      internalID: 972050589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_018
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1632
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17821442428da7244bb54d56fce5b645
+      internalID: 970901490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_019
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 1632
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0d117eee919b71439a564f4cb792484
+      internalID: -382998301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c66df277880b23a4089e16dbe2abf696
+      internalID: 1985937850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_021
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1088
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd726cdfa56c90f4cbdd363ac7e9bf5c
+      internalID: 64668966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_022
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1088
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a209798f054f81442968b9c21561dca7
+      internalID: -243997399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_023
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 1088
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53b4a3d3e7e4b1d49b6c0b4ef47a681a
+      internalID: -1868996675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b56eff9ca03e9704fb2b1edcc9d1d1e3
+      internalID: -836897590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_025
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 544
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f28b0c34c4010e54bbd72ae56f3f9c00
+      internalID: 1727732494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_026
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 544
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0919f4f25d891242ae340fd64593079
+      internalID: 569149688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_027
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 544
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b03acc9341da4604b875c2efe0c00153
+      internalID: 819423050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506992405614028419135ed6ee9d5e79
+      internalID: 1669734767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_029
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d2d252bf4e144409d3209f961c7f2f
+      internalID: -1579893790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_030
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e91c4199dab0c634ea958bb1423825f4
+      internalID: 2136735785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThresholdHandEffect_031
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 896
+        height: 544
+      alignment: 9
+      pivot: {x: 0.8582589, y: 0.040441178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f859e4985f93eb840945fa4d0e6bb6cd
+      internalID: 809607094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f7f43a3f45fa776489d21bdf91b6ea4a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ThresholdHandEffect_000: -1829248218
+      ThresholdHandEffect_001: -45521971
+      ThresholdHandEffect_002: 556061366
+      ThresholdHandEffect_003: -328118947
+      ThresholdHandEffect_004: -1126570490
+      ThresholdHandEffect_005: -731653034
+      ThresholdHandEffect_006: -1602139121
+      ThresholdHandEffect_007: 235446806
+      ThresholdHandEffect_008: 517082421
+      ThresholdHandEffect_009: 794759632
+      ThresholdHandEffect_010: -97069465
+      ThresholdHandEffect_011: -543143276
+      ThresholdHandEffect_012: -988068738
+      ThresholdHandEffect_013: 107736366
+      ThresholdHandEffect_014: 839483491
+      ThresholdHandEffect_015: -2010762625
+      ThresholdHandEffect_016: -960157832
+      ThresholdHandEffect_017: 972050589
+      ThresholdHandEffect_018: 970901490
+      ThresholdHandEffect_019: -382998301
+      ThresholdHandEffect_020: 1985937850
+      ThresholdHandEffect_021: 64668966
+      ThresholdHandEffect_022: -243997399
+      ThresholdHandEffect_023: -1868996675
+      ThresholdHandEffect_024: -836897590
+      ThresholdHandEffect_025: 1727732494
+      ThresholdHandEffect_026: 569149688
+      ThresholdHandEffect_027: 819423050
+      ThresholdHandEffect_028: 1669734767
+      ThresholdHandEffect_029: -1579893790
+      ThresholdHandEffect_030: 2136735785
+      ThresholdHandEffect_031: 809607094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

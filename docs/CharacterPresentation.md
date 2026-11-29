@@ -48,7 +48,7 @@ Inspector에서 지정한 프로필은 전투 실행 시 적용됩니다. 편집
 
 ### 허수아비 2연타 모션
 
-제자리에서 양손으로 번갈아 할퀸 뒤 대기 자세로 돌아오는 모션입니다. v2는 기존 대기 스프라이트의 색감과 발 위치에 맞췄습니다. 768×768 프레임 16개를 4열×4행으로 배치했으며, 프레임당 0.05초로 한 번 재생하면 총 0.80초입니다. 타격 기준은 0.15초와 0.40초입니다. Unity 임포트와 허수아비 공격 행동 연결은 작업 목록에 있습니다. [스프라이트 시트](../GeneratedArt/Scarecrow/Attack-Claw-v2/scarecrow-double-claw-spritesheet.png) · [GIF 미리보기](../GeneratedArt/Scarecrow/Attack-Claw-v2/scarecrow-double-claw-preview.gif) · [프레임 정보](../GeneratedArt/Scarecrow/Attack-Claw-v2/animation.json)
+제자리에서 양손으로 번갈아 할퀸 뒤 대기 자세로 돌아오는 모션입니다. v2는 기존 대기 스프라이트의 색감과 발 위치에 맞췄습니다. 768×768 프레임 16개를 4열×4행으로 배치했으며, 프레임당 0.05초로 한 번 재생하면 총 0.80초입니다. Unity의 `Scarecrow_Attack`에 연결했고 0.15초와 0.40초에 기본 피해 7을 각각 적용합니다. [연결된 애니메이션](../Assets/Enemy/Scarecrow/Art/DoubleClaw.asset) · [GIF 미리보기](../GeneratedArt/Scarecrow/Attack-Claw-v2/scarecrow-double-claw-preview.gif) · [프레임 정보](../GeneratedArt/Scarecrow/Attack-Claw-v2/animation.json)
 
 ## 군인 패배 연출
 
@@ -58,7 +58,7 @@ Inspector에서 지정한 프로필은 전투 실행 시 적용됩니다. 편집
 
 ## 적 사망 모션
 
-현재 1층 조우에 등장하는 모든 적에 연결했습니다. 전반부 일반 4종, 후반부 일반 5종, 엘리트 3종, 보스 1종으로 총 13종입니다. 각 적의 투명 시트는 `Assets/Images/Characters/<적 이름>/Defeat.png`에 저장합니다. 2048×2048 시트 한 장에 512×512 프레임 16개를 4열×4행으로 배치했습니다. 프리팹의 `BattleCharacterPresentation.defeatAnimation`은 해당 적의 `<적 이름>Defeat.asset`을 참조합니다. [프리팹 연결](EnemyPrefabs.md#사망-모션-연결)
+1층 조우의 적 13종에 기본 사망 모션을 연결했습니다. 기본 시트 `Assets/Images/Characters/<적 이름>/Defeat.png`는 2048×2048이며, 512×512 프레임 16개를 4열×4행으로 배치했습니다. 프리팹의 `BattleCharacterPresentation.defeatAnimation`은 해당 적의 `<적 이름>Defeat.asset`을 참조합니다. 잠긴 문지기의 열린 단계에는 별도의 24프레임 사망 클립을 사용합니다. [프리팹 연결](EnemyPrefabs.md#사망-모션-연결)
 
 적의 HP가 0이 되면 마지막 행동 연출이 사용하던 위치와 스프라이트가 복원될 시간을 두고, 사망 모션을 한 번 재생합니다. 대기와 사망 스프라이트의 Pixels Per Unit과 사망 클립의 바닥 피벗을 사용해 여백이 있는 프레임에서도 외형 크기와 발밑 기준점을 맞춥니다. 재생을 시작할 때 행동 예고를 내리고, 마지막 투명 프레임에 도달하면 적 이미지와 HP 바를 숨긴 뒤 보상창이 나타납니다. 치명 피해 숫자는 사망 모션과 함께 표시될 수 있습니다. [전투 보상창](BattleRewards.md#보상-화면)
 
@@ -92,9 +92,10 @@ Inspector에서 지정한 프로필은 전투 실행 시 적용됩니다. 편집
 | 양철 나무꾼 | 금속 관절에서 불꽃이 튀고 도끼를 놓칩니다. 무릎이 꺾이면서 상체가 주저앉습니다. | 1.04초 |
 | 깨진 종 | 마지막으로 크게 흔들리며 울림이 퍼집니다. 금을 따라 종이 갈라지고 추와 파편이 떨어집니다. | 0.98초 |
 | 뒤집힌 모래시계 | 모래가 잠시 멎고 유리에 금이 갑니다. 유리알이 깨지면서 모래가 아래로 쏟아지고 틀이 기웁니다. | 1.08초 |
-| 잠긴 문지기 | 열쇠구멍의 불빛이 깜빡이다 꺼집니다. 돌 문틀에 틈이 나고 문짝이 내려앉으며 돌조각과 먼지가 떨어집니다. | 1.36초 |
+| 잠긴 문지기 · 닫힘 | 열쇠구멍의 불빛이 깜빡이다 꺼집니다. 돌 문틀에 틈이 나고 문짝이 내려앉으며 돌조각과 먼지가 떨어집니다. | 1.36초 |
+| 잠긴 문지기 · 열림 | 열린 문짝이 바깥으로 떨어지고 돌 문틀이 갈라지며 파편과 먼지가 흩어집니다. | 1.44초 |
 
-잠긴 문지기의 마지막 동작에는 문짝과 돌 문틀이 무너진 모습을 반영했습니다. [무너진 문지기 원본](../GeneratedArt/LockedGatekeeper/locked-gatekeeper-defeat-v1.png)
+잠긴 문지기는 문이 열리는 중에 죽으면 닫힌 모션을, 문 열기가 끝난 뒤 죽으면 열린 모션을 재생합니다. 첫 열린 공격 뒤에는 흡입 효과 없는 열린 대기가 유지되고, 그림자 손으로 쓸기 뒤에는 흡입 대기로 돌아옵니다. [닫힌 사망 클립](../Assets/CharacterPresentation/Animations/LockedGatekeeperDefeat.asset) · [열린 사망 클립](../Assets/Enemy/LockedGatekeeper/Art/OpenDefeat.asset) · [단계 전환](EnemyBehaviors.md#체력-기준-단계-전환)
 
 ### 적 사망 모션 검증
 

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: FoldedPaperSoldierEncounter
   m_EditorClassIdentifier: 
   displayName: "\uC811\uD78C \uC885\uC774\uBCD1\uC815"
-  behavior: {fileID: 11400000, guid: 446a5b677568aeb49860f965302336e4, type: 2}
+  behavior: {fileID: 11400000, guid: 8e6ba0f5ffbbf874394d736720ee16ab, type: 2}
   enemyPrefab: {fileID: 2563288406648556435, guid: 930066e3a082a814ebd86eb4c09f32f8, type: 3}
   enemyMaxHP: 50
   goldReward: 20

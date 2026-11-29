@@ -1,0 +1,58 @@
+{
+  "name": "tin-woodcutter-axe-throw-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1440,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "tin-woodcutter-axe-throw-spritesheet.png",
+  "sourceArt": "../tin-woodcutter-idle-spritesheet.png",
+  "motion": "Throws the axe left, tracks it with an empty hand, then catches it on the rebound and returns to the original idle.",
+  "cues": {
+    "release": {
+      "frameIndex": 7,
+      "timeMs": 420
+    },
+    "impact": {
+      "frameIndex": 12,
+      "timeMs": 720
+    },
+    "catch": {
+      "frameIndex": 20,
+      "timeMs": 1200
+    }
+  },
+  "projectile": {
+    "spriteSheet": "tin-woodcutter-axe-flight-spritesheet.png",
+    "frameWidth": 320,
+    "frameHeight": 320,
+    "columns": 7,
+    "rows": 2,
+    "frameCount": 14,
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 7,
+    "lastBodyFrameIndex": 20,
+    "pivotNormalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Forward spin and reverse spin on rebound. The last cell shows the catch angle; on that body frame the axe is already back in the hand."
+  },
+  "impactEffect": "../Axe-Chop-v1/tin-woodcutter-axe-chop-impact.png",
+  "preview": {
+    "file": "tin-woodcutter-axe-throw-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "locked-gatekeeper-open-defeat-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1440,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "locked-gatekeeper-open-defeat-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Open-Idle-v1/locked-gatekeeper-open-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "motion": "문이 활짝 열린 채 흔들리다가 양쪽 문짝이 바깥으로 떨어집니다. 돌 문틀이 갈라져 내려앉고 파편과 먼지가 흩어진 뒤 사라집니다.",
+  "cues": {
+    "doorsStartFalling": {
+      "frameIndex": 4,
+      "timeMs": 240
+    },
+    "archStartsCollapsing": {
+      "frameIndex": 7,
+      "timeMs": 420
+    },
+    "lastTransparentFrame": {
+      "frameIndex": 23,
+      "timeMs": 1380
+    }
+  },
+  "preview": {
+    "file": "locked-gatekeeper-open-defeat-preview.gif",
+    "loops": true,
+    "startHoldMs": 240,
+    "endHoldMs": 420
+  }
+}

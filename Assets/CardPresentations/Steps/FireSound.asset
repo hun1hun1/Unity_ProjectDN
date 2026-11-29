@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ac82979531e4355bfcba8788c0ed454, type: 3}
   m_Name: FireSound
   m_EditorClassIdentifier:
-  clip: {fileID: 8300000, guid: ad67cb5d388b4843a480b6fd1254e8db, type: 3}
+  sfxId: 5
+  clip: {fileID: 0}
   volume: 1
   waitForCompletion: 0
   finishPlayingAfterPresentation: 1

@@ -1,0 +1,83 @@
+{
+  "name": "sheet-ghost-nightmare-gaze-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 70,
+  "frameRate": 14.285714285714286,
+  "durationMs": 1680,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "sheet-ghost-nightmare-gaze-spritesheet.png",
+  "sourceArt": "../sheet-ghost-idle-spritesheet.png",
+  "motion": "The ghost stays in place. Its two eye lights fade in order, enter a low leftward trail, then reappear inside the target's ground shadow. The shadow jerks a beat after the target, then the ghost's eyes return.",
+  "cues": {
+    "firstEyeOut": {
+      "frameIndex": 3,
+      "timeMs": 210
+    },
+    "secondEyeOut": {
+      "frameIndex": 5,
+      "timeMs": 350
+    },
+    "groundTravel": {
+      "frameIndex": 6,
+      "timeMs": 420
+    },
+    "gazeAppears": {
+      "frameIndex": 13,
+      "timeMs": 910,
+      "intendedStatus": "WeaknessExposure"
+    },
+    "shadowTwitch": {
+      "frameIndex": 15,
+      "timeMs": 1050
+    }
+  },
+  "effects": {
+    "spriteSheet": "sheet-ghost-nightmare-gaze-effects.png",
+    "frameWidth": 384,
+    "frameHeight": 256,
+    "columns": 4,
+    "rows": 4,
+    "frameCount": 16,
+    "frameDurationMs": 70,
+    "groups": [
+      {
+        "name": "ground_travel",
+        "firstCellIndex": 0,
+        "frameCount": 7,
+        "startsAtBodyFrameIndex": 6,
+        "pivotNormalized": [
+          0.3359375,
+          0.5
+        ],
+        "placement": "Move from below the ghost to the target shadow."
+      },
+      {
+        "name": "eyes_in_shadow",
+        "firstCellIndex": 7,
+        "frameCount": 9,
+        "startsAtBodyFrameIndex": 13,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "placement": "Center on the target shadow in floor perspective."
+      }
+    ]
+  },
+  "preview": {
+    "file": "sheet-ghost-nightmare-gaze-preview.gif",
+    "loops": true,
+    "endHoldMs": 560
+  }
+}

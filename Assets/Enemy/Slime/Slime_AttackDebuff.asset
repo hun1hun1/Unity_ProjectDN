@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6851077993784329484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5406f5db20089d841b129677ae76cfa3, type: 3}
+  m_Name: Rust
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: 
+  iconSet: {fileID: 0}
+  presentation: {fileID: 0}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  status: {fileID: 11400000, guid: 3279971c41ff67847a05480e7e6770e4, type: 2}
+  turns: 2
+  buffPower: 1
+  target: 1
+--- !u!114 &-6473238449090451812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a162b8437b014715af9f229ac9ae462c, type: 3}
+  m_Name: SpawnVfxPresentationStep
+  m_EditorClassIdentifier: 
+  target: 0
+  prefab: {fileID: 4182202947689047184, guid: 16afb0b7fdebf1e4da8ed75f57e210d8, type: 3}
+  offset: {x: 0, y: 82}
+  duration: 0.4
+--- !u!114 &-6328135954347809472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d19a2c891bc43ea87d30c658d49825a, type: 3}
+  m_Name: PlaySpritePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  animation: {fileID: 11400000, guid: bda6df83ed3c70c49ad18ee32fd6f536, type: 2}
+  waitForCompletion: 0
+--- !u!114 &-1556704832485767329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac7e0cda678149c48667766b6b0c95a4, type: 3}
+  m_Name: Slime_AttackDebuff_Presentation
+  m_EditorClassIdentifier: 
+  beforeImpact:
+  - {fileID: -6328135954347809472}
+  - {fileID: 7195506207435818550}
+  - {fileID: -330811947640678960}
+  afterImpact:
+  - {fileID: -6473238449090451812}
+  - {fileID: 6493143513529119059}
+--- !u!114 &-330811947640678960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b4800d02e24320adb07fe106986311, type: 3}
+  m_Name: ProjectilePresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  prefab: {fileID: 6023905540603799644, guid: 9c443f0ca496036448ed09e8ebaa3c14, type: 3}
+  destination: 0
+  startOffset: {x: 0, y: 45}
+  endOffset: {x: 0, y: 82}
+  duration: 0.35
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7faa536cd042e4cb3cec2dd1e75a61, type: 3}
+  m_Name: Slime_AttackDebuff
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: Slime_AttackDebuff
+  iconSet: {fileID: 11400000, guid: 5fd87de9b8e3fbc48bac86f889a6e7e3, type: 2}
+  presentation: {fileID: -1556704832485767329}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  actions:
+  - {fileID: 7935362084308625944}
+  - {fileID: -6851077993784329484}
+--- !u!114 &6493143513529119059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.15
+--- !u!114 &7195506207435818550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f1e89e20e4a49ada4d73aa7a9f2a2, type: 3}
+  m_Name: WaitPresentationStep
+  m_EditorClassIdentifier: 
+  target: 1
+  duration: 0.3
+--- !u!114 &7935362084308625944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95406dc8777b282499c8869b64befe2a, type: 3}
+  m_Name: Attack
+  m_EditorClassIdentifier: 
+  actionIcon: {fileID: 0}
+  actionName: 
+  iconSet: {fileID: 0}
+  presentation: {fileID: 0}
+  replaceIdleAfterAction: 0
+  idleAfterAction: {fileID: 0}
+  damage: 7

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 442b980a20d253442b5c5b025f621ae5, type: 3}
+  m_Name: SheetGhost_Behavior
+  m_EditorClassIdentifier: 
+  actions:
+  - {fileID: 11400000, guid: fe2a12aa085946340ba5430a6ecdaae3, type: 2}
+  - {fileID: 11400000, guid: b52cde62f3b1ae742b0ced9ffd622651, type: 2}
+  - {fileID: 11400000, guid: b2c6dd060a06005498a3974e68ca81f5, type: 2}
+  selectionMode: 0
+  actionWeights: []

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LanternMothEncounter
   m_EditorClassIdentifier: 
   displayName: "\uB4F1\uBD88 \uB098\uBC29"
-  behavior: {fileID: 11400000, guid: 446a5b677568aeb49860f965302336e4, type: 2}
+  behavior: {fileID: 11400000, guid: f3eda42c2939b4a4a84013cd2baba975, type: 2}
   enemyPrefab: {fileID: 2484401991298591422, guid: f137c59875e690a479e43ad47748aa1f, type: 3}
   enemyMaxHP: 50
   goldReward: 20

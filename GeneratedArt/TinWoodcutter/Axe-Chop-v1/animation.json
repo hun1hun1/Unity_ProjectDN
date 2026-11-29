@@ -1,0 +1,56 @@
+{
+  "name": "tin-woodcutter-axe-chop-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1440,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "tin-woodcutter-axe-chop-spritesheet.png",
+  "sourceArt": "../tin-woodcutter-idle-spritesheet.png",
+  "motion": "Winds up by raising the original axe above the head, drives it down to screen left in one chop, then recovers into idle.",
+  "cues": {
+    "overhead": {
+      "frameIndex": 7,
+      "timeMs": 420,
+      "bladePixelFromTopLeft": [
+        235.63,
+        56.34
+      ]
+    },
+    "impact": {
+      "frameIndex": 9,
+      "timeMs": 540,
+      "bladePixelFromTopLeft": [
+        57.93,
+        429.41
+      ]
+    }
+  },
+  "impactEffect": {
+    "file": "tin-woodcutter-axe-chop-impact.png",
+    "width": 256,
+    "height": 256,
+    "pivotNormalized": [
+      0.58984375,
+      0.5078125
+    ],
+    "startsAtBodyFrameIndex": 9
+  },
+  "preview": {
+    "file": "tin-woodcutter-axe-chop-preview.gif",
+    "loops": true,
+    "endHoldMs": 480,
+    "note": "Includes a step toward the target, one impact flash, and target recoil."
+  }
+}

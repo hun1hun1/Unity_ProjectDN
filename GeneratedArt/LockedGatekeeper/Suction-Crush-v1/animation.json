@@ -1,0 +1,74 @@
+{
+  "name": "locked-gatekeeper-suction-crush-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "locked-gatekeeper-suction-crush-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Open-Suction-Idle-v2/locked-gatekeeper-open-suction-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "endPose": "wide-open-suction-idle",
+  "motion": "Dust and airflow hang motionless beside the open gate before folding inward from all sides. The pressure collapses to one point inside the doorway as the gate recoils, then returns to its wide-open suction stance.",
+  "cues": {
+    "pressureGathers": {
+      "frameIndex": 2,
+      "timeMs": 120
+    },
+    "freezeStarts": {
+      "frameIndex": 8,
+      "timeMs": 480
+    },
+    "collapseStarts": {
+      "frameIndex": 12,
+      "timeMs": 720
+    },
+    "compressionImpact": {
+      "frameIndex": 17,
+      "timeMs": 1020
+    },
+    "idleMatched": {
+      "frameIndex": 33,
+      "timeMs": 1980
+    }
+  },
+  "suctionCrushEffect": {
+    "spriteSheet": "locked-gatekeeper-suction-crush-fx-spritesheet.png",
+    "frameWidth": 1024,
+    "frameHeight": 640,
+    "columns": 4,
+    "rows": 8,
+    "frameCount": 32,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 2,
+    "lastBodyFrameIndex": 33,
+    "offsetFromBodyTopLeftPx": [
+      -350,
+      106
+    ],
+    "pivotNormalized": [
+      0.716796875,
+      0.040625
+    ],
+    "layer": "inFrontOfBody"
+  },
+  "preview": {
+    "file": "locked-gatekeeper-suction-crush-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

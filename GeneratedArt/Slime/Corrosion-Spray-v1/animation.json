@@ -1,0 +1,72 @@
+{
+  "name": "slime-corrosion-spray-v1",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 1200,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "launchFrameIndex": 6,
+  "launchTimeMs": 300,
+  "impactFrameIndex": 13,
+  "impactTimeMs": 650,
+  "actorSpriteSheet": "slime-corrosion-spray-spritesheet.png",
+  "sourceArt": "../Idle-v1/frames/slime-idle-00.png",
+  "method": "Original idle art animated with ground-anchored squash and recoil. The independently painted overlay travels left and splashes on the target in the preview.",
+  "effects": {
+    "spriteSheet": "slime-corrosion-effects.png",
+    "columns": 3,
+    "rows": 1,
+    "cellWidth": 384,
+    "cellHeight": 384,
+    "pivotOrigin": "bottom-left of each cell",
+    "sprites": [
+      {
+        "name": "emission",
+        "column": 0,
+        "pivotNormalized": [
+          0.8229167,
+          0.5
+        ],
+        "startTimeMs": 300,
+        "durationMs": 200
+      },
+      {
+        "name": "projectile",
+        "column": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "startTimeMs": 300,
+        "durationMs": 350,
+        "facing": "left"
+      },
+      {
+        "name": "impact",
+        "column": 2,
+        "pivotNormalized": [
+          0.5,
+          0.21875
+        ],
+        "startTimeMs": 650,
+        "durationMs": 400
+      }
+    ]
+  },
+  "preview": {
+    "file": "slime-corrosion-spray-preview.gif",
+    "loops": true,
+    "endHoldMs": 500
+  }
+}

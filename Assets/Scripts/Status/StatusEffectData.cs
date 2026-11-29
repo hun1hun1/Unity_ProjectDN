@@ -5,7 +5,7 @@ public class StatusEffectData : ScriptableObject
 {
     [SerializeField] private StatusEffectType statusType;
     [SerializeField] private StatusEffectCategory category;
-    [Tooltip("Used by buffs. Next Attack is spent when the owner attacks; Next Incoming Attack is spent when the owner is attacked.")]
+    [Tooltip("Used by buffs. Attack power statuses require Until Battle End. Next Attack is spent when the owner attacks; Next Incoming Attack is spent when the owner is attacked.")]
     [SerializeField] private BuffDuration buffDuration;
     [SerializeField] private string displayName;
     [SerializeField] private Sprite icon;
@@ -16,12 +16,18 @@ public class StatusEffectData : ScriptableObject
     public BuffDuration Duration => buffDuration;
     public Sprite Icon => icon;
     public string Description => description;
+    internal bool IsAttackPower => Type == StatusEffectType.AttackPowerUp || Type == StatusEffectType.AttackPowerDown;
     internal string FormatAmount(int amount) => $"{amount}{(Type == StatusEffectType.Burn ? "중첩" : "턴")}";
     internal bool CanApply(int turns, int power)
     {
         if (!System.Enum.IsDefined(typeof(StatusEffectType), Type)) return false;
+        if (IsAttackPower)
+            return power > 0 && Duration == BuffDuration.UntilBattleEnd &&
+                Category == (Type == StatusEffectType.AttackPowerUp ? StatusEffectCategory.Buff : StatusEffectCategory.Debuff);
         if (Type == StatusEffectType.Ward)
             return Category == StatusEffectCategory.Buff && Duration == BuffDuration.NextIncomingAttack && power > 0;
+        if (Type == StatusEffectType.GateClosed)
+            return Category == StatusEffectCategory.Buff && Duration == BuffDuration.UntilBattleEnd && power == 1;
         return Category switch
         {
             StatusEffectCategory.Debuff => Type != StatusEffectType.Thorns && turns > 0,
@@ -33,6 +39,7 @@ public class StatusEffectData : ScriptableObject
 
     internal string FormatApplication(int turns, int power)
     {
+        if (IsAttackPower) return $"{power} (전투 종료까지)";
         if (Category == StatusEffectCategory.Debuff) return FormatAmount(turns);
         string duration = Duration switch
         {
@@ -53,6 +60,9 @@ public class StatusEffectData : ScriptableObject
             StatusEffectType.Burn => "화상",
             StatusEffectType.Thorns => "가시",
             StatusEffectType.Ward => "방호막",
+            StatusEffectType.AttackPowerUp => "공격력 상승",
+            StatusEffectType.AttackPowerDown => "공격력 감소",
+            StatusEffectType.GateClosed => "닫힘",
             _ => "녹슬음"
         };
 }

@@ -1,0 +1,1273 @@
+fileFormatVersion: 2
+guid: e6780388549d73e439904eccea2f2927
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5130669938495393909
+    second: InkSplash_0
+  - first:
+      213: -2080431819724722113
+    second: InkSplash_1
+  - first:
+      213: -9077482489568651256
+    second: InkSplash_2
+  - first:
+      213: 8661592415338288194
+    second: InkSplash_3
+  - first:
+      213: 1846580044814073668
+    second: InkSplash_4
+  - first:
+      213: 7726858122647880182
+    second: InkSplash_5
+  - first:
+      213: 4613968315137570948
+    second: InkSplash_6
+  - first:
+      213: 7939536262852179193
+    second: InkSplash_7
+  - first:
+      213: -553707376949863358
+    second: InkSplash_8
+  - first:
+      213: 2304764023016896431
+    second: InkSplash_9
+  - first:
+      213: -9205865454026852702
+    second: InkSplash_10
+  - first:
+      213: 4617275019386756640
+    second: InkSplash_11
+  - first:
+      213: 4324253593364241107
+    second: InkSplash_12
+  - first:
+      213: 5431161388808915244
+    second: InkSplash_13
+  - first:
+      213: -5224942945747552628
+    second: InkSplash_14
+  - first:
+      213: 1233373782431523729
+    second: InkSplash_15
+  - first:
+      213: 7576353046688249443
+    second: InkSplash_16
+  - first:
+      213: 1860351372952023090
+    second: InkSplash_17
+  - first:
+      213: 3636354997685908364
+    second: InkSplash_18
+  - first:
+      213: 7920265873996351494
+    second: InkSplash_19
+  - first:
+      213: -3573396078919090786
+    second: InkSplash_20
+  - first:
+      213: -5074620745298338072
+    second: InkSplash_21
+  - first:
+      213: 2504881998050967213
+    second: InkSplash_22
+  - first:
+      213: -5725074831029986504
+    second: InkSplash_23
+  - first:
+      213: -2013692739223809213
+    second: InkSplash_24
+  - first:
+      213: 915012592818721728
+    second: InkSplash_25
+  - first:
+      213: -8440887590947435454
+    second: InkSplash_26
+  - first:
+      213: -1948729387251287797
+    second: InkSplash_27
+  - first:
+      213: 2702129432803453131
+    second: InkSplash_28
+  - first:
+      213: -2954947004800147121
+    second: InkSplash_29
+  - first:
+      213: -7940835005614399643
+    second: InkSplash_30
+  - first:
+      213: -5352757019350746917
+    second: InkSplash_31
+  - first:
+      213: 3246937685873307746
+    second: InkSplash_32
+  - first:
+      213: 6840132389469855503
+    second: InkSplash_33
+  - first:
+      213: 65117592031617181
+    second: InkSplash_34
+  - first:
+      213: 4341524170917717045
+    second: InkSplash_35
+  - first:
+      213: -137182087086766333
+    second: InkSplash_36
+  - first:
+      213: 4457423226233574115
+    second: InkSplash_37
+  - first:
+      213: -1936752483186035484
+    second: InkSplash_38
+  - first:
+      213: 6677567862741133319
+    second: InkSplash_39
+  - first:
+      213: 3811475114372653426
+    second: InkSplash_40
+  - first:
+      213: -2741684011191609210
+    second: InkSplash_41
+  - first:
+      213: -2315983262786898079
+    second: InkSplash_42
+  - first:
+      213: 8447454773380584377
+    second: InkSplash_43
+  - first:
+      213: 3215804515267255337
+    second: InkSplash_44
+  - first:
+      213: 8758179795876281642
+    second: InkSplash_45
+  - first:
+      213: 256356586734056526
+    second: InkSplash_46
+  - first:
+      213: -6394700972732730323
+    second: InkSplash_47
+  - first:
+      213: 6893323639976194438
+    second: InkSplash_48
+  - first:
+      213: 7383989845715076471
+    second: InkSplash_49
+  - first:
+      213: 6119306199667013106
+    second: InkSplash_50
+  - first:
+      213: -5014440764867290116
+    second: InkSplash_51
+  - first:
+      213: 2220014852463359208
+    second: InkSplash_52
+  - first:
+      213: -8317380928224558401
+    second: InkSplash_53
+  - first:
+      213: 3173150422955502855
+    second: InkSplash_54
+  - first:
+      213: -4015161187541223369
+    second: InkSplash_55
+  - first:
+      213: 2334456693759688961
+    second: InkSplash_56
+  - first:
+      213: -7814615557007863143
+    second: InkSplash_57
+  - first:
+      213: -231439260712418393
+    second: InkSplash_58
+  - first:
+      213: -7825661960292438727
+    second: InkSplash_59
+  - first:
+      213: -8666080622726037927
+    second: InkSplash_60
+  - first:
+      213: -9042749010612494064
+    second: InkSplash_61
+  - first:
+      213: 7142349728651599325
+    second: InkSplash_62
+  - first:
+      213: -4918792240236157936
+    second: InkSplash_63
+  - first:
+      213: 1215379152707879103
+    second: InkSplash_64
+  - first:
+      213: -1117347973797656274
+    second: InkSplash_65
+  - first:
+      213: -8534886711534588178
+    second: InkSplash_66
+  - first:
+      213: -1026887404134491470
+    second: InkSplash_67
+  - first:
+      213: -6964772494664810511
+    second: InkSplash_68
+  - first:
+      213: 1683158576134116882
+    second: InkSplash_69
+  - first:
+      213: -8614165729295015379
+    second: InkSplash_70
+  - first:
+      213: -1537727557676517442
+    second: InkSplash_71
+  - first:
+      213: 8706756048883538928
+    second: InkSplash_72
+  - first:
+      213: 6846974726234404769
+    second: InkSplash_73
+  - first:
+      213: -7498711442563031936
+    second: InkSplash_74
+  - first:
+      213: -2766744047198139306
+    second: InkSplash_75
+  - first:
+      213: -7763502420944012213
+    second: InkSplash_76
+  - first:
+      213: -3150588055161191979
+    second: InkSplash_77
+  - first:
+      213: -8015213634372126560
+    second: InkSplash_78
+  - first:
+      213: -1944799298480313561
+    second: InkSplash_79
+  - first:
+      213: -6345098768086794531
+    second: InkSplash_80
+  - first:
+      213: 4751177424979508962
+    second: InkSplash_81
+  - first:
+      213: -415993893038794097
+    second: InkSplash_82
+  - first:
+      213: -6843292442673663705
+    second: InkSplash_83
+  - first:
+      213: 2341453956973965641
+    second: InkSplash_84
+  - first:
+      213: 7285358405569180737
+    second: InkSplash_85
+  - first:
+      213: 6927348049399374447
+    second: InkSplash_86
+  - first:
+      213: -1314144412449613152
+    second: InkSplash_87
+  - first:
+      213: 2183462144317627243
+    second: InkSplash_88
+  - first:
+      213: -1919383086100117333
+    second: InkSplash_89
+  - first:
+      213: -4238283371087138731
+    second: InkSplash_90
+  - first:
+      213: 7825655730557348897
+    second: InkSplash_91
+  - first:
+      213: 987779730467862282
+    second: InkSplash_92
+  - first:
+      213: 3088319697724685914
+    second: InkSplash_93
+  - first:
+      213: 4405583778793729357
+    second: InkSplash_94
+  - first:
+      213: 463270374486155573
+    second: InkSplash_95
+  - first:
+      213: 7711865158917197688
+    second: InkSplash_96
+  - first:
+      213: 1047000763078798252
+    second: InkSplash_97
+  - first:
+      213: -4502804247814832624
+    second: InkSplash_98
+  - first:
+      213: 499087362842181230
+    second: InkSplash_99
+  - first:
+      213: -3398874791281576557
+    second: InkSplash_100
+  - first:
+      213: -4100613996270837068
+    second: InkSplash_101
+  - first:
+      213: -3973798225636261326
+    second: InkSplash_102
+  - first:
+      213: 9043057845994177173
+    second: InkSplash_103
+  - first:
+      213: 1115754520686772863
+    second: InkSplash_104
+  - first:
+      213: 6611303947381054485
+    second: InkSplash_105
+  - first:
+      213: -1531854591797674333
+    second: InkSplash_106
+  - first:
+      213: 2663106891610611811
+    second: InkSplash_107
+  - first:
+      213: -8294307296725599194
+    second: InkSplash_108
+  - first:
+      213: 5482791619158903791
+    second: InkSplash_109
+  - first:
+      213: -1656690148937162525
+    second: InkSplash_110
+  - first:
+      213: -758740963482243348
+    second: InkSplash_111
+  - first:
+      213: -3609627781265644771
+    second: InkSplash_112
+  - first:
+      213: -5870333256706973015
+    second: InkSplash_113
+  - first:
+      213: 827879716862320185
+    second: InkSplash_114
+  - first:
+      213: 1099814681257086095
+    second: InkSplash_115
+  - first:
+      213: 1994265521953384331
+    second: InkSplash_116
+  - first:
+      213: -2840012388243085548
+    second: InkSplash_117
+  - first:
+      213: -8289587274786571236
+    second: InkSplash_118
+  - first:
+      213: -871149602342558098
+    second: InkSplash_119
+  - first:
+      213: -2968975779739667323
+    second: InkSplash_120
+  - first:
+      213: 2332251915447153755
+    second: InkSplash_121
+  - first:
+      213: -3568270206476797277
+    second: InkSplash_122
+  - first:
+      213: -7371679386039169873
+    second: InkSplash_123
+  - first:
+      213: -4946584237046100815
+    second: InkSplash_124
+  - first:
+      213: 4818772771847497128
+    second: InkSplash_125
+  - first:
+      213: 3637409597956090062
+    second: InkSplash_126
+  - first:
+      213: -6761642608010354869
+    second: InkSplash_127
+  - first:
+      213: 4529864532574367887
+    second: InkSplash_128
+  - first:
+      213: 3576541219865586370
+    second: InkSplash_129
+  - first:
+      213: -2912839838850173561
+    second: InkSplash_130
+  - first:
+      213: -9079798607973183238
+    second: InkSplash_131
+  - first:
+      213: 369787650186699132
+    second: InkSplash_132
+  - first:
+      213: 3278985556857808765
+    second: InkSplash_133
+  - first:
+      213: -1474289551896704079
+    second: InkSplash_134
+  - first:
+      213: -4877163532328463095
+    second: InkSplash_135
+  - first:
+      213: -1991788740189286548
+    second: InkSplash_136
+  - first:
+      213: 7905769924717450730
+    second: InkSplash_137
+  - first:
+      213: -8543988493080843270
+    second: InkSplash_138
+  - first:
+      213: -3582275178805763941
+    second: InkSplash_139
+  - first:
+      213: -3178428381409323665
+    second: InkSplash_140
+  - first:
+      213: 6916214306496208068
+    second: InkSplash_141
+  - first:
+      213: 3859366326266164371
+    second: InkSplash_142
+  - first:
+      213: -5606946949520811015
+    second: InkSplash_143
+  - first:
+      213: 2217293692227291172
+    second: InkSplash_144
+  - first:
+      213: -6188669360307454190
+    second: InkSplash_145
+  - first:
+      213: -5258181596584163688
+    second: InkSplash_146
+  - first:
+      213: 5495512570448185788
+    second: InkSplash_147
+  - first:
+      213: 4589384098274249993
+    second: InkSplash_148
+  - first:
+      213: 6637880325064724676
+    second: InkSplash_149
+  - first:
+      213: -5292870750054825219
+    second: InkSplash_150
+  - first:
+      213: 2677759100710176638
+    second: InkSplash_151
+  - first:
+      213: 7980364528896287590
+    second: InkSplash_152
+  - first:
+      213: -5457475372247010684
+    second: InkSplash_153
+  - first:
+      213: 2588585230130888282
+    second: InkSplash_154
+  - first:
+      213: -5516118347540323940
+    second: InkSplash_155
+  - first:
+      213: -233627493345701280
+    second: InkSplash_156
+  - first:
+      213: -1012296261332307788
+    second: InkSplash_157
+  - first:
+      213: -4071871576160683072
+    second: InkSplash_158
+  - first:
+      213: -1147601461555310166
+    second: InkSplash_159
+  - first:
+      213: -7079116370741760477
+    second: InkSplash_160
+  - first:
+      213: -7660762697925588907
+    second: InkSplash_161
+  - first:
+      213: -8649411301946452577
+    second: InkSplash_162
+  - first:
+      213: -5639607405623536432
+    second: InkSplash_163
+  - first:
+      213: 8124885727920121380
+    second: InkSplash_164
+  - first:
+      213: -6369971606811861921
+    second: InkSplash_165
+  - first:
+      213: -8209676077353172008
+    second: InkSplash_166
+  - first:
+      213: -4717115669029434524
+    second: InkSplash_167
+  - first:
+      213: 2781246353621356818
+    second: InkSplash_168
+  - first:
+      213: -2451351797926982597
+    second: InkSplash_169
+  - first:
+      213: 1609851616963051094
+    second: InkSplash_170
+  - first:
+      213: 6179195066054663999
+    second: InkSplash_171
+  - first:
+      213: -8920492783407639477
+    second: InkSplash_172
+  - first:
+      213: -419239462500420817
+    second: InkSplash_173
+  - first:
+      213: 6157913706959573449
+    second: InkSplash_174
+  - first:
+      213: -816363481395128241
+    second: InkSplash_175
+  - first:
+      213: 6192542444643869932
+    second: InkSplash_176
+  - first:
+      213: -7295862157399340840
+    second: InkSplash_177
+  - first:
+      213: -766186094667444344
+    second: InkSplash_178
+  - first:
+      213: -8504923933802992618
+    second: InkSplash_179
+  - first:
+      213: 4375145658243523639
+    second: InkSplash_180
+  - first:
+      213: -5882163211862136634
+    second: InkSplash_181
+  - first:
+      213: -5423122398166796560
+    second: InkSplash_182
+  - first:
+      213: 5995680905840419520
+    second: InkSplash_183
+  - first:
+      213: 6049795187823492023
+    second: InkSplash_184
+  - first:
+      213: 8858851058627248609
+    second: InkSplash_185
+  - first:
+      213: 5794059347358690075
+    second: InkSplash_186
+  - first:
+      213: -8437657342145605127
+    second: InkSplash_187
+  - first:
+      213: 5957202052382426933
+    second: InkSplash_188
+  - first:
+      213: -2614442828627275107
+    second: InkSplash_189
+  - first:
+      213: 4280820473444083620
+    second: InkSplash_190
+  - first:
+      213: -4525075713507094355
+    second: InkSplash_191
+  - first:
+      213: 4551355571983869924
+    second: InkSplash_192
+  - first:
+      213: 6745849102071268069
+    second: InkSplash_193
+  - first:
+      213: -3653126854773186364
+    second: InkSplash_194
+  - first:
+      213: 548349239033288106
+    second: InkSplash_195
+  - first:
+      213: 3808168318275296660
+    second: InkSplash_196
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InkSplash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9303acb8c63bc54b84716ecf45f0bd2
+      internalID: -1858966506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_001
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010b4c97a3e6c9b4db64346e195ab600
+      internalID: -2076672830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_002
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 352554207404ba343b3e03801c0d0834
+      internalID: -1773622042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_003
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d5703b0004a604282224dcb1cd80e6
+      internalID: 373898634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_004
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c379e56bdded72048b18ef851b037800
+      internalID: 1950185040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_005
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc565da91e299c249ac076ef91f2af88
+      internalID: 1064800340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f965dc662db564681e40e1f16a316c
+      internalID: 294945357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_007
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92a90e19650769b419ad94617304878b
+      internalID: 357501513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc4f2cacb6d5614aabcb6498300ce0a
+      internalID: -1732078485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_009
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba14154d1f66d014fb9614e98548c36b
+      internalID: -100390019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_010
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74e1b5f8f3e9fd54c80be653b716af3a
+      internalID: -1042646013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_011
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e1cf69a9fd1ed74eac5eb59d8c39c23
+      internalID: 1885098614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39ec45c32704e040adc6f3d8e5292db
+      internalID: -561387643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_013
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddd6b7148b0ccf34f8353588ba94d365
+      internalID: 1548081073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_014
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67554074d552e442825942cbed39243
+      internalID: 1892058034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_015
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce7df8de5e7de14f94b9a76197a970d
+      internalID: -1415012600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_016
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7581f1fc7059f6a4fbfe5a9069c6cacc
+      internalID: -187215247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_017
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46d5ce0ad98ede540b256a70c0db8194
+      internalID: -343308659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08eafe46c1e7090458362598326a3329
+      internalID: 1952492790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_019
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fd782c1910d33f4191a6dd1556019f4
+      internalID: 62104317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c149cbda6f0b21498d72e537991c951
+      internalID: 957039444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_021
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fe2b6c0938afcb478c48d9a0b285102
+      internalID: 1727960429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_022
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c172111be45add04a8512f8e7f1e5355
+      internalID: -1233903225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InkSplash_023
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb5145efccc1f53488cd3faac0a98909
+      internalID: 1485500211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e15e237a07773d840891cb943247e12a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      InkSplash_000: -1858966506
+      InkSplash_001: -2076672830
+      InkSplash_002: -1773622042
+      InkSplash_003: 373898634
+      InkSplash_004: 1950185040
+      InkSplash_005: 1064800340
+      InkSplash_006: 294945357
+      InkSplash_007: 357501513
+      InkSplash_008: -1732078485
+      InkSplash_009: -100390019
+      InkSplash_010: -1042646013
+      InkSplash_011: 1885098614
+      InkSplash_012: -561387643
+      InkSplash_013: 1548081073
+      InkSplash_014: 1892058034
+      InkSplash_015: -1415012600
+      InkSplash_016: -187215247
+      InkSplash_017: -343308659
+      InkSplash_018: 1952492790
+      InkSplash_019: 62104317
+      InkSplash_020: 957039444
+      InkSplash_021: 1727960429
+      InkSplash_022: -1233903225
+      InkSplash_023: 1485500211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

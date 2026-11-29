@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: e22960a93f241a34a8965e7477635be0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5944991769668111274
+    second: DoorRamEffect_0
+  - first:
+      213: 7278508513510642304
+    second: DoorRamEffect_1
+  - first:
+      213: -5431929597206401349
+    second: DoorRamEffect_2
+  - first:
+      213: 514277291940494447
+    second: DoorRamEffect_3
+  - first:
+      213: 4958180053832833968
+    second: DoorRamEffect_4
+  - first:
+      213: -1676101024699458322
+    second: DoorRamEffect_5
+  - first:
+      213: -908029259621170573
+    second: DoorRamEffect_6
+  - first:
+      213: -2594162967557247680
+    second: DoorRamEffect_7
+  - first:
+      213: 7914763965886934195
+    second: DoorRamEffect_8
+  - first:
+      213: 7297154412499942848
+    second: DoorRamEffect_9
+  - first:
+      213: -6597889492598613674
+    second: DoorRamEffect_10
+  - first:
+      213: 9075384976703472229
+    second: DoorRamEffect_11
+  - first:
+      213: 6746693012758680976
+    second: DoorRamEffect_12
+  - first:
+      213: 5163029230755648832
+    second: DoorRamEffect_13
+  - first:
+      213: 1425157779360842180
+    second: DoorRamEffect_14
+  - first:
+      213: -7574572714625957083
+    second: DoorRamEffect_15
+  - first:
+      213: 8612370959864160778
+    second: DoorRamEffect_16
+  - first:
+      213: -100273135613889623
+    second: DoorRamEffect_17
+  - first:
+      213: -6474788154220839593
+    second: DoorRamEffect_18
+  - first:
+      213: -8456796418579504164
+    second: DoorRamEffect_19
+  - first:
+      213: 2482815605438136677
+    second: DoorRamEffect_20
+  - first:
+      213: -442300164519927945
+    second: DoorRamEffect_21
+  - first:
+      213: 4849870477079257942
+    second: DoorRamEffect_22
+  - first:
+      213: 1830350476090907888
+    second: DoorRamEffect_23
+  - first:
+      213: -1658290704213328648
+    second: DoorRamEffect_24
+  - first:
+      213: 8562408646571389647
+    second: DoorRamEffect_25
+  - first:
+      213: -4771766550451087760
+    second: DoorRamEffect_26
+  - first:
+      213: 1085272901713556354
+    second: DoorRamEffect_27
+  - first:
+      213: -7681526899739445544
+    second: DoorRamEffect_28
+  - first:
+      213: -7897572074454471314
+    second: DoorRamEffect_29
+  - first:
+      213: 7753563844899875389
+    second: DoorRamEffect_30
+  - first:
+      213: 1131769576864264647
+    second: DoorRamEffect_31
+  - first:
+      213: -9091941947959852409
+    second: DoorRamEffect_32
+  - first:
+      213: -135576435964522233
+    second: DoorRamEffect_33
+  - first:
+      213: 3678209470101080282
+    second: DoorRamEffect_34
+  - first:
+      213: -6632527525824037916
+    second: DoorRamEffect_35
+  - first:
+      213: 1870342507177400103
+    second: DoorRamEffect_36
+  - first:
+      213: 8964033608738580493
+    second: DoorRamEffect_37
+  - first:
+      213: -1329520800942558873
+    second: DoorRamEffect_38
+  - first:
+      213: 7319424091618378154
+    second: DoorRamEffect_39
+  - first:
+      213: 3207690878619815475
+    second: DoorRamEffect_40
+  - first:
+      213: -537546602325007876
+    second: DoorRamEffect_41
+  - first:
+      213: -8151416926519649570
+    second: DoorRamEffect_42
+  - first:
+      213: -4055431249835659997
+    second: DoorRamEffect_43
+  - first:
+      213: 5687980059390950160
+    second: DoorRamEffect_44
+  - first:
+      213: -2473267113847215873
+    second: DoorRamEffect_45
+  - first:
+      213: -2331988986795300319
+    second: DoorRamEffect_46
+  - first:
+      213: 4754207255175049746
+    second: DoorRamEffect_47
+  - first:
+      213: -3462125404849896996
+    second: DoorRamEffect_48
+  - first:
+      213: -5833109670176511646
+    second: DoorRamEffect_49
+  - first:
+      213: 7250611605414668139
+    second: DoorRamEffect_50
+  - first:
+      213: -2886967620257300259
+    second: DoorRamEffect_51
+  - first:
+      213: -7865852073268157694
+    second: DoorRamEffect_52
+  - first:
+      213: -505004080803511053
+    second: DoorRamEffect_53
+  - first:
+      213: 3856079102524631476
+    second: DoorRamEffect_54
+  - first:
+      213: 4767721370148963969
+    second: DoorRamEffect_55
+  - first:
+      213: -1523469932749198860
+    second: DoorRamEffect_56
+  - first:
+      213: -4201688742323870892
+    second: DoorRamEffect_57
+  - first:
+      213: -1485401018384937297
+    second: DoorRamEffect_58
+  - first:
+      213: -5975282637659584397
+    second: DoorRamEffect_59
+  - first:
+      213: 7919244625822145377
+    second: DoorRamEffect_60
+  - first:
+      213: 8427803232388857443
+    second: DoorRamEffect_61
+  - first:
+      213: 8738204604465244312
+    second: DoorRamEffect_62
+  - first:
+      213: -5276465068330387335
+    second: DoorRamEffect_63
+  - first:
+      213: -3545799633790322881
+    second: DoorRamEffect_64
+  - first:
+      213: 635989751140282478
+    second: DoorRamEffect_65
+  - first:
+      213: 8661339351525574448
+    second: DoorRamEffect_66
+  - first:
+      213: 5467751291178496107
+    second: DoorRamEffect_67
+  - first:
+      213: 3141409261704365928
+    second: DoorRamEffect_68
+  - first:
+      213: 1222352972820898061
+    second: DoorRamEffect_69
+  - first:
+      213: -1159219030921844644
+    second: DoorRamEffect_70
+  - first:
+      213: 8109296304250974089
+    second: DoorRamEffect_71
+  - first:
+      213: 3812838830472242777
+    second: DoorRamEffect_72
+  - first:
+      213: 4607106275691990785
+    second: DoorRamEffect_73
+  - first:
+      213: -4775254251323207926
+    second: DoorRamEffect_74
+  - first:
+      213: -6458196853345182515
+    second: DoorRamEffect_75
+  - first:
+      213: 4479370261190406695
+    second: DoorRamEffect_76
+  - first:
+      213: -5122378306236208435
+    second: DoorRamEffect_77
+  - first:
+      213: 8004326879510220739
+    second: DoorRamEffect_78
+  - first:
+      213: 2591172268398658005
+    second: DoorRamEffect_79
+  - first:
+      213: 8844891487118790300
+    second: DoorRamEffect_80
+  - first:
+      213: -8043142601439372855
+    second: DoorRamEffect_81
+  - first:
+      213: 5093322217989357725
+    second: DoorRamEffect_82
+  - first:
+      213: 111941597404403682
+    second: DoorRamEffect_83
+  - first:
+      213: -7448647762628544010
+    second: DoorRamEffect_84
+  - first:
+      213: 5234878351793813771
+    second: DoorRamEffect_85
+  - first:
+      213: -4006143351029967901
+    second: DoorRamEffect_86
+  - first:
+      213: 1645556391046510032
+    second: DoorRamEffect_87
+  - first:
+      213: 1836492567803350858
+    second: DoorRamEffect_88
+  - first:
+      213: -9077776604360223104
+    second: DoorRamEffect_89
+  - first:
+      213: -6475338617355039365
+    second: DoorRamEffect_90
+  - first:
+      213: -2133631972376454592
+    second: DoorRamEffect_91
+  - first:
+      213: 2587025213441078508
+    second: DoorRamEffect_92
+  - first:
+      213: 232642464238246862
+    second: DoorRamEffect_93
+  - first:
+      213: 3826699497276024052
+    second: DoorRamEffect_94
+  - first:
+      213: 6768057705076375506
+    second: DoorRamEffect_95
+  - first:
+      213: 8489499309842564586
+    second: DoorRamEffect_96
+  - first:
+      213: 7049011055373512799
+    second: DoorRamEffect_97
+  - first:
+      213: 3234656261460990050
+    second: DoorRamEffect_98
+  - first:
+      213: 2968676680541134797
+    second: DoorRamEffect_99
+  - first:
+      213: 2561084037491147693
+    second: DoorRamEffect_100
+  - first:
+      213: 1515112210253039293
+    second: DoorRamEffect_101
+  - first:
+      213: -7148347515610501925
+    second: DoorRamEffect_102
+  - first:
+      213: -5853529533153437191
+    second: DoorRamEffect_103
+  - first:
+      213: -6574095118908825427
+    second: DoorRamEffect_104
+  - first:
+      213: 3716497700851769857
+    second: DoorRamEffect_105
+  - first:
+      213: 8844128666213883451
+    second: DoorRamEffect_106
+  - first:
+      213: 6180009097502069010
+    second: DoorRamEffect_107
+  - first:
+      213: -4405536808308306829
+    second: DoorRamEffect_108
+  - first:
+      213: -7777360395691092277
+    second: DoorRamEffect_109
+  - first:
+      213: -5476885155476530973
+    second: DoorRamEffect_110
+  - first:
+      213: 562059219005408704
+    second: DoorRamEffect_111
+  - first:
+      213: -1249804220020082604
+    second: DoorRamEffect_112
+  - first:
+      213: -7638272081331500970
+    second: DoorRamEffect_113
+  - first:
+      213: -1115642239526699507
+    second: DoorRamEffect_114
+  - first:
+      213: 8735901791716294783
+    second: DoorRamEffect_115
+  - first:
+      213: 3695036094498066455
+    second: DoorRamEffect_116
+  - first:
+      213: -8450570989594500991
+    second: DoorRamEffect_117
+  - first:
+      213: 2730391832014499107
+    second: DoorRamEffect_118
+  - first:
+      213: -556720171699484016
+    second: DoorRamEffect_119
+  - first:
+      213: 7881384772567726219
+    second: DoorRamEffect_120
+  - first:
+      213: 4777406070846379265
+    second: DoorRamEffect_121
+  - first:
+      213: 1296355621972326653
+    second: DoorRamEffect_122
+  - first:
+      213: -3511295788906004590
+    second: DoorRamEffect_123
+  - first:
+      213: 4797852626102855277
+    second: DoorRamEffect_124
+  - first:
+      213: -5069688402610481519
+    second: DoorRamEffect_125
+  - first:
+      213: -8110148710575812343
+    second: DoorRamEffect_126
+  - first:
+      213: -3665761311988578324
+    second: DoorRamEffect_127
+  - first:
+      213: 2314192972945942456
+    second: DoorRamEffect_128
+  - first:
+      213: 738967239634376287
+    second: DoorRamEffect_129
+  - first:
+      213: -4353236569917128349
+    second: DoorRamEffect_130
+  - first:
+      213: -4842885219171835188
+    second: DoorRamEffect_131
+  - first:
+      213: -757042631147376252
+    second: DoorRamEffect_132
+  - first:
+      213: 7936415818291875514
+    second: DoorRamEffect_133
+  - first:
+      213: 4518810044094113244
+    second: DoorRamEffect_134
+  - first:
+      213: -691539636621095189
+    second: DoorRamEffect_135
+  - first:
+      213: -2131110565178711221
+    second: DoorRamEffect_136
+  - first:
+      213: -4807350759091208242
+    second: DoorRamEffect_137
+  - first:
+      213: 81604669619707669
+    second: DoorRamEffect_138
+  - first:
+      213: -7438497747118237084
+    second: DoorRamEffect_139
+  - first:
+      213: -2735838736430207112
+    second: DoorRamEffect_140
+  - first:
+      213: 4280713267162481324
+    second: DoorRamEffect_141
+  - first:
+      213: -1089646297923525686
+    second: DoorRamEffect_142
+  - first:
+      213: -9171181420252227147
+    second: DoorRamEffect_143
+  - first:
+      213: 1674415402969630281
+    second: DoorRamEffect_144
+  - first:
+      213: -6040376790635771725
+    second: DoorRamEffect_145
+  - first:
+      213: 4958859140360281154
+    second: DoorRamEffect_146
+  - first:
+      213: -4875870791035200851
+    second: DoorRamEffect_147
+  - first:
+      213: -7797805355024488846
+    second: DoorRamEffect_148
+  - first:
+      213: 8649233329876183002
+    second: DoorRamEffect_149
+  - first:
+      213: 997638526356205536
+    second: DoorRamEffect_150
+  - first:
+      213: 4905826506914341157
+    second: DoorRamEffect_151
+  - first:
+      213: 6526632259493345591
+    second: DoorRamEffect_152
+  - first:
+      213: -6148713300943108901
+    second: DoorRamEffect_153
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DoorRamEffect_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2800
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feecacc5f5e5d0e4d8af3c5d0330751a
+      internalID: 1695451645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_001
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2800
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6965442a41e5a04cbb0fc1329f17118
+      internalID: -347082558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_002
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2800
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b1f50e3689bcc645b1a86f9b9e4ffe1
+      internalID: -1967222708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_003
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 2800
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a393eea83792834489d1ce229c5761b3
+      internalID: -304903976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2240
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e8e3b32cecdb174bbf46274686ab6ae
+      internalID: 1688264613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_005
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2240
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 831942c5b18932346ab656a0f8042691
+      internalID: 1298115010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_006
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2240
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 128406546e1a4ba44af399af5e105c47
+      internalID: -1638900470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_007
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 2240
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3751e32abb121864dba0fcec9d1bc4f1
+      internalID: 1639832596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b78c55a46d52004cb3f103bfd932f5f
+      internalID: -312351235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_009
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1680
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4367b14cfd8150a4a86db62105996aa1
+      internalID: 267455841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_010
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1680
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c173c7cd870ecd4d9d57667f7f355c4
+      internalID: -1623629797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_011
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 1680
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727e30f643b2d2744862c1bdfd838290
+      internalID: -817942012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ddb323a0f23d6046a72bbfefd4cfff4
+      internalID: 357475921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_013
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1120
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df91f580b5169a048a2409d4d268c8d1
+      internalID: -1532728537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_014
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1120
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ddcadbfab9acb345a2160f6db9a5faa
+      internalID: -2045859110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_015
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 1120
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a01a0e12d9b514b99805fa4f0d2549
+      internalID: -760205399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e3f5af54abf764fb7406c3d13023aa
+      internalID: -1153689257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_017
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 560
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 381c96b616ffe3e4baac6c3a91b0fcfa
+      internalID: 582175096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_018
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 560
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9048be75a26a2954ab696ebee768cd2f
+      internalID: 1913043627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_019
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 560
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57e3b7f82de1ad44fbae7df494b1718d
+      internalID: 115998289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62d8b8cbf6aeacd4f8c01552c822fb9b
+      internalID: 1215849494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_021
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1476a6eeac8d4004c9844432beb45f4e
+      internalID: 1921563888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_022
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a89657714456bfe42a6796ad221c1924
+      internalID: -1226503906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoorRamEffect_023
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 896
+        height: 560
+      alignment: 9
+      pivot: {x: 0.62276787, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece40f295eef94b4081283393495cc31
+      internalID: -1193609528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c0bb86fddf6c7fa41b480d1371ae0ca1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DoorRamEffect_000: 1695451645
+      DoorRamEffect_001: -347082558
+      DoorRamEffect_002: -1967222708
+      DoorRamEffect_003: -304903976
+      DoorRamEffect_004: 1688264613
+      DoorRamEffect_005: 1298115010
+      DoorRamEffect_006: -1638900470
+      DoorRamEffect_007: 1639832596
+      DoorRamEffect_008: -312351235
+      DoorRamEffect_009: 267455841
+      DoorRamEffect_010: -1623629797
+      DoorRamEffect_011: -817942012
+      DoorRamEffect_012: 357475921
+      DoorRamEffect_013: -1532728537
+      DoorRamEffect_014: -2045859110
+      DoorRamEffect_015: -760205399
+      DoorRamEffect_016: -1153689257
+      DoorRamEffect_017: 582175096
+      DoorRamEffect_018: 1913043627
+      DoorRamEffect_019: 115998289
+      DoorRamEffect_020: 1215849494
+      DoorRamEffect_021: 1921563888
+      DoorRamEffect_022: -1226503906
+      DoorRamEffect_023: -1193609528
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

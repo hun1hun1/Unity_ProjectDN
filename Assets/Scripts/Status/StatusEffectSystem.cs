@@ -24,17 +24,24 @@ public sealed class ActiveStatusEffect
         }
     }
 
-    // The amount is a duration for timed effects and a stack count for Burn.
+    // Amount stores timed debuff turns, Burn stacks, or the magnitude of attack power.
     internal int Amount;
     private readonly List<BuffApplication> buffs = new List<BuffApplication>();
     internal readonly List<ActiveContinuousCard> ContinuousSources = new List<ActiveContinuousCard>();
     public StatusEffectType Type { get; }
     public StatusEffectData Definition { get; internal set; }
     public int StackCount => Type == StatusEffectType.Burn ? Amount : 0;
+    internal int AttackPowerModifier => Type switch
+    {
+        StatusEffectType.AttackPowerUp => Amount,
+        StatusEffectType.AttackPowerDown => -Amount,
+        _ => 0
+    };
     public int BuffPower
     {
         get
         {
+            if (Type == StatusEffectType.AttackPowerUp) return Amount;
             long total = 0;
             foreach (BuffApplication buff in buffs)
                 if (!buff.IsPending) total += buff.Power;
@@ -49,6 +56,7 @@ public sealed class ActiveStatusEffect
     {
         get
         {
+            if (Definition.IsAttackPower) return true;
             if (buffs.Exists(buff => buff.Duration == BuffDuration.UntilBattleEnd)) return true;
             foreach (ActiveContinuousCard source in ContinuousSources)
                 if (source.IsActive && source.IsPermanent) return true;
@@ -69,7 +77,7 @@ public sealed class ActiveStatusEffect
     {
         get
         {
-            if (Type == StatusEffectType.Burn) return 0;
+            if (Type == StatusEffectType.Burn || Definition.IsAttackPower) return 0;
             int turns = Amount;
             foreach (BuffApplication buff in buffs)
                 if (buff.Duration == BuffDuration.FixedTurns || buff.Duration == BuffDuration.NextTurn && !buff.IsPending)
@@ -139,12 +147,19 @@ public sealed class StatusEffectSystem
     }
 
     public int GetBuffPower(StatusEffectType type) => active.Find(effect => effect.Type == type)?.BuffPower ?? 0;
+    internal int AttackPowerModifier => active.Find(effect => effect.Definition.IsAttackPower)?.AttackPowerModifier ?? 0;
+
+    internal static int CombineAttackPower(int current, StatusEffectType type, int power)
+    {
+        long delta = type == StatusEffectType.AttackPowerUp ? power : -(long)power;
+        return (int)Math.Max(-int.MaxValue, Math.Min(int.MaxValue, current + delta));
+    }
 
     // The owning continuous card is the only clock for these contributions.
     public Action ApplyContinuous(StatusEffectData definition, ActiveContinuousCard source)
     {
         if (definition == null || definition.Category != StatusEffectCategory.Debuff ||
-            definition.Type == StatusEffectType.Burn || IsImmune(definition.Type) || source == null || !source.IsActive ||
+            definition.Type == StatusEffectType.Burn || definition.IsAttackPower || IsImmune(definition.Type) || source == null || !source.IsActive ||
             !definition.CanApply(1, 1)) return null;
         ActiveStatusEffect entry = active.Find(effect => effect.Type == definition.Type);
         if (entry == null)
@@ -175,6 +190,11 @@ public sealed class StatusEffectSystem
     {
         if (definition == null || IsImmune(definition.Type) || !definition.CanApply(turns, buffPower))
             return false;
+        if (definition.IsAttackPower)
+        {
+            ApplyAttackPower(definition, buffPower);
+            return true;
+        }
         if (definition.Category == StatusEffectCategory.Buff)
         {
             ActiveStatusEffect entry = active.Find(effect => effect.Type == definition.Type);
@@ -203,12 +223,36 @@ public sealed class StatusEffectSystem
         return true;
     }
 
+    private void ApplyAttackPower(StatusEffectData definition, int power)
+    {
+        int index = active.FindIndex(effect => effect.Definition.IsAttackPower);
+        if (index < 0)
+        {
+            active.Add(new ActiveStatusEffect(definition, power));
+        }
+        else
+        {
+            ActiveStatusEffect current = active[index];
+            int net = CombineAttackPower(current.AttackPowerModifier, definition.Type, power);
+            if (net == 0)
+                active.RemoveAt(index);
+            else if (Math.Sign(net) != Math.Sign(current.AttackPowerModifier))
+                active[index] = new ActiveStatusEffect(definition, Math.Abs(net));
+            else
+            {
+                current.Amount = Math.Abs(net);
+                if (current.Type == definition.Type) current.Definition = definition;
+            }
+        }
+        Changed?.Invoke();
+    }
+
     public void ReduceRemainingTurns()
     {
         if (active.Count == 0) return;
         for (int i = active.Count - 1; i >= 0; i--)
         {
-            if (active[i].Type == StatusEffectType.Burn) continue;
+            if (active[i].Type == StatusEffectType.Burn || active[i].Definition.IsAttackPower) continue;
             if (active[i].Amount > 0) active[i].Amount--;
             active[i].TickBuffs();
             if (!active[i].IsPresent) active.RemoveAt(i);
@@ -242,10 +286,15 @@ public sealed class StatusEffectSystem
         Changed?.Invoke();
     }
 
-    internal void ClearBuffs()
+    internal void ClearBattleEndStatuses()
     {
-        if (active.RemoveAll(effect => effect.Definition.Category == StatusEffectCategory.Buff) > 0)
+        if (active.RemoveAll(effect => effect.Definition.Category == StatusEffectCategory.Buff || effect.Definition.IsAttackPower) > 0)
             Changed?.Invoke();
+    }
+
+    internal void Remove(StatusEffectType type)
+    {
+        if (active.RemoveAll(effect => effect.Type == type) > 0) Changed?.Invoke();
     }
 
     public void Clear()

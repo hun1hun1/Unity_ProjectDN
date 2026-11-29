@@ -29,6 +29,7 @@ public sealed class EnemyActionPreviewContext
     private int enemyHP;
     private int playerBlock;
     private int playerThorns;
+    private int enemyAttackPower;
     public bool CanContinue => (!hasPlayer || playerHP > 0) && (!hasEnemy || enemyHP > 0);
 
     public EnemyActionPreviewContext(BattleManager battle, bool summarizeStatuses = false)
@@ -44,6 +45,7 @@ public sealed class EnemyActionPreviewContext
         enemyHP = hasEnemy ? enemy.GetCurrentHP() : 0;
         playerBlock = hasPlayer ? player.GetBlock() : 0;
         playerThorns = hasPlayer ? player.StatusEffects.GetBuffPower(StatusEffectType.Thorns) : 0;
+        enemyAttackPower = hasEnemy ? enemy.StatusEffects.AttackPowerModifier : 0;
         playerStatuses = Copy(player); enemyStatuses = Copy(enemy);
     }
 
@@ -70,7 +72,8 @@ public sealed class EnemyActionPreviewContext
     {
         bool warded = damage > 0 && hasPlayer && hasEnemy && CanContinue && playerStatuses.Remove(StatusEffectType.Ward);
         int amount = warded ? 0 : DamageCalculator.CalculateWithModifiers(damage,
-            enemyStatuses.Contains(StatusEffectType.Rust), playerStatuses.Contains(StatusEffectType.WeaknessExposure));
+            enemyStatuses.Contains(StatusEffectType.Rust), playerStatuses.Contains(StatusEffectType.WeaknessExposure),
+            enemyAttackPower);
         if (hasPlayer)
         {
             playerHP = Math.Max(0, playerHP - Math.Max(0, amount - playerBlock));
@@ -90,6 +93,12 @@ public sealed class EnemyActionPreviewContext
     public void Apply(StatusEffectData status, EnemyTargetType target, int turns, int buffPower = 1)
     {
         if (status == null || IsImmune(target, status.Type) || !status.CanApply(turns, buffPower)) return;
+        if (status.IsAttackPower)
+        {
+            if (target == EnemyTargetType.Self)
+                enemyAttackPower = StatusEffectSystem.CombineAttackPower(enemyAttackPower, status.Type, buffPower);
+            return;
+        }
         if (status.Category == StatusEffectCategory.Buff)
         {
             if (status.Duration == BuffDuration.NextTurn) return;

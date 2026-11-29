@@ -1,0 +1,68 @@
+{
+  "name": "ink-crow-splash-v1",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 1200,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "spriteSheet": "ink-crow-splash-spritesheet.png",
+  "sourceArt": "../ink-crow-idle-spritesheet.png",
+  "motion": "Raises its wings, snaps them down to release a leftward fan of ink, and returns to the idle pose.",
+  "launchFrameIndex": 6,
+  "launchTimeMs": 300,
+  "impactFrameIndex": 12,
+  "impactTimeMs": 600,
+  "effects": {
+    "spriteSheet": "ink-crow-splash-effects.png",
+    "columns": 3,
+    "rows": 1,
+    "cellWidth": 384,
+    "cellHeight": 384,
+    "pivotOrigin": "bottom-left of each cell",
+    "sprites": [
+      {
+        "name": "wing_release",
+        "column": 0,
+        "pivotNormalized": [
+          0.8619792,
+          0.5
+        ],
+        "timeMs": 300
+      },
+      {
+        "name": "flying_ink_drop",
+        "column": 1,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "timeMs": 300
+      },
+      {
+        "name": "impact_blot",
+        "column": 2,
+        "pivotNormalized": [
+          0.5,
+          0.5
+        ],
+        "timeMs": 600
+      }
+    ]
+  },
+  "preview": {
+    "file": "ink-crow-splash-preview.gif",
+    "loops": true,
+    "endHoldMs": 500
+  }
+}

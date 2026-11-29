@@ -1,0 +1,74 @@
+{
+  "name": "locked-gatekeeper-door-ram-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "locked-gatekeeper-door-ram-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../locked-gatekeeper-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "endPose": "closed-idle",
+  "motion": "The closed gate braces backward, lunges to the left with its doors leading, then recoils from the collision and settles. Short sparks mark the leading edge while dust lifts around the threshold.",
+  "cues": {
+    "braceStarts": {
+      "frameIndex": 2,
+      "timeMs": 120
+    },
+    "chargeStarts": {
+      "frameIndex": 10,
+      "timeMs": 600
+    },
+    "ramImpact": {
+      "frameIndex": 14,
+      "timeMs": 840
+    },
+    "recoveryStarts": {
+      "frameIndex": 17,
+      "timeMs": 1020
+    },
+    "idleMatched": {
+      "frameIndex": 31,
+      "timeMs": 1860
+    }
+  },
+  "doorRamEffect": {
+    "spriteSheet": "locked-gatekeeper-door-ram-fx-spritesheet.png",
+    "frameWidth": 896,
+    "frameHeight": 560,
+    "columns": 4,
+    "rows": 6,
+    "frameCount": 24,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 10,
+    "lastBodyFrameIndex": 33,
+    "offsetFromBodyTopLeftPx": [
+      -174,
+      200
+    ],
+    "pivotNormalized": [
+      0.6227678571428571,
+      0.07142857142857142
+    ],
+    "layer": "inFrontOfBody"
+  },
+  "preview": {
+    "file": "locked-gatekeeper-door-ram-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "locked-gatekeeper-close-ready-idle-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 70,
+  "frameRate": 14.285714285714286,
+  "durationMs": 2520,
+  "loop": true,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-close-ready-idle-spritesheet.png",
+  "sourceArt": "../locked-gatekeeper-idle-spritesheet.png",
+  "pose": "close-ready",
+  "restingDoorAnglesDegrees": { "left": 40, "right": 35 },
+  "motion": "In a partially closed posture the two leaves tug inward and tremble, leaving a narrow gap. The locking plate inches toward the center and its keyhole brightens under tension.",
+  "preview": {
+    "file": "locked-gatekeeper-close-ready-idle-preview.gif",
+    "loops": true
+  }
+}

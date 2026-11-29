@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: ChargedStrikeEffect
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -1039062229, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -553904304, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: 381263766, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -877087959, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -786600933, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -1537571707, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -640370319, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -1979791246, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -707523084, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -1799792842, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -1571733762, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: 704025628, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -1320763661, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: 495082536, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -1477328782, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: 1538039517, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -12147096, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: 456995502, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -381153481, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  - {fileID: -395526989, guid: ee76accc170348148a9e246ce53af9c1, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.9166667, y: 0.017361112}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

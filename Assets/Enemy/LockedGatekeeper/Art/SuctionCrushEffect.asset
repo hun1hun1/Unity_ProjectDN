@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: SuctionCrushEffect
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: 1023874761, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 1406291417, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -668541310, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 2119413851, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -422473091, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 430549366, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 1469417536, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1214433774, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 1972795304, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 54320391, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1646038834, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -582981342, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -974242976, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 1683990250, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -290249481, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1171729017, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1655646407, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -609669249, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1027010564, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -275850234, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1006531213, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 485634071, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1015969756, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1427923318, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -2068260731, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 379992791, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1615854718, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1668356933, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 1808252931, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: -1422085096, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 2055904516, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  - {fileID: 1377225853, guid: c77f85f10520bfb4e9884023df954038, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.7167969, y: 0.040625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

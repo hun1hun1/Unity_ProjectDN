@@ -36,6 +36,8 @@ public class DeckPileHoverUI : MonoBehaviour, IPointerEnterHandler, IPointerExit
     public void OnPointerEnter(PointerEventData eventData)
     {
         if (!CanHover()) return;
+        if (!pointerInside && TryGetComponent<DeckPileButton>(out _))
+            GameSfx.Play(SfxId.CardHover);
         pointerInside = true;
         enteredAt = Time.unscaledTime;
         tooltipShown = false;

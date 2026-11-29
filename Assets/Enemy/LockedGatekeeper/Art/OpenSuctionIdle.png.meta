@@ -1,0 +1,1189 @@
+fileFormatVersion: 2
+guid: e520056384ba4fa418965a1c732d7dfa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3975194963038819700
+    second: OpenSuctionIdle_0
+  - first:
+      213: -6951766863923461
+    second: OpenSuctionIdle_1
+  - first:
+      213: -5813078774833725234
+    second: OpenSuctionIdle_2
+  - first:
+      213: 1908066887327141239
+    second: OpenSuctionIdle_3
+  - first:
+      213: -4215602819154973961
+    second: OpenSuctionIdle_4
+  - first:
+      213: -3406170551536810320
+    second: OpenSuctionIdle_5
+  - first:
+      213: 2057318832406745154
+    second: OpenSuctionIdle_6
+  - first:
+      213: -1882328163333685315
+    second: OpenSuctionIdle_7
+  - first:
+      213: -3430239151745761277
+    second: OpenSuctionIdle_8
+  - first:
+      213: -3762604822728170244
+    second: OpenSuctionIdle_9
+  - first:
+      213: 5926889907604388484
+    second: OpenSuctionIdle_10
+  - first:
+      213: 4649756991033799949
+    second: OpenSuctionIdle_11
+  - first:
+      213: 4027743270935547511
+    second: OpenSuctionIdle_12
+  - first:
+      213: 3558285486048865401
+    second: OpenSuctionIdle_13
+  - first:
+      213: -4833065194073055405
+    second: OpenSuctionIdle_14
+  - first:
+      213: 1801972569393361699
+    second: OpenSuctionIdle_15
+  - first:
+      213: -1361592096457544506
+    second: OpenSuctionIdle_16
+  - first:
+      213: -3012467563271014271
+    second: OpenSuctionIdle_17
+  - first:
+      213: 1716006068197281411
+    second: OpenSuctionIdle_18
+  - first:
+      213: -7167653806271342431
+    second: OpenSuctionIdle_19
+  - first:
+      213: -2415438135124060041
+    second: OpenSuctionIdle_20
+  - first:
+      213: -7130378832712018767
+    second: OpenSuctionIdle_21
+  - first:
+      213: 1192171407844984634
+    second: OpenSuctionIdle_22
+  - first:
+      213: -3662470033862213255
+    second: OpenSuctionIdle_23
+  - first:
+      213: -5779544145502746035
+    second: OpenSuctionIdle_24
+  - first:
+      213: 722964605740828704
+    second: OpenSuctionIdle_25
+  - first:
+      213: 755235520759255103
+    second: OpenSuctionIdle_26
+  - first:
+      213: 115044186803626505
+    second: OpenSuctionIdle_27
+  - first:
+      213: 9064866347745997563
+    second: OpenSuctionIdle_28
+  - first:
+      213: 3888612757646180592
+    second: OpenSuctionIdle_29
+  - first:
+      213: 5727292970891741370
+    second: OpenSuctionIdle_30
+  - first:
+      213: -4659441752500304007
+    second: OpenSuctionIdle_31
+  - first:
+      213: -8158202948098474737
+    second: OpenSuctionIdle_32
+  - first:
+      213: -6563230172933035909
+    second: OpenSuctionIdle_33
+  - first:
+      213: 3271954163549771729
+    second: OpenSuctionIdle_34
+  - first:
+      213: 5338346415565826869
+    second: OpenSuctionIdle_35
+  - first:
+      213: 3384323137794980701
+    second: OpenSuctionIdle_36
+  - first:
+      213: 5201438951501362549
+    second: OpenSuctionIdle_37
+  - first:
+      213: 2657677156208753682
+    second: OpenSuctionIdle_38
+  - first:
+      213: -1259203629230106811
+    second: OpenSuctionIdle_39
+  - first:
+      213: -5791446961029259580
+    second: OpenSuctionIdle_40
+  - first:
+      213: -5874944898933276771
+    second: OpenSuctionIdle_41
+  - first:
+      213: 4392330938440418972
+    second: OpenSuctionIdle_42
+  - first:
+      213: -2563492035257959119
+    second: OpenSuctionIdle_43
+  - first:
+      213: -9111082832393471658
+    second: OpenSuctionIdle_44
+  - first:
+      213: 1888190940798782079
+    second: OpenSuctionIdle_45
+  - first:
+      213: 2226233303540209431
+    second: OpenSuctionIdle_46
+  - first:
+      213: 6194359096792041110
+    second: OpenSuctionIdle_47
+  - first:
+      213: 798799523348876941
+    second: OpenSuctionIdle_48
+  - first:
+      213: 5594648612427314328
+    second: OpenSuctionIdle_49
+  - first:
+      213: 2589226295309949793
+    second: OpenSuctionIdle_50
+  - first:
+      213: -8358016138682737819
+    second: OpenSuctionIdle_51
+  - first:
+      213: 7618632337615549979
+    second: OpenSuctionIdle_52
+  - first:
+      213: -1239013756486316501
+    second: OpenSuctionIdle_53
+  - first:
+      213: 1783362650730550537
+    second: OpenSuctionIdle_54
+  - first:
+      213: -6117308480955257544
+    second: OpenSuctionIdle_55
+  - first:
+      213: -8634243697632731512
+    second: OpenSuctionIdle_56
+  - first:
+      213: 2495383905791003699
+    second: OpenSuctionIdle_57
+  - first:
+      213: -181527946151336909
+    second: OpenSuctionIdle_58
+  - first:
+      213: -3925046716626964776
+    second: OpenSuctionIdle_59
+  - first:
+      213: -3378671770598116127
+    second: OpenSuctionIdle_60
+  - first:
+      213: -1860592447887092806
+    second: OpenSuctionIdle_61
+  - first:
+      213: -1690875823297417567
+    second: OpenSuctionIdle_62
+  - first:
+      213: 5289347188045208843
+    second: OpenSuctionIdle_63
+  - first:
+      213: -1273722997221876634
+    second: OpenSuctionIdle_64
+  - first:
+      213: -8440689838851766515
+    second: OpenSuctionIdle_65
+  - first:
+      213: -5674568545931471241
+    second: OpenSuctionIdle_66
+  - first:
+      213: -5098445789545372306
+    second: OpenSuctionIdle_67
+  - first:
+      213: 6178565290941620401
+    second: OpenSuctionIdle_68
+  - first:
+      213: -118935290705262673
+    second: OpenSuctionIdle_69
+  - first:
+      213: -9060208481535639497
+    second: OpenSuctionIdle_70
+  - first:
+      213: 5756864391089478241
+    second: OpenSuctionIdle_71
+  - first:
+      213: -2948679259050331443
+    second: OpenSuctionIdle_72
+  - first:
+      213: 6399962055244328614
+    second: OpenSuctionIdle_73
+  - first:
+      213: 2784558643801090535
+    second: OpenSuctionIdle_74
+  - first:
+      213: 2357087872284446130
+    second: OpenSuctionIdle_75
+  - first:
+      213: -5807229635696650537
+    second: OpenSuctionIdle_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OpenSuctionIdle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70bc887c43a1ee45b03d8f9421e657b
+      internalID: -973367842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_001
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2bb24d2b2a0ad94e8ec7349740071b1
+      internalID: -374876378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_002
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ec5923be1560ac40b2e115ea55b68a7
+      internalID: 607792004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_003
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ff53eb74a52e64489f0472424741a3
+      internalID: -1216950091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_004
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3791671e34034e14cb9ebf114c966ccd
+      internalID: 1095646620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_005
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3840
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e08f61f3a209d24482a07057c8e1d9c
+      internalID: -1497903164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f772802aa35ded7479e99bb146279ef9
+      internalID: -556597794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_007
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 685c9abfa7d21064887d95f43f7436d5
+      internalID: -1789803953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c88ad1f50383e4da31dd150252f1a5
+      internalID: 610676973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_009
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b66e56195ee14944daf0040cec674334
+      internalID: -2007915219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_010
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f86c905292ed01940b1e2e8c467cbe2e
+      internalID: -23497138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_011
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 3072
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb619928a27059e45af61ed799060741
+      internalID: -605101959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d280c781f4feb6a42b43be920d64fa4b
+      internalID: 596770716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_013
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12c70f4f4e87e64bb54006a278c68dd
+      internalID: 935435716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_014
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23755e1016d48374195852c15b844b56
+      internalID: 1684359507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_015
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35dce32275d30ff4189bfa21663dc549
+      internalID: 1217960331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_016
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b374d6b6044c1334cb254d1f3d36de88
+      internalID: -1732567152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_017
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2304
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd36acc7476a3d44b84345a11730ca8
+      internalID: 1121195692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e42d98bd4d1c614180d9cf5c42ef9d6
+      internalID: -1587715868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_019
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3971430991e76842ada6e34289e3b1d
+      internalID: 10816002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e6b78ebb9ade5949a599d5c19df7ab1
+      internalID: 476798692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_021
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9869830dad3a7d34ab67a03419b19e5d
+      internalID: -1836517100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_022
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4efcb3cf76128f489f5a0e938454a91
+      internalID: -1783204409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_023
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1536
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b7360a62351822448b06115f05b4fcd
+      internalID: 962225096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b51dfbf93ebe3a743a3c510069d6eb61
+      internalID: 1546424757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_025
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263aa4afe3103354ebf80e6fc7a9fbe5
+      internalID: -1583676994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_026
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54bcb87bc61bcf04fa0b37651f68f441
+      internalID: -1732546657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_027
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2d0d2e90d27244b85b6455d13281f6
+      internalID: -1942952238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_028
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea298e39eca98c4292f169501c71d1f
+      internalID: 1863374486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_029
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 768
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ebf738989006ed408ed9f111fc9fbbf
+      internalID: -1522953082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd73c852398e5f41ad785331cc175a3
+      internalID: 763563174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_031
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ab90d7e47603eb41a6986805bd0ec8b
+      internalID: 40486981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_032
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eac00fda305e29448a988e14236e6f5
+      internalID: -930540409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_033
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b9a0437b0f7d246b2cc565084acffe
+      internalID: 402533138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_034
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7190af060d7f744b24efd1e1984b43
+      internalID: 869362213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OpenSuctionIdle_035
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 768
+        height: 768
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eadf9cc97b64db74ab93f8ca3167c32d
+      internalID: -221583752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d1d8d47a7a5f95a4b82fe14bd24fd164
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OpenSuctionIdle_000: -973367842
+      OpenSuctionIdle_001: -374876378
+      OpenSuctionIdle_002: 607792004
+      OpenSuctionIdle_003: -1216950091
+      OpenSuctionIdle_004: 1095646620
+      OpenSuctionIdle_005: -1497903164
+      OpenSuctionIdle_006: -556597794
+      OpenSuctionIdle_007: -1789803953
+      OpenSuctionIdle_008: 610676973
+      OpenSuctionIdle_009: -2007915219
+      OpenSuctionIdle_010: -23497138
+      OpenSuctionIdle_011: -605101959
+      OpenSuctionIdle_012: 596770716
+      OpenSuctionIdle_013: 935435716
+      OpenSuctionIdle_014: 1684359507
+      OpenSuctionIdle_015: 1217960331
+      OpenSuctionIdle_016: -1732567152
+      OpenSuctionIdle_017: 1121195692
+      OpenSuctionIdle_018: -1587715868
+      OpenSuctionIdle_019: 10816002
+      OpenSuctionIdle_020: 476798692
+      OpenSuctionIdle_021: -1836517100
+      OpenSuctionIdle_022: -1783204409
+      OpenSuctionIdle_023: 962225096
+      OpenSuctionIdle_024: 1546424757
+      OpenSuctionIdle_025: -1583676994
+      OpenSuctionIdle_026: -1732546657
+      OpenSuctionIdle_027: -1942952238
+      OpenSuctionIdle_028: 1863374486
+      OpenSuctionIdle_029: -1522953082
+      OpenSuctionIdle_030: 763563174
+      OpenSuctionIdle_031: 40486981
+      OpenSuctionIdle_032: -930540409
+      OpenSuctionIdle_033: 402533138
+      OpenSuctionIdle_034: 869362213
+      OpenSuctionIdle_035: -221583752
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

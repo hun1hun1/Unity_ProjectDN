@@ -5,7 +5,10 @@ public enum StatusEffectType
     DefenseBreak,
     Burn,
     Thorns,
-    Ward
+    Ward,
+    AttackPowerUp,
+    AttackPowerDown,
+    GateClosed
 }
 
 public enum StatusEffectCategory { Debuff, Buff }

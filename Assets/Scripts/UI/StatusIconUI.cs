@@ -80,7 +80,9 @@ public class StatusIconUI : MonoBehaviour, IPointerEnterHandler, IPointerExitHan
         int amount = effect.Type == StatusEffectType.Burn ? effect.StackCount : effect.RemainingTurns;
         if (turnsText != null)
         {
-            if (effect.IsPermanent) turnsText.text = "∞";
+            if (effect.Type == StatusEffectType.GateClosed) turnsText.text = "";
+            else if (effect.Definition.IsAttackPower) turnsText.text = Mathf.Abs(effect.AttackPowerModifier).ToString();
+            else if (effect.IsPermanent) turnsText.text = "∞";
             else if (effect.IsPending && !effect.IsActive) turnsText.text = "–";
             else if (amount == 0 && (effect.HasNextAttackBuff || effect.HasNextIncomingAttackBuff)) turnsText.text = "1";
             else turnsText.text = amount.ToString();

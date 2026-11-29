@@ -98,8 +98,16 @@ public class CardUsePresentationFlowTests
         Assert.That(battle.Result, Is.EqualTo(BattleResult.Victory));
         yield return null;
 
-        var routing = battle.GetComponentInChildren<SettingsAudioSource>();
-        Assert.That(routing, Is.Not.Null, "The killing shot should play through the battle's audio source.");
+        var library = Resources.Load<SfxLibrary>(nameof(SfxLibrary));
+        Assert.That(library, Is.Not.Null);
+        var fireSound = UnityEditor.AssetDatabase.LoadAssetAtPath<PlaySoundPresentationStep>("Assets/CardPresentations/Steps/FireSound.asset");
+        Assert.That(fireSound.sfxId, Is.EqualTo(SfxId.SoldierFire));
+        Assert.That(library.GetClip(fireSound.sfxId)?.name, Is.EqualTo("soldier-fire-realistic"));
+
+        var sharedPlayer = GameObject.Find(nameof(GameSfx));
+        Assert.That(sharedPlayer, Is.Not.Null, "The killing shot should create the shared player when BattleScene is opened directly.");
+        var routing = sharedPlayer.GetComponent<SettingsAudioSource>();
+        Assert.That(routing, Is.Not.Null);
         var source = routing.GetComponent<AudioSource>();
         Assert.That(source.isPlaying, Is.True, "The shot should outlast the ending card presentation.");
 

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: Engulf
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: 1299239526, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1539669332, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1789887837, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 1730445015, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -676466384, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 859450466, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 548238702, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1331466908, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1648111188, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 284993877, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 402764052, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1111280426, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 1208313360, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1661399619, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -685521604, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1069346740, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -2058379768, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 561316210, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -886190842, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 2090369814, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -1528970024, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 983393544, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: 358864345, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  - {fileID: -511879175, guid: dd9ff68feb103944b9a50e5a76331559, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.5, y: 0.0625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

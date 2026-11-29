@@ -1,0 +1,30 @@
+{
+  "name": "inverted-hourglass-sand-gather-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 70,
+  "frameRate": 14.285714285714286,
+  "durationMs": 2520,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "inverted-hourglass-sand-gather-spritesheet.png",
+  "sourceArt": "../inverted-hourglass-idle-spritesheet.png",
+  "motion": "Loose sand curls toward the floating hourglass, rises through the neck, and collects in the upper bulb.",
+  "endPose": "sand-collected-in-upper-bulb",
+  "cues": {
+    "gatherStarts": { "frameIndex": 3, "timeMs": 210 },
+    "sandRises": { "frameIndex": 8, "timeMs": 560 },
+    "sandCollected": { "frameIndex": 29, "timeMs": 2030 }
+  },
+  "preview": {
+    "file": "inverted-hourglass-sand-gather-preview.gif",
+    "loops": true,
+    "endHoldMs": 560
+  }
+}

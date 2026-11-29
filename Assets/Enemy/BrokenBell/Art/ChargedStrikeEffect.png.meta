@@ -1,0 +1,980 @@
+fileFormatVersion: 2
+guid: ee76accc170348148a9e246ce53af9c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7290812483217575253
+    second: ChargedStrikeEffect_0
+  - first:
+      213: -7673244753015511441
+    second: ChargedStrikeEffect_1
+  - first:
+      213: -1205755399750443684
+    second: ChargedStrikeEffect_2
+  - first:
+      213: 519410622601545993
+    second: ChargedStrikeEffect_3
+  - first:
+      213: -4067043547907881605
+    second: ChargedStrikeEffect_4
+  - first:
+      213: 8356713499983151988
+    second: ChargedStrikeEffect_5
+  - first:
+      213: -7550424316512137844
+    second: ChargedStrikeEffect_6
+  - first:
+      213: -2600836253766203557
+    second: ChargedStrikeEffect_7
+  - first:
+      213: 5135521262602605733
+    second: ChargedStrikeEffect_8
+  - first:
+      213: 5568567300997636617
+    second: ChargedStrikeEffect_9
+  - first:
+      213: -7704735556306099137
+    second: ChargedStrikeEffect_10
+  - first:
+      213: -2241210995780007741
+    second: ChargedStrikeEffect_11
+  - first:
+      213: 5492324894299896993
+    second: ChargedStrikeEffect_12
+  - first:
+      213: 2109777515362593502
+    second: ChargedStrikeEffect_13
+  - first:
+      213: -2433931983817420214
+    second: ChargedStrikeEffect_14
+  - first:
+      213: 5472250592824552642
+    second: ChargedStrikeEffect_15
+  - first:
+      213: 1053597370027065346
+    second: ChargedStrikeEffect_16
+  - first:
+      213: -5577145422480896325
+    second: ChargedStrikeEffect_17
+  - first:
+      213: 8037694392484662256
+    second: ChargedStrikeEffect_18
+  - first:
+      213: 5065396261855409010
+    second: ChargedStrikeEffect_19
+  - first:
+      213: 4687964110743498367
+    second: ChargedStrikeEffect_20
+  - first:
+      213: -8317461232874783637
+    second: ChargedStrikeEffect_21
+  - first:
+      213: 1212405693695058843
+    second: ChargedStrikeEffect_22
+  - first:
+      213: 2915329230388131888
+    second: ChargedStrikeEffect_23
+  - first:
+      213: 7384345165015041865
+    second: ChargedStrikeEffect_24
+  - first:
+      213: 7957601614259322840
+    second: ChargedStrikeEffect_25
+  - first:
+      213: 4241048124889259879
+    second: ChargedStrikeEffect_26
+  - first:
+      213: -3069164163142722234
+    second: ChargedStrikeEffect_27
+  - first:
+      213: -1447236809226600622
+    second: ChargedStrikeEffect_28
+  - first:
+      213: -6531767422034771745
+    second: ChargedStrikeEffect_29
+  - first:
+      213: 4094180590180647809
+    second: ChargedStrikeEffect_30
+  - first:
+      213: -9210338730835588429
+    second: ChargedStrikeEffect_31
+  - first:
+      213: -7946743435596899926
+    second: ChargedStrikeEffect_32
+  - first:
+      213: 4783809739947243990
+    second: ChargedStrikeEffect_33
+  - first:
+      213: 23567352706303166
+    second: ChargedStrikeEffect_34
+  - first:
+      213: -6863452310994873751
+    second: ChargedStrikeEffect_35
+  - first:
+      213: 7934997874901611392
+    second: ChargedStrikeEffect_36
+  - first:
+      213: -2928696228059606691
+    second: ChargedStrikeEffect_37
+  - first:
+      213: -7938533743915388716
+    second: ChargedStrikeEffect_38
+  - first:
+      213: -7480428707726756767
+    second: ChargedStrikeEffect_39
+  - first:
+      213: 866239372643980414
+    second: ChargedStrikeEffect_40
+  - first:
+      213: 7758017593831259500
+    second: ChargedStrikeEffect_41
+  - first:
+      213: 5529115535900595774
+    second: ChargedStrikeEffect_42
+  - first:
+      213: -1283121699242032941
+    second: ChargedStrikeEffect_43
+  - first:
+      213: 7624010033854540520
+    second: ChargedStrikeEffect_44
+  - first:
+      213: -1800313868171710964
+    second: ChargedStrikeEffect_45
+  - first:
+      213: -794074805795727620
+    second: ChargedStrikeEffect_46
+  - first:
+      213: 9045625359777336655
+    second: ChargedStrikeEffect_47
+  - first:
+      213: 21797478756406555
+    second: ChargedStrikeEffect_48
+  - first:
+      213: -7055186257881105008
+    second: ChargedStrikeEffect_49
+  - first:
+      213: 8549346766910990455
+    second: ChargedStrikeEffect_50
+  - first:
+      213: -5820407029381150655
+    second: ChargedStrikeEffect_51
+  - first:
+      213: 3750006922250294099
+    second: ChargedStrikeEffect_52
+  - first:
+      213: 7368688631932163728
+    second: ChargedStrikeEffect_53
+  - first:
+      213: -362466409152469325
+    second: ChargedStrikeEffect_54
+  - first:
+      213: 5804239921745543066
+    second: ChargedStrikeEffect_55
+  - first:
+      213: -3781095083950263655
+    second: ChargedStrikeEffect_56
+  - first:
+      213: -420301552471896975
+    second: ChargedStrikeEffect_57
+  - first:
+      213: 8385003657608339712
+    second: ChargedStrikeEffect_58
+  - first:
+      213: 871363064548159387
+    second: ChargedStrikeEffect_59
+  - first:
+      213: -9128077431748034351
+    second: ChargedStrikeEffect_60
+  - first:
+      213: -5153662208069840259
+    second: ChargedStrikeEffect_61
+  - first:
+      213: 2465166424724678078
+    second: ChargedStrikeEffect_62
+  - first:
+      213: 7396433482652560811
+    second: ChargedStrikeEffect_63
+  - first:
+      213: -7589511115585489630
+    second: ChargedStrikeEffect_64
+  - first:
+      213: -5076330379068277380
+    second: ChargedStrikeEffect_65
+  - first:
+      213: 6413428948347427867
+    second: ChargedStrikeEffect_66
+  - first:
+      213: 2349313295744586684
+    second: ChargedStrikeEffect_67
+  - first:
+      213: 5814696799876510635
+    second: ChargedStrikeEffect_68
+  - first:
+      213: 7209643226637458907
+    second: ChargedStrikeEffect_69
+  - first:
+      213: 5336261275033834761
+    second: ChargedStrikeEffect_70
+  - first:
+      213: -341645393558568635
+    second: ChargedStrikeEffect_71
+  - first:
+      213: -6912160583066242801
+    second: ChargedStrikeEffect_72
+  - first:
+      213: 2644402768111310845
+    second: ChargedStrikeEffect_73
+  - first:
+      213: 4909788637403132556
+    second: ChargedStrikeEffect_74
+  - first:
+      213: 5788420990944193327
+    second: ChargedStrikeEffect_75
+  - first:
+      213: 3028542218594272147
+    second: ChargedStrikeEffect_76
+  - first:
+      213: -4318106593767599726
+    second: ChargedStrikeEffect_77
+  - first:
+      213: -8869005961376462071
+    second: ChargedStrikeEffect_78
+  - first:
+      213: 3381121836130335626
+    second: ChargedStrikeEffect_79
+  - first:
+      213: -4638241598022610514
+    second: ChargedStrikeEffect_80
+  - first:
+      213: 3330114571614385458
+    second: ChargedStrikeEffect_81
+  - first:
+      213: 3998014681395310525
+    second: ChargedStrikeEffect_82
+  - first:
+      213: -1510083698662633315
+    second: ChargedStrikeEffect_83
+  - first:
+      213: 2603665356392820203
+    second: ChargedStrikeEffect_84
+  - first:
+      213: 2465798912150268391
+    second: ChargedStrikeEffect_85
+  - first:
+      213: 8265628930307516960
+    second: ChargedStrikeEffect_86
+  - first:
+      213: -8736916595328223196
+    second: ChargedStrikeEffect_87
+  - first:
+      213: -6173732100591147348
+    second: ChargedStrikeEffect_88
+  - first:
+      213: -3077375155685820164
+    second: ChargedStrikeEffect_89
+  - first:
+      213: 6816194553708361625
+    second: ChargedStrikeEffect_90
+  - first:
+      213: 8446477812297365931
+    second: ChargedStrikeEffect_91
+  - first:
+      213: -5088716627764152939
+    second: ChargedStrikeEffect_92
+  - first:
+      213: -537905037186021690
+    second: ChargedStrikeEffect_93
+  - first:
+      213: -4218467341634364908
+    second: ChargedStrikeEffect_94
+  - first:
+      213: -7282899628538035626
+    second: ChargedStrikeEffect_95
+  - first:
+      213: 2830181814380126992
+    second: ChargedStrikeEffect_96
+  - first:
+      213: 9075577784398478248
+    second: ChargedStrikeEffect_97
+  - first:
+      213: 6903743820249640847
+    second: ChargedStrikeEffect_98
+  - first:
+      213: 5332322560818994593
+    second: ChargedStrikeEffect_99
+  - first:
+      213: 7214899733053381901
+    second: ChargedStrikeEffect_100
+  - first:
+      213: 6435379670633038031
+    second: ChargedStrikeEffect_101
+  - first:
+      213: 6205164222034894168
+    second: ChargedStrikeEffect_102
+  - first:
+      213: -456940351828433374
+    second: ChargedStrikeEffect_103
+  - first:
+      213: 8307980262418609263
+    second: ChargedStrikeEffect_104
+  - first:
+      213: -4435738615053978965
+    second: ChargedStrikeEffect_105
+  - first:
+      213: -4575330347319136101
+    second: ChargedStrikeEffect_106
+  - first:
+      213: 8398462031162565196
+    second: ChargedStrikeEffect_107
+  - first:
+      213: 9114370684146098486
+    second: ChargedStrikeEffect_108
+  - first:
+      213: 8071668389091338286
+    second: ChargedStrikeEffect_109
+  - first:
+      213: 477871311815566504
+    second: ChargedStrikeEffect_110
+  - first:
+      213: -571288009072199953
+    second: ChargedStrikeEffect_111
+  - first:
+      213: -715382793214980287
+    second: ChargedStrikeEffect_112
+  - first:
+      213: -5813748206256911714
+    second: ChargedStrikeEffect_113
+  - first:
+      213: -1516916820093938302
+    second: ChargedStrikeEffect_114
+  - first:
+      213: 4436591674218187203
+    second: ChargedStrikeEffect_115
+  - first:
+      213: 1973782808836377116
+    second: ChargedStrikeEffect_116
+  - first:
+      213: 1071952079846687525
+    second: ChargedStrikeEffect_117
+  - first:
+      213: -2407612175353304177
+    second: ChargedStrikeEffect_118
+  - first:
+      213: 2266008590143978554
+    second: ChargedStrikeEffect_119
+  - first:
+      213: -8016639497631155347
+    second: ChargedStrikeEffect_120
+  - first:
+      213: 4835594646994299660
+    second: ChargedStrikeEffect_121
+  - first:
+      213: -8924794514392277757
+    second: ChargedStrikeEffect_122
+  - first:
+      213: 1514428552685752947
+    second: ChargedStrikeEffect_123
+  - first:
+      213: -5633885592257768554
+    second: ChargedStrikeEffect_124
+  - first:
+      213: 5069599048794298371
+    second: ChargedStrikeEffect_125
+  - first:
+      213: -4753309599669551476
+    second: ChargedStrikeEffect_126
+  - first:
+      213: -8150934090554678575
+    second: ChargedStrikeEffect_127
+  - first:
+      213: -8785514349298509569
+    second: ChargedStrikeEffect_128
+  - first:
+      213: -8558433905598527563
+    second: ChargedStrikeEffect_129
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 955014627bd820b4a9a1f13db7c96c44
+      internalID: -1039062229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_001
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2304
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa974b26484278f4391fbb7398fe48e2
+      internalID: -553904304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_002
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2304
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62d6a3329425504cbfdeebaa8153e36
+      internalID: 381263766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_003
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 2304
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f8e20cb5fdb6544b89da7ffd17fa1ef
+      internalID: -877087959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1728
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e9da870130ba9646934f41b31590815
+      internalID: -786600933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_005
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1728
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af6e7edc210eaa74595cd9d743c22ac5
+      internalID: -1537571707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_006
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1728
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b421190bac2329438051de82baa75b7
+      internalID: -640370319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_007
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1728
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8b089d07f5f48646830029d8ca9ce0a
+      internalID: -1979791246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f46d0af077df224583efbaa57f031f3
+      internalID: -707523084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_009
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1152
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf95ca4634e6844094c657c235b0143
+      internalID: -1799792842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_010
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1152
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1bcc3fdf78e71846bef3fd0068940ce
+      internalID: -1571733762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_011
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1152
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d4f5917829084439c577fe323f58e3
+      internalID: 704025628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79bcd76b1e06af04f851ffaaa12d48c4
+      internalID: -1320763661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_013
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 576
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd10dfd21f6a004bbd7f28c46f8949c
+      internalID: 495082536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_014
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 576
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305c1e6e6aa17434698d2e5eda5cac84
+      internalID: -1477328782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_015
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 576
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24184a36ee07e3d4780ddb52a1c096aa
+      internalID: 1538039517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aef825b7752472408402dc2a53c257c
+      internalID: -12147096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_017
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a6e42a9976509346a1518db96958ece
+      internalID: 456995502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_018
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd6c049b01095a040a2ea008b87e07c8
+      internalID: -381153481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargedStrikeEffect_019
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 960
+        height: 576
+      alignment: 9
+      pivot: {x: 0.9166667, y: 0.017361112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ed95193da0c9784089e6d016669b9eb
+      internalID: -395526989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 745a40bc5299c44419820413bcbf4d4d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChargedStrikeEffect_000: -1039062229
+      ChargedStrikeEffect_001: -553904304
+      ChargedStrikeEffect_002: 381263766
+      ChargedStrikeEffect_003: -877087959
+      ChargedStrikeEffect_004: -786600933
+      ChargedStrikeEffect_005: -1537571707
+      ChargedStrikeEffect_006: -640370319
+      ChargedStrikeEffect_007: -1979791246
+      ChargedStrikeEffect_008: -707523084
+      ChargedStrikeEffect_009: -1799792842
+      ChargedStrikeEffect_010: -1571733762
+      ChargedStrikeEffect_011: 704025628
+      ChargedStrikeEffect_012: -1320763661
+      ChargedStrikeEffect_013: 495082536
+      ChargedStrikeEffect_014: -1477328782
+      ChargedStrikeEffect_015: 1538039517
+      ChargedStrikeEffect_016: -12147096
+      ChargedStrikeEffect_017: 456995502
+      ChargedStrikeEffect_018: -381153481
+      ChargedStrikeEffect_019: -395526989
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

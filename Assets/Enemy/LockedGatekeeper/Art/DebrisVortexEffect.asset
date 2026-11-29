@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: DebrisVortexEffect
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -415291696, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1885239656, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -6054872, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1125470128, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 537508412, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 516875141, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 238405472, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 1545961391, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 255813306, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1119115383, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1248064293, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 599783521, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -2048408242, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 268304052, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -2020181091, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 743455184, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 978620372, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 804913027, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 83034414, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -860349670, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -146408300, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -2107058342, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 241088852, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 1761851417, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1519314968, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 2069805110, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -744603448, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 834921545, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1444977910, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 315075217, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 463256194, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1009424675, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 288963220, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: -1568748486, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 1846438500, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  - {fileID: 1408138122, guid: 979fca145bb61eb459c5a31c7058dc1f, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.71875, y: 0.024305556}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

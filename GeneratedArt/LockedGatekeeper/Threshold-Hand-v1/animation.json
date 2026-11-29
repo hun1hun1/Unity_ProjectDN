@@ -1,0 +1,50 @@
+{
+  "name": "locked-gatekeeper-threshold-hand-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-threshold-hand-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Open-Suction-Idle-v2/locked-gatekeeper-open-suction-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "endPose": "wide-open-suction-idle",
+  "motion": "A shadow hand emerges from the open gate, reaches low to the left, and rakes the ground with one sweep before retracting into the recess.",
+  "cues": {
+    "shadowAppears": { "frameIndex": 2, "timeMs": 120 },
+    "handExtends": { "frameIndex": 6, "timeMs": 360 },
+    "rake": { "frameIndex": 15, "timeMs": 900 },
+    "retracts": { "frameIndex": 18, "timeMs": 1080 },
+    "idleMatched": { "frameIndex": 33, "timeMs": 1980 }
+  },
+  "shadowHandEffect": {
+    "spriteSheet": "locked-gatekeeper-threshold-hand-fx-spritesheet.png",
+    "frameWidth": 896,
+    "frameHeight": 544,
+    "columns": 4,
+    "rows": 8,
+    "frameCount": 32,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 2,
+    "lastBodyFrameIndex": 33,
+    "offsetFromBodyTopLeftPx": [-385, 198],
+    "pivotNormalized": [0.8582589285714286, 0.04044117647058824],
+    "layer": "inFrontOfBody"
+  },
+  "preview": {
+    "file": "locked-gatekeeper-threshold-hand-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

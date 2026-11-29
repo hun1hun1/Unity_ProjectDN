@@ -1,0 +1,51 @@
+{
+  "name": "inverted-hourglass-sand-burst-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "inverted-hourglass-sand-burst-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Sand-Gathered-Idle-v1/inverted-hourglass-sand-gathered-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "exitPose": {
+    "spriteSheet": "../inverted-hourglass-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "motion": "The hourglass tips on its side and fires the gathered sand to the left. The extra sand drains from the upper bulb before the hourglass settles into normal idle.",
+  "cues": {
+    "sandBurst": { "frameIndex": 10, "timeMs": 600 },
+    "extraSandSpent": { "frameIndex": 18, "timeMs": 1080 },
+    "recoverySettled": { "frameIndex": 33, "timeMs": 1980 }
+  },
+  "sandEffect": {
+    "spriteSheet": "inverted-hourglass-sand-burst-fx-spritesheet.png",
+    "frameWidth": 960,
+    "frameHeight": 608,
+    "columns": 4,
+    "rows": 5,
+    "frameCount": 20,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 10,
+    "lastBodyFrameIndex": 29,
+    "offsetFromBodyTopLeftPx": [-528, 130],
+    "pivotNormalized": [0.95, 0.029605263157894735],
+    "layer": "inFrontOfBody"
+  },
+  "preview": {
+    "file": "inverted-hourglass-sand-burst-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

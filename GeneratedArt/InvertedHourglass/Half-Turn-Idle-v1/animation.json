@@ -1,0 +1,27 @@
+{
+  "name": "inverted-hourglass-half-turn-idle-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 100,
+  "frameRate": 10,
+  "durationMs": 2400,
+  "loop": true,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "inverted-hourglass-half-turn-idle-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../Half-Turn-v1/inverted-hourglass-half-turn-spritesheet.png",
+    "frameIndex": 35
+  },
+  "pose": "inverted",
+  "motion": "The inverted hourglass gently hovers and rocks. The sand in the lower bulb shifts, and a few grains lift and settle above the pile.",
+  "preview": {
+    "file": "inverted-hourglass-half-turn-idle-preview.gif",
+    "loops": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "haunted-broom-handle-strike-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 1200,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "spriteSheet": "haunted-broom-handle-strike-spritesheet.png",
+  "sourceArt": "../haunted-broom-idle-spritesheet.png",
+  "motion": "Draws back, swings the wooden handle overhead and left into a single hit, then floats back into its idle pose while the bristles trail the turn.",
+  "impactFrameIndex": 8,
+  "impactTimeMs": 400,
+  "impactPointPixelFromTopLeft": [
+    52.4,
+    332.1
+  ],
+  "impactEffect": {
+    "file": "haunted-broom-handle-strike-impact.png",
+    "width": 256,
+    "height": 256,
+    "pivotNormalized": [
+      0.578125,
+      0.50390625
+    ]
+  },
+  "preview": {
+    "file": "haunted-broom-handle-strike-preview.gif",
+    "loops": true,
+    "endHoldMs": 500,
+    "note": "Includes forward approach, impact cue, and target reaction."
+  }
+}

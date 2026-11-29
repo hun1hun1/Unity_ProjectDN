@@ -1,0 +1,33 @@
+{
+  "name": "inverted-hourglass-half-turn-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2160,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "inverted-hourglass-half-turn-spritesheet.png",
+  "sourceArt": "../inverted-hourglass-idle-spritesheet.png",
+  "turnDegrees": 180,
+  "turnDirection": "clockwise",
+  "rotationPivotFromTopLeftPx": [384, 392],
+  "endPose": "inverted",
+  "motion": "The hourglass rotates clockwise by 180 degrees. Sand slides along the glass, flows through the neck, and rests in the newly lower bulb.",
+  "cues": {
+    "turnStarts": { "frameIndex": 3, "timeMs": 180 },
+    "halfTurnReached": { "frameIndex": 22, "timeMs": 1320 },
+    "sandSettled": { "frameIndex": 33, "timeMs": 1980 }
+  },
+  "preview": {
+    "file": "inverted-hourglass-half-turn-preview.gif",
+    "loops": true,
+    "endHoldMs": 540
+  }
+}

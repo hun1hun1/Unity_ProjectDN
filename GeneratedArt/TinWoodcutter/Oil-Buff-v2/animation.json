@@ -1,0 +1,38 @@
+{
+  "name": "tin-woodcutter-oil-buff-v2",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 70,
+  "frameRate": 14.285714285714286,
+  "durationMs": 2100,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "tin-woodcutter-oil-buff-spritesheet.png",
+  "sourceArt": "../tin-woodcutter-idle-spritesheet.png",
+  "motion": "Raises an oil can, oils the axe-holding forearm and then the axe blade, and returns to idle after both surfaces gleam.",
+  "cues": {
+    "oilHitsAxeArm": {
+      "frameIndex": 8,
+      "timeMs": 560
+    },
+    "oilHitsAxe": {
+      "frameIndex": 16,
+      "timeMs": 1120
+    },
+    "buffShine": {
+      "frameIndex": 20,
+      "timeMs": 1400
+    }
+  },
+  "preview": {
+    "file": "tin-woodcutter-oil-buff-preview.gif",
+    "loops": true,
+    "endHoldMs": 560
+  }
+}

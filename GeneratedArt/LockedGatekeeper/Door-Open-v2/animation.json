@@ -1,0 +1,38 @@
+{
+  "name": "locked-gatekeeper-door-open-v2",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 8,
+  "frameCount": 48,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 2880,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-door-open-spritesheet.png",
+  "sourceArt": "../locked-gatekeeper-idle-spritesheet.png",
+  "openingSource": {
+    "spriteSheet": "../Door-Open-v1/locked-gatekeeper-door-open-spritesheet.png",
+    "frameOffset": 14
+  },
+  "endPose": "wide-open",
+  "openAnglesDegrees": { "left": 121, "right": 126 },
+  "motion": "A bronze key approaches from the left, enters the keyhole, and turns. The key withdraws before the lock slides aside and both leaves swing wide open.",
+  "cues": {
+    "keyTouchesKeyhole": { "frameIndex": 8, "timeMs": 480 },
+    "keySeated": { "frameIndex": 10, "timeMs": 600 },
+    "keyTurns": { "frameIndex": 14, "timeMs": 840 },
+    "lockSlides": { "frameIndex": 19, "timeMs": 1140 },
+    "doorsStartOpening": { "frameIndex": 23, "timeMs": 1380 },
+    "wideOpenReached": { "frameIndex": 41, "timeMs": 2460 }
+  },
+  "preview": {
+    "file": "locked-gatekeeper-door-open-preview.gif",
+    "loops": true,
+    "endHoldMs": 600
+  }
+}

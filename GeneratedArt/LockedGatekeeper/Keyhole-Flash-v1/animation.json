@@ -1,0 +1,49 @@
+{
+  "name": "locked-gatekeeper-keyhole-flash-v1",
+  "facing": "left",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 60,
+  "frameRate": 16.666666666666668,
+  "durationMs": 1800,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [0.5, 0.0625],
+  "spriteSheet": "locked-gatekeeper-keyhole-flash-spritesheet.png",
+  "entryPose": {
+    "spriteSheet": "../locked-gatekeeper-idle-spritesheet.png",
+    "frameIndex": 0
+  },
+  "endPose": "closed-idle",
+  "motion": "A golden point forms in the keyhole as the locking plate trembles. A narrow flash shoots left, leaving short sparks as the closed gate settles.",
+  "cues": {
+    "lightGathers": { "frameIndex": 2, "timeMs": 120 },
+    "flashReleased": { "frameIndex": 10, "timeMs": 600 },
+    "beamFullLength": { "frameIndex": 14, "timeMs": 840 },
+    "idleMatched": { "frameIndex": 25, "timeMs": 1500 }
+  },
+  "flashEffect": {
+    "spriteSheet": "locked-gatekeeper-keyhole-flash-fx-spritesheet.png",
+    "frameWidth": 1024,
+    "frameHeight": 624,
+    "columns": 4,
+    "rows": 4,
+    "frameCount": 16,
+    "frameOrder": "left-to-right, top-to-bottom",
+    "frameDurationMs": 60,
+    "firstBodyFrameIndex": 10,
+    "lastBodyFrameIndex": 25,
+    "offsetFromBodyTopLeftPx": [-560, 112],
+    "pivotNormalized": [0.921875, 0.02564102564102564],
+    "layer": "inFrontOfBody"
+  },
+  "preview": {
+    "file": "locked-gatekeeper-keyhole-flash-preview.gif",
+    "loops": true,
+    "endHoldMs": 480
+  }
+}

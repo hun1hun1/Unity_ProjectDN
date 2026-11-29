@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ceed63113d6bf4086984f4629237a8, type: 3}
+  m_Name: DoorOpen
+  m_EditorClassIdentifier: 
+  setupVersion: 0
+  frames:
+  - {fileID: -740127200, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 563431828, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -299408085, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 272597093, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 29913575, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 441543788, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -385267915, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -503351745, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 514941128, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 609826025, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1246094097, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1779021105, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 93085825, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1411691628, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1622829604, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1844472841, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 2067073094, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 641849168, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1523492966, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 667270888, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1362595142, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 959945238, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 278860896, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 937318073, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 955985203, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1934038816, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1097029428, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -80180753, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 636929936, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 922157930, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -884332146, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -2107520636, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 150224616, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -110250040, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -159307228, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1039505867, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1425574410, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1710764806, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 29771512, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 897337923, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1158035963, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1085592170, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 409457376, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 1957948554, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -1219099991, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: -434248792, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 506869076, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  - {fileID: 2124851528, guid: c4fa4f72886bf9748b4263634c87d8bc, type: 3}
+  frameDuration: 0.06
+  groundPivot: {x: 0.5, y: 0.0625}
+  contentBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1

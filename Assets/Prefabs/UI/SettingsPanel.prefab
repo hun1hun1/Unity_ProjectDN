@@ -600,8 +600,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  hoverClip: {fileID: 8300000, guid: b384bafb77eaef24eb37a86fd4783856, type: 3}
-  clickClip: {fileID: 8300000, guid: 2d21aa3caf242b74fb79c731a334539f, type: 3}
+  hoverSfx: 3
+  clickSfx: 4
 --- !u!1 &601016560425625425
 GameObject:
   m_ObjectHideFlags: 0
@@ -1086,8 +1086,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  hoverClip: {fileID: 8300000, guid: b384bafb77eaef24eb37a86fd4783856, type: 3}
-  clickClip: {fileID: 8300000, guid: 2d21aa3caf242b74fb79c731a334539f, type: 3}
+  hoverSfx: 3
+  clickSfx: 4
 --- !u!1 &972601390276937857
 GameObject:
   m_ObjectHideFlags: 0
@@ -2187,8 +2187,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  hoverClip: {fileID: 8300000, guid: b384bafb77eaef24eb37a86fd4783856, type: 3}
-  clickClip: {fileID: 8300000, guid: 2d21aa3caf242b74fb79c731a334539f, type: 3}
+  hoverSfx: 3
+  clickSfx: 4
 --- !u!1 &1726497357337425727
 GameObject:
   m_ObjectHideFlags: 0
@@ -2358,8 +2358,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  hoverClip: {fileID: 8300000, guid: b384bafb77eaef24eb37a86fd4783856, type: 3}
-  clickClip: {fileID: 8300000, guid: 2d21aa3caf242b74fb79c731a334539f, type: 3}
+  hoverSfx: 3
+  clickSfx: 4
 --- !u!1 &2118959217544495059
 GameObject:
   m_ObjectHideFlags: 0
@@ -3085,8 +3085,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  hoverClip: {fileID: 8300000, guid: b384bafb77eaef24eb37a86fd4783856, type: 3}
-  clickClip: {fileID: 8300000, guid: 2d21aa3caf242b74fb79c731a334539f, type: 3}
+  hoverSfx: 3
+  clickSfx: 4
 --- !u!1 &2850838139374065321
 GameObject:
   m_ObjectHideFlags: 0
@@ -4484,8 +4484,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  hoverClip: {fileID: 8300000, guid: b384bafb77eaef24eb37a86fd4783856, type: 3}
-  clickClip: {fileID: 8300000, guid: 2d21aa3caf242b74fb79c731a334539f, type: 3}
+  hoverSfx: 3
+  clickSfx: 4
 --- !u!1 &5068948579132881521
 GameObject:
   m_ObjectHideFlags: 0
@@ -7086,5 +7086,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a900079ac1b08142b680e2b8ce9d9f4, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  hoverClip: {fileID: 8300000, guid: b384bafb77eaef24eb37a86fd4783856, type: 3}
-  clickClip: {fileID: 8300000, guid: 2d21aa3caf242b74fb79c731a334539f, type: 3}
+  hoverSfx: 3
+  clickSfx: 4

@@ -487,6 +487,7 @@ public class MapSceneTests
             var coinPurse = (Image)choiceData.FindProperty("artwork").objectReferenceValue;
             Vector3 originalPurseScale = coinPurse.rectTransform.localScale;
             Vector2 pursePosition = coinPurse.rectTransform.anchoredPosition;
+            CardHoverSoundTests.AssertHoverSound(shopChoice.gameObject);
             yield return HoverChoice(shopChoice, coinPurse.rectTransform, pursePosition);
             ClickUtilityButton(shopChoice);
             Assert.That(coinPurse.rectTransform.anchoredPosition, Is.EqualTo(pursePosition));
@@ -548,6 +549,7 @@ public class MapSceneTests
 
             var shopLeave = panel.Find("LeaveButton").GetComponent<Button>();
             var stockCard = display.Find("DreamSlots").GetComponentInChildren<DeckCardUI>();
+            CardHoverSoundTests.AssertHoverSound(stockCard.gameObject);
             var priceTag = GetShopPriceLabel(stockCard.transform.parent).rectTransform;
             var cardVisual = (RectTransform)stockCard.transform.Find("HoverVisual");
             Vector3 pricePosition = priceTag.position;
@@ -1611,6 +1613,7 @@ public class MapSceneTests
             Assert.That(lists.All(list => list.GetComponentsInChildren<DeckCardUI>().Length > 0), Is.True);
             var inspection = Object.FindFirstObjectByType<CardInspectionUI>();
             var card = lists[0].GetComponentInChildren<DeckCardUI>();
+            CardHoverSoundTests.AssertHoverSound(card.gameObject);
             card.OnPointerClick(new PointerEventData(EventSystem.current)
                 { button = PointerEventData.InputButton.Right });
             Assert.That(inspection.IsOpen, Is.True);

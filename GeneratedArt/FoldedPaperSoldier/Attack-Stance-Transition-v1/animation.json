@@ -1,0 +1,37 @@
+{
+  "name": "folded-paper-soldier-attack-stance-transition-v1",
+  "frameWidth": 768,
+  "frameHeight": 768,
+  "columns": 4,
+  "rows": 4,
+  "frameCount": 16,
+  "frameOrder": "left-to-right, top-to-bottom",
+  "frameDurationMs": 50,
+  "frameRate": 20,
+  "durationMs": 800,
+  "loop": false,
+  "groundYFromTop": 720,
+  "pivotNormalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "left",
+  "spriteSheet": "folded-paper-soldier-attack-stance-spritesheet.png",
+  "startPose": {
+    "spriteSheet": "../folded-paper-soldier-idle-spritesheet.png",
+    "frameIndex": 0,
+    "label": "기본 대기"
+  },
+  "endPose": {
+    "spriteSheet": "../Guard-Idle-v3/folded-paper-soldier-guard-idle-spritesheet.png",
+    "frameIndex": 0,
+    "label": "공격 자세 v3"
+  },
+  "motion": "몸을 살짝 낮추면서 접힌 두 팔을 들어 몸 앞에서 화면 왼쪽으로 겹쳐 뻗습니다.",
+  "preview": {
+    "file": "folded-paper-soldier-attack-stance-preview.gif",
+    "loops": true,
+    "startHoldMs": 250,
+    "endHoldMs": 500
+  }
+}

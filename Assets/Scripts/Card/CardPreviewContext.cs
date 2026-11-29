@@ -19,6 +19,7 @@ public sealed class CardPreviewContext
     private readonly bool isContinuous;
     private readonly bool openingAvailable;
     private readonly int weaknessExposureBonusTurns;
+    private int playerAttackPower;
     private bool canExecute;
     private int ammo;
     private int maxAmmo;
@@ -49,6 +50,7 @@ public sealed class CardPreviewContext
         maxAmmo = source != null ? source.MaxAmmo : 0;
         playerStatuses = CopyStatuses(player);
         enemyStatuses = CopyStatuses(enemy);
+        playerAttackPower = hasPlayer ? player.StatusEffects.AttackPowerModifier : 0;
         values = new Dictionary<string, string>();
         visiting = new HashSet<CardEffect>();
         // Recurring effects are actions of an already active card, not another card use.
@@ -62,6 +64,7 @@ public sealed class CardPreviewContext
     {
         playerStatuses = new HashSet<StatusEffectType>(source.playerStatuses);
         enemyStatuses = new HashSet<StatusEffectType>(source.enemyStatuses);
+        playerAttackPower = source.playerAttackPower;
         values = source.values;
         visiting = source.visiting;
         applyStatusModifiers = !delayed && source.applyStatusModifiers;
@@ -139,9 +142,10 @@ public sealed class CardPreviewContext
         HashSet<StatusEffectType> defender = target == CardTarget.Player ? playerStatuses : enemyStatuses;
         bool warded = applyStatusModifiers && canExecute && hasEnemy && target == CardTarget.Enemy &&
             !symbolic && baseDamage > 0 && defender.Remove(StatusEffectType.Ward);
+        int attackPower = applyStatusModifiers && !symbolic && target == CardTarget.Enemy ? playerAttackPower : 0;
         int amount = warded ? 0 : DamageCalculator.CalculateWithModifiers(baseDamage,
             applyStatusModifiers && playerStatuses.Contains(StatusEffectType.Rust),
-            applyStatusModifiers && defender.Contains(StatusEffectType.WeaknessExposure));
+            applyStatusModifiers && defender.Contains(StatusEffectType.WeaknessExposure), attackPower);
         string value = amount.ToString(CultureInfo.InvariantCulture);
         if (amount < baseDamage) value = "<color=#E57373>" + value + "</color>";
         else if (amount > baseDamage) value = "<color=#81C784>" + value + "</color>";
@@ -164,7 +168,7 @@ public sealed class CardPreviewContext
     internal void RecordStatusTurns(string path, StatusEffectData status, int turns, CardTarget target)
     {
         if (isContinuous || status == null || status.Category != StatusEffectCategory.Debuff ||
-            status.Type == StatusEffectType.Burn || !status.CanApply(turns, 1)) return;
+            status.Type == StatusEffectType.Burn || status.IsAttackPower || !status.CanApply(turns, 1)) return;
 
         int appliedTurns = ApplyStatusEffect.GetAppliedTurns(status, target, turns, weaknessExposureBonusTurns);
         values["statusTurns:" + path] = appliedTurns.ToString(CultureInfo.InvariantCulture);
@@ -174,6 +178,12 @@ public sealed class CardPreviewContext
     {
         if (status == null || (status.Type == StatusEffectType.Rust &&
             (target == CardTarget.Player ? playerRustImmunity : enemyRustImmunity))) return;
+        if (status.IsAttackPower)
+        {
+            if (target == CardTarget.Player && hasPlayer && status.CanApply(turns, buffPower))
+                playerAttackPower = StatusEffectSystem.CombineAttackPower(playerAttackPower, status.Type, buffPower);
+            return;
+        }
         if (status.Category == StatusEffectCategory.Buff)
         {
             if (!status.CanApply(turns, buffPower) || status.Duration == BuffDuration.NextTurn) return;
