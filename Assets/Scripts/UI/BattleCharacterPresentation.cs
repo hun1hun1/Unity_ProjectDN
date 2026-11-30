@@ -72,7 +72,9 @@ public class BattleCharacterPresentation : MonoBehaviour
         if (!isActiveAndEnabled || !HasDefeatMotion || defeatStarted || visual == null ||
             !spriteAnimator.isActiveAndEnabled) return;
 
-        spriteAnimator.Play(CurrentDefeatAnimation, false, useUnscaledTime: true);
+        UISpriteAnimation animation = CurrentDefeatAnimation;
+        spriteAnimator.Play(animation, false, useUnscaledTime: true);
+        GameSfx.Play(animation.defeatSound);
         defeatStarted = true;
         playingDefeat = true;
         if (actionUI != null) actionUI.ClearAction();

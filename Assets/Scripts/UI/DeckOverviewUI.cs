@@ -46,6 +46,7 @@ public class DeckOverviewUI : MonoBehaviour
     private void Awake()
     {
         if (panelTitle != null) normalTitle = panelTitle.text;
+        UIButtonSound.AddFallbackHover(closeButton);
         if (panel != null) panel.SetActive(false);
     }
 
@@ -78,7 +79,7 @@ public class DeckOverviewUI : MonoBehaviour
             nightmare = deckController.GetDeck(CardDeckType.TypeNightmare);
         }
 
-        if (pileList != null) pileList.Close();
+        if (pileList != null) pileList.HideAndClear();
         foreach (CardHoverUI hover in FindObjectsByType<CardHoverUI>(FindObjectsSortMode.None)) hover.ResetHover();
         foreach (DeckPileHoverUI hover in FindObjectsByType<DeckPileHoverUI>(FindObjectsSortMode.None)) hover.ResetHover();
         ShowPanel();
@@ -157,12 +158,14 @@ public class DeckOverviewUI : MonoBehaviour
         dreamList.gameObject.SetActive(false);
         nightmareList.gameObject.SetActive(false);
         upgradeView.ShowComparison(selection.Card, result);
+        GameSfx.Play(SfxId.UiSelection);
         SelectButton(upgradeView.ComparisonCancel);
     }
 
     private void ReturnToUpgradeList()
     {
-        if (!IsChoosingUpgrade) return;
+        if (!IsChoosingUpgrade || !upgradeView.IsComparing) return;
+        GameSfx.Play(SfxId.UiBack);
         selectedUpgrade = default;
         upgradeResult = null;
         dreamList.gameObject.SetActive(true);
@@ -188,6 +191,7 @@ public class DeckOverviewUI : MonoBehaviour
         panel.SetActive(true);
         panel.transform.SetAsLastSibling();
         opened = true;
+        GameSfx.Play(SfxId.PanelOpen);
     }
 
     private void ResetScroll()
@@ -202,7 +206,13 @@ public class DeckOverviewUI : MonoBehaviour
     public void Close()
     {
         if (CardInspectionUI.BlocksGameplayInput) return;
+        if (IsOpen) GameSfx.Play(IsChoosingCard ? SfxId.UiBack : SfxId.PanelClose);
         ForceClose();
+    }
+
+    internal void CloseForOtherPanel()
+    {
+        if (!CardInspectionUI.BlocksGameplayInput) ForceClose();
     }
 
     private void ForceClose()

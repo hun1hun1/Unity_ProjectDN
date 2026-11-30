@@ -74,8 +74,10 @@ public class AmmoSystem : MonoBehaviour
         if (amount <= 0) return 0;
         int previousMax = MaxAmmo;
         battleMaxAmmoBonus = (int)Math.Min(int.MaxValue, (long)battleMaxAmmoBonus + amount);
+        int increase = MaxAmmo - previousMax;
         NotifyIfChanged(currentAmmo, previousMax);
-        return MaxAmmo - previousMax;
+        if (increase > 0) GameSfx.Play(SfxId.AmmoCapacity);
+        return increase;
     }
 
     public Action AddContinuousMaxForBattle(int amount)
@@ -85,6 +87,7 @@ public class AmmoSystem : MonoBehaviour
         object token = new object();
         continuousBonuses.Add(token, amount);
         continuousMaxAmmoBonus += amount;
+        if (MaxAmmo > previousMax) GameSfx.Play(SfxId.AmmoCapacity);
         NotifyIfChanged(currentAmmo, previousMax);
         return () =>
         {
@@ -122,6 +125,7 @@ public class AmmoSystem : MonoBehaviour
         if (amount <= 0) return 0;
         int loaded = Mathf.Min(amount, MaxAmmo - currentAmmo);
         SetCurrentAmmo(currentAmmo + loaded);
+        if (loaded > 0) GameSfx.Play(SfxId.AmmoReload);
         return loaded;
     }
 

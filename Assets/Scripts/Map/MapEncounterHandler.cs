@@ -98,6 +98,7 @@ public sealed class MapEncounterHandler : MapContentHandler
         if (complete == null || !panel.activeInHierarchy || DeckOverviewUI.BlocksBattleInput ||
             SettingsUI.BlocksBattleInput || CardInspectionUI.BlocksGameplayInput) return;
 
+        int previousGold = RunGoldInventory.Gold;
         bool success = accept ? RunSession.Instance.CompleteContentWithAcquisition(visit, reward) : complete();
         if (!success)
         {
@@ -105,6 +106,7 @@ public sealed class MapEncounterHandler : MapContentHandler
             return;
         }
 
+        if (accept && RunGoldInventory.Gold > previousGold) GameSfx.Play(SfxId.GoldReceived);
         complete = null;
         reward = null;
         panel.SetActive(false);
@@ -172,6 +174,7 @@ public sealed class MapEncounterHandler : MapContentHandler
         Button button = rect.gameObject.AddComponent<Button>();
         button.targetGraphic = image;
         button.onClick.AddListener(() => click());
+        UIButtonSound.AddFallbackHover(button);
         label = MakeText(rect, "Label", new Vector2(264, 72), Vector2.zero, 31);
         return button;
     }

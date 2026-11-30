@@ -43,6 +43,9 @@ public class TitleMenuUI : MonoBehaviour
     {
         tutorialPanel.SetActive(false);
         quitPanel.SetActive(false);
+        UIButtonSound.AddFallbackHover(previousButton);
+        UIButtonSound.AddFallbackHover(nextButton);
+        UIButtonSound.AddFallbackHover(closeTutorialButton);
         if (characterSelection != null) characterSelection.gameObject.SetActive(false);
         if(statusText!=null)statusText.text=string.Empty;
     }
@@ -57,7 +60,11 @@ public class TitleMenuUI : MonoBehaviour
         if(!CanActivate || continueButton==null || !continueButton.gameObject.activeSelf)return;
         starting=true;RefreshMenu();
         RunSession session=RunSession.GetOrCreate();
-        if(session.ResumeSavedRun())return;
+        if(session.ResumeSavedRun())
+        {
+            GameSfx.Play(SfxId.GeneralConfirm);
+            return;
+        }
         starting=false;RefreshMenu();
         if(statusText!=null)statusText.text="저장된 진행을 불러오지 못했습니다. 저장 데이터와 실행 설정을 확인해 주세요.";
         continueButton.gameObject.SetActive(RunSaves.HasContinue);ClearSelection();
@@ -71,6 +78,7 @@ public class TitleMenuUI : MonoBehaviour
     {
         if (!CanActivate || characterSelection == null) return;
         characterSelection.Open(soldierStartingConduit);
+        GameSfx.Play(SfxId.PanelOpen);
         RefreshMenu();
         ClearSelection();
     }
@@ -80,6 +88,7 @@ public class TitleMenuUI : MonoBehaviour
         if (!CharacterSelectionOpen || starting) return;
         characterSelection.gameObject.SetActive(false);
         FinishModal();
+        GameSfx.Play(SfxId.UiBack);
     }
 
     public void ConfirmAdventure()
@@ -91,6 +100,7 @@ public class TitleMenuUI : MonoBehaviour
         try
         {
             RunSession.GetOrCreate().StartNewRun(runDefinition, Environment.TickCount, supportedContent, soldierStartingConduit);
+            GameSfx.Play(SfxId.GeneralConfirm);
         }
         catch(Exception error) when(error is ArgumentException || error is InvalidOperationException)
         {
@@ -104,18 +114,21 @@ public class TitleMenuUI : MonoBehaviour
     {
         if(!CanActivate || tutorialPages.Length==0)return;
         pageIndex=0;tutorialPanel.SetActive(true);tutorialPanel.transform.SetAsLastSibling();
+        GameSfx.Play(SfxId.PanelOpen);
         RefreshTutorial();RefreshMenu();Select(closeTutorialButton);
     }
     public void PreviousPage()
     {
         if(!TutorialOpen || pageIndex<=0)return;
         pageIndex--;RefreshTutorial();
+        UIButtonSound.PlayFallbackClick(previousButton);
         if(!previousButton.interactable)Select(nextButton);
     }
     public void NextPage()
     {
         if(!TutorialOpen || pageIndex>=tutorialPages.Length-1)return;
         pageIndex++;RefreshTutorial();
+        UIButtonSound.PlayFallbackClick(nextButton);
         if(!nextButton.interactable)Select(previousButton);
     }
     private void RefreshTutorial()
@@ -129,6 +142,7 @@ public class TitleMenuUI : MonoBehaviour
     {
         if(!TutorialOpen)return;
         tutorialPanel.SetActive(false);FinishModal();
+        GameSfx.Play(SfxId.PanelClose);
     }
     public void OpenOptions()
     {
@@ -140,11 +154,13 @@ public class TitleMenuUI : MonoBehaviour
         if(!CanActivate)return;
         quitRequested=false;confirmQuitButton.interactable=true;
         quitPanel.SetActive(true);quitPanel.transform.SetAsLastSibling();RefreshMenu();ClearSelection();
+        GameSfx.Play(SfxId.PanelOpen);
     }
     public void CancelQuit()
     {
         if(!QuitOpen)return;
         quitPanel.SetActive(false);quitRequested=false;FinishModal();
+        GameSfx.Play(SfxId.UiBack);
     }
     public void ConfirmQuit()
     {

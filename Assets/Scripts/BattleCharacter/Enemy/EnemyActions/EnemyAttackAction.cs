@@ -6,6 +6,7 @@ public class EnemyAttackAction : EnemyAction
 {
     [SerializeField]
     private int damage;
+    [SerializeField] private SfxId impactSound;
 
     public int GetDamage()
     {
@@ -31,6 +32,8 @@ public class EnemyAttackAction : EnemyAction
 
     public override void Execute(BattleManager battleManager)
     {
-        battleManager.GetPlayer().TakeDamage(damage, battleManager.GetTarget());
+        Player player = battleManager.GetPlayer();
+        if (damage > 0 && player.GetCurrentHP() > 0) GameSfx.Play(impactSound);
+        player.TakeDamage(damage, battleManager.GetTarget());
     }
 }

@@ -325,7 +325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d8fb407f1ead3d74f99d2cf0e90a1b21, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHP: 50
+  maxHP: 73
   currentHP: 0
   block: 0
   characterInfoUI: {fileID: 545884556475604259}

@@ -68,6 +68,13 @@ public sealed class FirstFloorEnemyPatternTests
         Assert.That(battle.BlocksCardInteraction, Is.True);
 
         yield return WaitForAnimation(animator, "DoorOpen");
+        Assert.That(GameObject.Find("Card presentation sound"), Is.Null, "The key is still approaching the lock.");
+        yield return new WaitUntil(() => GameObject.Find("Card presentation sound") != null,
+            System.TimeSpan.FromSeconds(5), () => Assert.Fail("The opening cue did not play."));
+        Assert.That(animator.CurrentFrame, Is.GreaterThanOrEqualTo(8));
+        var openingSound = GameObject.Find("Card presentation sound")?.GetComponent<AudioSource>();
+        Assert.That(openingSound?.clip?.name, Is.EqualTo("gatekeeper-open"));
+        Assert.That(openingSound.isPlaying, Is.True);
         Assert.That(boss.GetBlock(), Is.Zero);
         float originalScale = Time.timeScale;
         try

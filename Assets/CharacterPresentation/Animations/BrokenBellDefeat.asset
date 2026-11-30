@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: BrokenBellDefeat
   m_EditorClassIdentifier: 
   setupVersion: 1
+  defeatSound: 63
   frames:
   - {fileID: -2048754146, guid: f0550a76310025c419e10d327a4be4a8, type: 3}
   - {fileID: 168142715, guid: f0550a76310025c419e10d327a4be4a8, type: 3}

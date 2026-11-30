@@ -1,0 +1,40 @@
+ProjectDN 외부 효과음 크레딧
+
+Creative Commons 저작자표시 4.0 국제 (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+1번 카드 사용 확정 — place_cards.wav by themfish
+https://freesound.org/people/themfish/sounds/45816/
+0.82~1.05초 구간을 사용하고, 양끝 페이드와 피크 조정(−11 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.
+
+29번 보스 격파 — Music: Orchestral Victory Fanfare by Sheyvan
+https://freesound.org/people/Sheyvan/sounds/470083/
+전체 구간에 양끝 페이드와 피크 조정(−11 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.
+
+36번 카드 강화 — Fantasy UI Stinger - Magical Level Up 02 by TommasoMotteran
+https://freesound.org/people/TommasoMotteran/sounds/854024/
+0~2.15초 구간을 사용하고, 양끝 페이드와 피크 조정(−12 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.
+
+40번 카드 버리기 — slap-cards.wav by themfish
+https://freesound.org/people/themfish/sounds/45821/
+전체 구간에 양끝 페이드와 피크 조정(−16 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.
+
+55번 잠긴 문지기 열린 상태 사망 — Echo Collapse by zenosounds
+https://freesound.org/people/zenosounds/sounds/877697/
+0~1.56초 구간을 사용하고, 양끝 페이드와 피크 조정(−13 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.
+
+57번 미지 공개 — Magical Airy Transition-Riser by mikiko850
+https://freesound.org/people/mikiko850/sounds/848208/
+전체 구간에 양끝 페이드와 피크 조정(−17 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.
+
+ZapSplat Standard License
+https://www.zapsplat.com/license-type/standard-license/
+Sound effects obtained from https://www.zapsplat.com
+
+38번 카드 돌려놓기 — Playing card place down on table 1
+https://www.zapsplat.com/music/playing-card-place-down-on-table-1/
+전체 구간에 양끝 페이드와 피크 조정(−17 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.
+
+39번 카드 뽑기 — Board game playing card remove, slide out from pile of cards 1
+https://www.zapsplat.com/music/board-game-playing-card-remove-slide-out-from-pile-of-cards-1/
+전체 구간에 양끝 페이드와 피크 조정(−16 dBFS)을 적용해 모노 PCM WAV로 변환했습니다.

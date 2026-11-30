@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: ScarecrowDefeat
   m_EditorClassIdentifier: 
   setupVersion: 1
+  defeatSound: 62
   frames:
   - {fileID: -878816283, guid: f60f5311b727c164ca0b0b0d2c294c8c, type: 3}
   - {fileID: 1838668936, guid: f60f5311b727c164ca0b0b0d2c294c8c, type: 3}

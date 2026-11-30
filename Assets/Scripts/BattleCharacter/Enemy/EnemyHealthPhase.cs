@@ -7,6 +7,8 @@ public sealed class EnemyHealthPhase : ScriptableObject
     [SerializeField, Range(1, 99)] private int belowHealthPercent = 70;
     [SerializeField] private StatusEffectData closedStatus;
     [SerializeField] private UISpriteAnimation openingAnimation;
+    [SerializeField] private SfxId openingSound;
+    [SerializeField, Min(0)] private int openingSoundFrame;
     [SerializeField] private UISpriteAnimation openIdle;
     [SerializeField] private UISpriteAnimation openDefeat;
     [SerializeField, Min(0)] private int openingBlock;
@@ -14,6 +16,8 @@ public sealed class EnemyHealthPhase : ScriptableObject
 
     internal StatusEffectData ClosedStatus => closedStatus;
     internal UISpriteAnimation OpeningAnimation => openingAnimation;
+    internal SfxId OpeningSound => openingSound;
+    internal int OpeningSoundFrame => openingSoundFrame;
     internal UISpriteAnimation OpenIdle => openIdle;
     internal UISpriteAnimation OpenDefeat => openDefeat;
     internal int OpeningBlock => openingBlock;
@@ -30,6 +34,9 @@ public sealed class EnemyHealthPhase : ScriptableObject
             openDefeat == null || openBehavior == null || openBehavior.HealthPhase != null)
             throw new InvalidOperationException($"Phase '{name}' requires its status, animations, and a following behavior.");
         openingAnimation.Validate();
+        if (openingSound != SfxId.None &&
+            (openingSoundFrame < 0 || openingSoundFrame >= openingAnimation.frames.Length))
+            throw new InvalidOperationException($"Phase '{name}' has an invalid opening sound frame.");
         openIdle.Validate();
         openDefeat.Validate();
         openBehavior.Validate();

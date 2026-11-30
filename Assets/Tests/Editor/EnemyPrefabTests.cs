@@ -73,13 +73,13 @@ public class EnemyPrefabTests
         finally { if (opened) EditorSceneManager.CloseScene(scene, true); }
     }
 
-    [Test] public void SelectedPrefabReplacesTargetAndKeepsEncounterStatsAndDeathSubscriptions()
+    [Test] public void SelectedPrefabReplacesTargetAndSuppliesHealthAndDeathSubscriptions()
     {
         BattleManager battle = Battle();
         Enemy old = battle.GetTarget();
         Enemy template = Template("Selected enemy", Color.cyan);
+        template.RestoreHealth(35, 73);
         BattleEncounterDefinition encounter = Encounter(template);
-        encounter.enemyMaxHP = 73;
         Configure(battle, encounter);
         Enemy spawned = battle.GetTarget();
         Assert.That(spawned, Is.Not.SameAs(old));
@@ -110,10 +110,14 @@ public class EnemyPrefabTests
     {
         BattleManager battle = Battle();
         Enemy old = battle.GetTarget();
-        BattleEncounterDefinition encounter = Encounter(); encounter.enemyMaxHP = 62;
+        old.RestoreHealth(20, 62);
+        old.AddBlock(7);
+        BattleEncounterDefinition encounter = Encounter();
         Configure(battle, encounter);
         Assert.That(battle.GetTarget(), Is.SameAs(old));
+        Assert.That(old.GetMaxHP(), Is.EqualTo(62));
         Assert.That(old.GetCurrentHP(), Is.EqualTo(62));
+        Assert.That(old.GetBlock(), Is.Zero);
     }
 
     [UnityTest] public IEnumerator MapBattleSpawnsTheSelectedPrefabBeforeCombatAndKeepsRewardFlow()
@@ -125,8 +129,10 @@ public class EnemyPrefabTests
         FloorMapDefinition floor = Track(ScriptableObject.CreateInstance<FloorMapDefinition>());
         GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(PrefabPath);
         Assert.That(prefab, Is.Not.Null, "Existing enemy must be authored as a prefab.");
-        BattleEncounterDefinition encounter = Encounter(prefab.GetComponent<Enemy>());
-        encounter.enemyMaxHP = 67; encounter.goldReward = 29;
+        Enemy enemyPrefab = prefab.GetComponent<Enemy>();
+        int prefabMaxHP = enemyPrefab.GetMaxHP();
+        BattleEncounterDefinition encounter = Encounter(enemyPrefab);
+        encounter.goldReward = 29;
         floor.mode = FloorMapMode.NormalBattlesOnly; floor.nodeCount = 1; floor.normalBattles = new[] { encounter };
         definition.floors = new[] { floor };
         Track(RunSaveTestCatalog.Register(definition));
@@ -136,11 +142,12 @@ public class EnemyPrefabTests
         Assert.That(session.SelectOption(0), Is.True);
         yield return WaitForScene("BattleScene");
         BattleManager battle = Object.FindFirstObjectByType<BattleManager>();
-        Assert.That(battle.GetTarget().GetCurrentHP(), Is.EqualTo(67));
+        Assert.That(battle.GetTarget().GetMaxHP(), Is.EqualTo(prefabMaxHP));
+        Assert.That(battle.GetTarget().GetCurrentHP(), Is.EqualTo(prefabMaxHP));
         Assert.That(battle.GetTarget().name, Does.StartWith("Slime"));
         Assert.That(Object.FindObjectsByType<Enemy>(FindObjectsSortMode.None), Has.Length.EqualTo(1));
         CharacterInfoUI hud = battle.GetTarget().GetComponentInChildren<CharacterInfoUI>();
-        Assert.That(((TMP_Text)Get(hud, "hpText")).text, Is.EqualTo("67 / 67"));
+        Assert.That(((TMP_Text)Get(hud, "hpText")).text, Is.EqualTo($"{prefabMaxHP} / {prefabMaxHP}"));
         EnemyActionUI actionUI = Object.FindFirstObjectByType<EnemyActionUI>();
         Assert.That(((TMP_Text)Get(actionUI, "actionText")).text, Is.EqualTo("2"));
         Assert.That(Get(actionUI, "tooltipText"), Is.EqualTo("이번 턴에 적이 플레이어에게 2의 피해를 줍니다."));

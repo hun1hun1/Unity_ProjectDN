@@ -59,6 +59,7 @@ MonoBehaviour:
   - {fileID: -9174291815427371020}
   - {fileID: -7394550011159379907}
   - {fileID: -3623935889162860160}
+  - {fileID: -7000000000000000020}
   - {fileID: -645799345134355110}
   afterImpact:
   - {fileID: -7366705485914725525}
@@ -122,3 +123,20 @@ MonoBehaviour:
   followUpChance: 1
   returnToDefaultIdle: {fileID: 0}
   damage: 22
+--- !u!114 &-7000000000000000020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ac82979531e4355bfcba8788c0ed454, type: 3}
+  m_Name: BellStrikeSound
+  m_EditorClassIdentifier:
+  sfxId: 20
+  clip: {fileID: 0}
+  volume: 1
+  waitForCompletion: 0
+  finishPlayingAfterPresentation: 1

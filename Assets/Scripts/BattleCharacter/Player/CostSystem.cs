@@ -68,28 +68,33 @@ public class CostSystem : MonoBehaviour
         return true;
     }
 
-    public void AddDreamCost(int amount)
+    public void AddDreamCost(int amount, bool playGainSound = true)
     {
+        int previous = currentDreamCost;
         currentDreamCost += amount;
 
         if (currentDreamCost > maxDreamCost)
             currentDreamCost = maxDreamCost;
 
+        if (playGainSound && currentDreamCost > previous) GameSfx.Play(SfxId.CostCharge);
         UpdateUI();
     }
 
-    public void AddNightmareCost(int amount)
+    public void AddNightmareCost(int amount, bool playGainSound = true)
     {
+        int previous = currentNightmareCost;
         currentNightmareCost += amount;
 
         if (currentNightmareCost > maxNightmareCost)
             currentNightmareCost = maxNightmareCost;
 
+        if (playGainSound && currentNightmareCost > previous) GameSfx.Play(SfxId.CostCharge);
         UpdateUI();
     }
 
     public void ModifyDreamCost(int amount)
     {
+        int previous = currentDreamCost;
         currentDreamCost += amount;
 
         if (currentDreamCost < 0)
@@ -98,11 +103,13 @@ public class CostSystem : MonoBehaviour
         if (currentDreamCost > maxDreamCost)
             currentDreamCost = maxDreamCost;
 
+        if (currentDreamCost > previous) GameSfx.Play(SfxId.CostCharge);
         UpdateUI();
     }
 
     public void ModifyNightmareCost(int amount)
     {
+        int previous = currentNightmareCost;
         currentNightmareCost += amount;
 
         if (currentNightmareCost < 0)
@@ -111,6 +118,7 @@ public class CostSystem : MonoBehaviour
         if (currentNightmareCost > maxNightmareCost)
             currentNightmareCost = maxNightmareCost;
 
+        if (currentNightmareCost > previous) GameSfx.Play(SfxId.CostCharge);
         UpdateUI();
     }
 
@@ -148,12 +156,16 @@ public class CostSystem : MonoBehaviour
 
     internal void FillDreamGaugeToHalf()
     {
+        int previous = currentDreamGauge;
         currentDreamGauge = maxDreamGauge / 2;
+        if (currentDreamGauge > previous) GameSfx.Play(SfxId.CostCharge);
         UpdateGaugeUI();
     }
 
     public void AddRemainingCostToGauge()
     {
+        int previousDream = currentDreamGauge;
+        int previousNightmare = currentNightmareGauge;
         currentDreamGauge += currentDreamCost;
         currentNightmareGauge += currentNightmareCost;
 
@@ -163,6 +175,8 @@ public class CostSystem : MonoBehaviour
         currentNightmareGauge =
             Mathf.Min(currentNightmareGauge, maxNightmareGauge);
 
+        if (currentDreamGauge > previousDream || currentNightmareGauge > previousNightmare)
+            GameSfx.Play(SfxId.CostCharge);
         UpdateGaugeUI();
 
         CheckGaugeState();

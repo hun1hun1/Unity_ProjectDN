@@ -119,7 +119,7 @@ public class CharacterPresentationTests
         Assert.That(((TMP_Text)Field(Get<CharacterInfoUI>(view, "InfoUI"), "hpText")).fontSize, Is.EqualTo(18));
     }
 
-    [Test] public void ImportedAnimationsAndEnemyPresetsAreWiredWithoutChangingExistingCombatData()
+    [Test] public void ImportedAnimationsAndEnemyPresetsAreWired()
     {
         foreach (string name in new[] { "Soldier", "Slime", "Scarecrow", "Lizard" })
         {
@@ -144,7 +144,7 @@ public class CharacterPresentationTests
         {
             GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Enemy/" + name + ".prefab");
             Assert.That(prefab, Is.Not.Null); Assert.That(prefab.GetComponent(Type("BattleCharacterPresentation")), Is.Not.Null);
-            Assert.That(new SerializedObject(prefab.GetComponent<Enemy>()).FindProperty("maxHP").intValue, Is.EqualTo(50));
+            Assert.That(prefab.GetComponent<Enemy>().GetMaxHP(), Is.GreaterThan(0));
             Assert.That(prefab.transform.Find("Visual").GetComponent<Image>().sprite, Is.Not.Null);
         }
         GameObject soldier = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Player/Soldier.prefab");

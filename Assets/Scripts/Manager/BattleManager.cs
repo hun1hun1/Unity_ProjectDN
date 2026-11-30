@@ -28,6 +28,7 @@ public class BattleManager : MonoBehaviour
     private int activeCardUses;
     private int cardsPlayedThisTurn;
     private int playerTurnNumber;
+    private bool turnReadySoundPending;
     public CardUseContext CurrentCardUse { get; private set; }
     public int CurrentSpentAmmo { get; private set; }
     public bool OpeningAvailable => currentState == BattleState.PlayerTurn && CanContinueEffects && cardsPlayedThisTurn == 0;
@@ -156,8 +157,11 @@ public class BattleManager : MonoBehaviour
 
     private void OnCharacterDied(BattleCharacter character)
     {
-        FinishBattle(character == player || player != null && player.GetCurrentHP() <= 0
-            ? BattleResult.Defeat : BattleResult.Victory);
+        if (currentState == BattleState.BattleEnd) return;
+        bool defeated = character == player || player != null && player.GetCurrentHP() <= 0;
+        bool boss = RunSession.Instance?.Progress?.CurrentNode?.SelectedChoice?.Type == MapContentType.BossBattle;
+        GameSfx.Play(defeated ? SfxId.Defeat : boss ? SfxId.BossVictory : SfxId.Victory);
+        FinishBattle(defeated ? BattleResult.Defeat : BattleResult.Victory);
     }
 
     public void EndBattle() => FinishBattle(BattleResult.Cancelled);
@@ -233,14 +237,23 @@ public class BattleManager : MonoBehaviour
             if (startingBlock > 0) player.AddBlock(startingBlock);
             if (RunRelicInventory.StartWithHalfDreamGauge) player.GetCostSystem()?.FillDreamGaugeToHalf();
         }
-        if (deckController != null) deckController.ResetForBattle();
+        if (deckController != null)
+        {
+            deckController.ResetForBattle();
+            if (deckController.GetDrawPile(CardDeckType.TypeDream).Count > 1 ||
+                deckController.GetDrawPile(CardDeckType.TypeNightmare).Count > 1)
+                GameSfx.Play(SfxId.DeckShuffle);
+        }
         dreamCardHand?.SetRunHandSizeBonus(RunRelicInventory.DreamHandSizeBonus);
         nightmareCardHand?.SetRunHandSizeBonus(RunRelicInventory.NightmareHandSizeBonus);
         DrawStartingHands();
         playerTurnNumber = 1;
-        if (turnBanner != null)
-            RunEffectRoutine(ShowOpeningTurn());
+        RunEffectRoutine(ShowOpeningTurn());
     }
+
+    private SfxId encounterEntranceSound;
+
+    internal void QueueEncounterEntranceSound(SfxId cue) => encounterEntranceSound = cue;
 
     private IEnumerator ShowOpeningTurn()
     {
@@ -248,8 +261,11 @@ public class BattleManager : MonoBehaviour
         yield return null;
         while (CanContinueEffects && RunSession.Instance != null && RunSession.Instance.IsTransitioning)
             yield return null;
-        if (CanContinueEffects && turnBanner != null)
-            yield return turnBanner.ShowPlayerTurn(playerTurnNumber);
+        if (CanContinueEffects) GameSfx.Play(encounterEntranceSound);
+        encounterEntranceSound = SfxId.None;
+        if (!CanContinueEffects) yield break;
+        if (turnBanner != null) yield return turnBanner.ShowPlayerTurn(playerTurnNumber);
+        turnReadySoundPending = CanContinueEffects;
     }
 
     private void DrawStartingHands()
@@ -388,8 +404,11 @@ public class BattleManager : MonoBehaviour
     public bool CanInspectCards => currentState == BattleState.PlayerTurn && !BlocksCardInteraction &&
         activeCardUses == 0 && !CardUI.HasBusyCards(this);
 
-    public bool CanUseCard(CardData cardData)
+    public bool CanUseCard(CardData cardData) => CanUseCard(cardData, out _);
+
+    private bool CanUseCard(CardData cardData, out SfxId failureSound)
     {
+        failureSound = SfxId.None;
         if (CardInspectionUI.BlocksGameplayInput || DeckOverviewUI.BlocksBattleInput || SettingsUI.BlocksBattleInput || currentState != BattleState.PlayerTurn || BlocksCardInteraction ||
             cardData == null || cardData.requiredAmmo < 0 || player == null)
             return false;
@@ -406,14 +425,20 @@ public class BattleManager : MonoBehaviour
             return false;
 
         CostSystem costSystem = player.GetCostSystem();
-        if (costSystem == null || !costSystem.CanPay(cardData))
+        if (costSystem == null) return false;
+        if (!costSystem.CanPay(cardData))
+        {
+            failureSound = SfxId.CostInsufficient;
             return false;
+        }
 
         if (cardData.requiredAmmo == 0)
             return true;
 
         AmmoSystem ammoSystem = player.GetAmmoSystem();
-        return ammoSystem != null && ammoSystem.HasAmmo(cardData.requiredAmmo);
+        if (ammoSystem != null && ammoSystem.HasAmmo(cardData.requiredAmmo)) return true;
+        if (ammoSystem != null) failureSound = SfxId.AmmoInsufficient;
+        return false;
     }
 
     public bool UseCard(CardUI cardUI)
@@ -422,8 +447,11 @@ public class BattleManager : MonoBehaviour
             return false;
 
         CardData cardData = cardUI.GetCardData();
-        if (!CanUseCard(cardData))
+        if (!CanUseCard(cardData, out SfxId failureSound))
+        {
+            GameSfx.Play(failureSound);
             return false;
+        }
 
         CostSystem costSystem = player.GetCostSystem();
         bool isXCost = cardData.costMode == CardCostMode.X;
@@ -435,15 +463,19 @@ public class BattleManager : MonoBehaviour
             // Cost notifications must not rewrite the resolving card's pre-payment preview.
             cardUI.PauseDescriptionUpdates();
             if (!costSystem.TryPay(cardData, out paidCost))
+            {
+                GameSfx.Play(SfxId.CostInsufficient);
                 return false;
+            }
             if (cardData.consumeRequiredAmmo && cardData.requiredAmmo > 0 &&
                 !player.GetAmmoSystem().TrySpend(cardData.requiredAmmo))
             {
                 // Restore the card cost if a resource changed after preflight.
                 if (cardData.deckType == CardDeckType.TypeDream)
-                    costSystem.AddDreamCost(paidCost);
+                    costSystem.AddDreamCost(paidCost, playGainSound: false);
                 else
-                    costSystem.AddNightmareCost(paidCost);
+                    costSystem.AddNightmareCost(paidCost, playGainSound: false);
+                GameSfx.Play(SfxId.AmmoInsufficient);
                 return false;
             }
 
@@ -492,6 +524,7 @@ public class BattleManager : MonoBehaviour
                     yield return cardUI.MoveToUsingAreaAnimation(cardUsingPoint);
                     if (cardUI == null || !CanContinueEffects) yield break;
                 }
+                GameSfx.Play(SfxId.CardUseConfirm);
                 IEnumerator effects = cardData.type == CardType.Continuous && repeatCount > 0
                     ? player.ContinuousCards.ActivateRoutine(cardData, this, deckController, entry => continuous = entry, repeatCount)
                     : ExecuteCardEffectsRoutine(cardData, repeatCount);
@@ -728,6 +761,7 @@ public class BattleManager : MonoBehaviour
             DrawCards(CardDeckType.TypeNightmare, nightmareCardHand);
             playerTurnNumber++;
             if (turnBanner != null) yield return turnBanner.ShowPlayerTurn(playerTurnNumber);
+            turnReadySoundPending = CanContinueEffects;
         }
         finally
         {
@@ -735,9 +769,18 @@ public class BattleManager : MonoBehaviour
         }
     }
 
+    private void LateUpdate()
+    {
+        if (!turnReadySoundPending || !CanInspectCards || HandsAreMoving ||
+            CardInspectionUI.BlocksGameplayInput || DeckOverviewUI.BlocksBattleInput || SettingsUI.BlocksBattleInput) return;
+        turnReadySoundPending = false;
+        GameSfx.Play(SfxId.PlayerTurnReady);
+    }
+
     private void ChangeState(BattleState newState)
     {
         currentState = newState;
+        if (newState != BattleState.PlayerTurn) turnReadySoundPending = false;
         OpeningChanged?.Invoke();
 
         Debug.Log($"Battle State : {currentState}");

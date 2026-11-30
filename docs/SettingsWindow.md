@@ -45,17 +45,19 @@
 
 타이틀·맵·전투 씬에는 각각 활성 `AudioListener`가 하나 있습니다. `UIButtonSound`는 활성 버튼에 포인터가 들어올 때 호버음을, 버튼 동작이 확정될 때 클릭음을 요청합니다. 타이틀 메뉴와 공용 옵션창은 각각 다른 효과음 ID를 사용합니다. [공용 옵션창](../Assets/Prefabs/UI/SettingsPanel.prefab) · [효과음 라이브러리](../Assets/Resources/SfxLibrary.asset)
 
-`GameSfx`는 첫 재생 요청 때 2D `AudioSource`를 하나 생성해 씬 전환 뒤에도 유지합니다. 타이틀·옵션·덱 버튼, 카드와 맵 경로의 호버, 턴 종료, 군인 사격과 방어음은 `SfxLibrary`에 등록된 14개 ID로 재생합니다. 적 행동은 연출에서 클립을 직접 지정할 수도 있습니다. 공용 재생기는 `PlayOneShot`과 Effects 음량을 사용하며 옵션창을 닫는 클릭음도 끝까지 이어집니다. [공용 재생기](../Assets/Scripts/Audio/GameSfx.cs) · [적 행동 효과음](CardPresentations.md#1층-적-행동에-연결한-효과음)
+`GameSfx`는 첫 재생 요청 때 2D `AudioSource`를 하나 생성해 씬 전환 뒤에도 유지합니다. `SfxLibrary`에 등록된 78개 ID나 연출에서 직접 지정한 클립을 재생합니다. 공용 재생기는 `PlayOneShot`과 Effects 음량을 사용하며 옵션창을 닫는 클릭음도 끝까지 이어집니다. [공용 재생기](../Assets/Scripts/Audio/GameSfx.cs) · [효과음 적용 기록](SoundEffectApplication.md)
 
 맵과 전투의 덱·옵션 열기 버튼은 각각 전용 호버·클릭을 사용합니다. 손패·카드더미·덱·상점·보상 카드는 카드 공용 호버음을 공유하며, 맵 경로 카드는 전용 호버음을 사용합니다. 턴 종료음은 전투에서 턴 종료 입력을 받아들였을 때 재생합니다. [효과음 ID](../Assets/Scripts/Audio/SfxLibrary.cs)
 
-플레이어와 적은 피해를 흡수한 뒤 방어도가 남으면 `BlockImpact`를, 0이 되면 `BlockBreak`를 재생합니다. 두 소리는 공통 피해 처리에서 방어도가 실제로 줄었을 때 재생됩니다. [공통 피해 처리](../Assets/Scripts/BattleCharacter/BattleCharacter.cs#L61) · [방어도 소진음 원본과 라이선스 · SFXMint, CC0](https://sfxmint.com/sounds/sword-break-08)
+플레이어와 적은 피해를 흡수한 뒤 방어도가 남으면 `BlockImpact`를, 0이 되면 `BlockBreak`를 재생합니다. 방호막이 공격 한 타격을 막고 소모되면 `WardAbsorb`를 재생합니다. HP가 줄 때마다 재생하는 공용 일반 피격음은 보류했습니다. [공통 피해 처리](../Assets/Scripts/BattleCharacter/BattleCharacter.cs#L61) · [방어도 소진음 원본과 라이선스 · SFXMint, CC0](https://sfxmint.com/sounds/sword-break-08)
 
 ### 버튼 효과음 검증
 
 2026-11-25 Unity 6000.0.85f2의 관련 UI 검사 51/51이 통과했습니다. 이후 최종 버튼 효과음 검사 4/4에서 세 씬의 클립 참조와 적용 범위, 활성 리스너 수, 비활성 버튼의 무음, 옵션창을 닫은 뒤의 클릭음 재생, 효과음 0% 음소거를 확인했습니다. 결과는 로컬 `.utmp/button-sfx/verified.xml`과 `.utmp/button-sfx/final.xml`에 있습니다. [버튼 효과음 테스트](../Assets/Tests/Editor/UIButtonSoundTests.cs)
 
-2026-11-27 Unity 6000.0.85f2의 저장된 관련 실행에는 방어음 18/18, 턴 종료음 12/12, 카드 호버 27/27, 맵 호버 5/5가 있습니다. 각각 로컬 `.utmp/block-sfx/verified.xml`, `.utmp/end-turn-sfx/verified.xml`, `.utmp/card-hover-sfx/verified.xml`, `.utmp/map-choice-hover-sfx/verified.xml`에 기록했습니다. 독립 실행 빌드와 미연결 효과음의 재생 검증은 [효과음 검증 목록](../ToDo_List.md#재생-검증)에 남아 있습니다.
+2026-11-27 Unity 6000.0.85f2의 저장된 관련 실행에는 방어음 18/18, 턴 종료음 12/12, 카드 호버 27/27, 맵 호버 5/5가 있습니다. 각각 로컬 `.utmp/block-sfx/verified.xml`, `.utmp/end-turn-sfx/verified.xml`, `.utmp/card-hover-sfx/verified.xml`, `.utmp/map-choice-hover-sfx/verified.xml`에 기록했습니다.
+
+2026-12-01 추가 효과음 적용 뒤 관련 검사 174/174가 통과했습니다. 독립 실행 빌드 청취는 아직 진행하지 않았습니다. [적용 검증 기록](SoundEffectApplication.md#검증) · [재생 검증 목록](../ToDo_List.md#재생-검증)
 
 ## 저장과 검증
 

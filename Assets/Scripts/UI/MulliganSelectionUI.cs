@@ -43,6 +43,7 @@ public class MulliganSelectionUI : MonoBehaviour
         var image = button.AddComponent<UnityEngine.UI.Image>(); image.color = new Color(0.15f, 0.7f, 0.3f);
         result.complete = button.AddComponent<UnityEngine.UI.Button>(); result.complete.targetGraphic = image;
         result.complete.onClick.AddListener(() => result.owner?.Confirm());
+        UIButtonSound.AddFallbackHover(result.complete);
         TMP_Text caption = Label("MulliganCompleteText", button.transform, font, "완료"); Stretch(caption.rectTransform);
         root.SetActive(false);
         return result;

@@ -29,6 +29,7 @@ MonoBehaviour:
   beforeImpact:
   - {fileID: -843412865441604753}
   - {fileID: 4712083908344307457}
+  - {fileID: -7000000000000000021}
   afterImpact:
   - {fileID: -4325985094262228914}
 --- !u!114 &-843412865441604753
@@ -83,3 +84,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   target: 1
   duration: 1.05
+--- !u!114 &-7000000000000000021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ac82979531e4355bfcba8788c0ed454, type: 3}
+  m_Name: HourglassChargeSound
+  m_EditorClassIdentifier:
+  sfxId: 21
+  clip: {fileID: 0}
+  volume: 1
+  waitForCompletion: 0
+  finishPlayingAfterPresentation: 0

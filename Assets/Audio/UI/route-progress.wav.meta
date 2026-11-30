@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: b5c713fe6d7056f184a6e1c0089a84e1
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 0
+    quality: 1
+    conversionMode: 0
+    preloadAudioData: 0
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 1
+  userData: Footsteps in Gravel by petebuchwald (CC0 1.0) - https://freesound.org/people/petebuchwald/sounds/273354/; public HQ MP3 converted to mono PCM and level adjusted, excerpt 1.46-2.20s
+  assetBundleName: 
+  assetBundleVariant: 

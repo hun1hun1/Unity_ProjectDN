@@ -129,6 +129,7 @@ internal sealed class CardUpgradeComparisonUI
         var button = rect.gameObject.AddComponent<Button>();
         button.targetGraphic = image;
         button.onClick.AddListener(click);
+        UIButtonSound.AddFallbackHover(button);
         MakeText(rect, "Label", label, font, 26f, Ivory, Vector2.zero, Vector2.one);
         return button;
     }

@@ -58,7 +58,9 @@ public class CardInspectionUI : MonoBehaviour, IPointerClickHandler, IScrollHand
         if (panel != null) panel.SetActive(false);
     }
 
-    public static bool TryOpen(CardData data, BattleManager battle)
+    public static bool TryOpen(CardData data, BattleManager battle) => TryOpen(data, battle, SfxId.PanelOpen);
+
+    private static bool TryOpen(CardData data, BattleManager battle, SfxId selectionSound)
     {
         if (instance == null || !instance.isActiveAndEnabled || data == null ||
             BlocksGameplayInput || SettingsUI.BlocksBattleInput)
@@ -70,16 +72,18 @@ public class CardInspectionUI : MonoBehaviour, IPointerClickHandler, IScrollHand
             if (!deckOpen && !shopOpen) return false;
         }
         else if (battle.gameObject.scene != instance.gameObject.scene || !battle.CanInspectCards) return false;
-        return instance.Open(data, battle);
+        if (!instance.Open(data, battle)) return false;
+        GameSfx.Play(selectionSound);
+        return true;
     }
 
     internal static bool TryOpenShopOffer(CardData card, int price, TMP_FontAsset font, UnityEngine.UI.RawImage buttonArtwork,
         Func<string> confirm) => TryOpenShopAction(card, $"구매 · {price}골드", font, buttonArtwork, confirm);
 
     internal static bool TryOpenShopAction(CardData card, string label, TMP_FontAsset font,
-        UnityEngine.UI.RawImage buttonArtwork, Func<string> confirm)
+        UnityEngine.UI.RawImage buttonArtwork, Func<string> confirm, SfxId selectionSound = SfxId.PanelOpen)
     {
-        if (confirm == null || !TryOpen(card, null)) return false;
+        if (confirm == null || !TryOpen(card, null, selectionSound)) return false;
         instance.ShowPurchase(label, font, buttonArtwork, confirm);
         return true;
     }
@@ -143,6 +147,7 @@ public class CardInspectionUI : MonoBehaviour, IPointerClickHandler, IScrollHand
             var buy = button.GetComponent<UnityEngine.UI.Button>();
             buy.targetGraphic = image;
             buy.onClick.AddListener(Purchase);
+            UIButtonSound.AddFallbackHover(buy);
 
             purchaseLabel = CreatePurchaseText("Label", rect, font, 25f, new Color(1f, 0.94f, 0.77f));
             purchaseLabel.rectTransform.anchorMin = Vector2.zero;
@@ -180,7 +185,7 @@ public class CardInspectionUI : MonoBehaviour, IPointerClickHandler, IScrollHand
     {
         if (!IsOpen || confirmPurchase == null) return;
         string error = confirmPurchase();
-        if (error == null) Close();
+        if (error == null) CloseSilently();
         else purchaseMessage.text = error;
     }
 
@@ -197,6 +202,12 @@ public class CardInspectionUI : MonoBehaviour, IPointerClickHandler, IScrollHand
 
     public void Close()
     {
+        if (IsOpen && !restorePending) GameSfx.Play(SfxId.PanelClose);
+        CloseSilently();
+    }
+
+    private void CloseSilently()
+    {
         if ((!IsOpen && !inputCaptured) || restorePending) return;
         confirmPurchase = null;
         if (purchaseBar != null) purchaseBar.gameObject.SetActive(false);
@@ -208,13 +219,13 @@ public class CardInspectionUI : MonoBehaviour, IPointerClickHandler, IScrollHand
     public static void CloseForBattleEnd()
     {
         if (instance == null) return;
-        instance.Close();
+        instance.CloseSilently();
         instance.RestoreInput();
     }
 
     private void Update()
     {
-        if (!IsOpen && inputCaptured && !restorePending) Close();
+        if (!IsOpen && inputCaptured && !restorePending) CloseSilently();
         if (restorePending && Time.frameCount > blockedUntilFrame) RestoreInput();
     }
 
@@ -232,7 +243,7 @@ public class CardInspectionUI : MonoBehaviour, IPointerClickHandler, IScrollHand
         inputCaptured = restorePending = false;
     }
 
-    private void OnDisable() { Close(); RestoreInput(); }
+    private void OnDisable() { CloseSilently(); RestoreInput(); }
     private void OnDestroy() { RestoreInput(); if (instance == this) instance = null; }
     private void LateUpdate() { if (IsOpen) RefreshLayout(); }
 

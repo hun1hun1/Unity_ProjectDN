@@ -26,7 +26,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5854beacbc97d5b42b9b14ed1ea92ea8, type: 2}
   - {fileID: 11400000, guid: db5c68f8d9b49f04fba27d3fc86e09b4, type: 2}
   upgradedCard: {fileID: 11400000, guid: c4f4e37465a6b4f49aabad16508bf62f, type: 2}
-  presentation: {fileID: 0}
+  presentation: {fileID: 11400000, guid: 3701705e0f73522fb790f0e3103f6860, type: 2}
   exhaustOnUse: 0
   turnStartEffects: []
   continuousDurationType: 0

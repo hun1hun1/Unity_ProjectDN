@@ -92,7 +92,9 @@ public class MapController : MonoBehaviour
             handler.Begin(choice, expected, () => session.CompleteContent(expected, floor, node));
             if (ReferenceEquals(expected, session.Progress) && expected.Phase == RunPhase.Content)
             {
-                session.SaveCheckpoint(contentState: handler.CaptureState());
+                if (session.SaveCheckpoint(contentState: handler.CaptureState()))
+                    GameSfx.Play(choice.Type == MapContentType.Relic && choice.ContentData is ConduitData
+                        ? SfxId.ConduitFound : SfxId.PanelOpen);
                 if (!hasReveal && index < choiceButtons.Length)
                     handler.PlayEntrance(choiceButtons, index);
             }
@@ -120,6 +122,7 @@ public class MapController : MonoBehaviour
 
                 revealedNode = node;
                 ShowChoice(button, result, revealed: true);
+                GameSfx.Play(SfxId.UnknownReveal);
                 yield return AnimateCard(card, UnknownClearDuration, step =>
                 {
                     highlight.SetStrength(.7f * (1f - step));

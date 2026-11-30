@@ -27,7 +27,7 @@ Project 창의 Create > Card > Presentation 메뉴에서 정의와 단계 에셋
 
 군인 사격음은 모노 PCM 48 kHz·16-bit WAV를 사용합니다. 길이는 0.65초이며 원본 피크는 −8.50 dBFS, RMS는 −26.17 dBFS입니다. [Unity 적용 WAV](../Assets/Audio/Battle/soldier-fire-realistic.wav) · [원본 녹음 및 라이선스 · Joseph Sardin, CC0](https://bigsoundbank.com/shot-of-winchester-magnum-xtr-s0397.html)
 
-`SoldierFire`의 `Before Impact` 배열은 `FireSprite` → `FireImpact`(0.1초 대기) → `FireSound` 순서입니다. 총구 섬광이 시작할 때 재생하며, `Wait For Completion`을 꺼서 피해와 뒤 연출이 이어집니다. `SoldierFire`를 공유하는 공격·저격·재충전과 각 강화 카드에 공통 적용됩니다. [사격 연출 에셋](../Assets/CardPresentations/SoldierFire.asset) · [총구 섬광 프레임](../GeneratedArt/Soldier/Fire-v2/animation.json)
+`SoldierFire`의 `Before Impact` 배열은 `FireSprite` → `FireImpact`(0.1초 대기) → `FireSound` 순서입니다. 총구 섬광이 시작할 때 재생하며, `Wait For Completion`을 꺼서 피해와 뒤 연출이 이어집니다. 기본 공격·재충전과 각 강화 카드가 이 연출을 공유합니다. 저격과 강화 저격은 `SoldierSnipe`에서 기존 사격음과 저격 추가음을 재생합니다. 속사와 강화 속사는 피해 효과 실행 전에 전용 추가음을 재생합니다. [사격 연출](../Assets/CardPresentations/SoldierFire.asset) · [저격 연출](../Assets/CardPresentations/SoldierSnipe.asset) · [총구 섬광 프레임](../GeneratedArt/Soldier/Fire-v2/animation.json)
 
 `FireSound`는 `SfxLibrary`의 `SoldierFire` 클립을 사용하고 `Finish Playing After Presentation`을 켭니다. 공용 `GameSfx`에서 `PlayOneShot`으로 재생하며, 처치 후에도 잔향이 이어지고 Effects 음량 설정을 따릅니다. [사격음 단계](../Assets/CardPresentations/Steps/FireSound.asset) · [효과음 라이브러리](../Assets/Resources/SfxLibrary.asset)
 
@@ -60,7 +60,9 @@ Project 창의 Create > Card > Presentation 메뉴에서 정의와 단계 에셋
 | 움직이는 빗자루 쓸기 | [medium-wind-gust.wav](../Assets/Audio/Battle/medium-wind-gust.wav) |
 | 잠긴 문지기 열린 돌풍 | [strong-wind-gust.wav](../Assets/Audio/Battle/strong-wind-gust.wav) |
 
-위 네 행동은 연출 단계에서 클립을 직접 참조합니다. 다른 행동의 추가 효과음은 [제작 목록](../ToDo_List.md#게임-효과음)에 있습니다.
+위 네 행동은 연출 단계에서 클립을 직접 참조합니다. 기본형·반동형 근접 연출과 일부 적의 전용 연출은 돌진·휘두르기 단계에서 48번 근접음을 재생합니다. 재봉거미·슬라임·양철 나무꾼의 지정 행동은 실제 타격에 각각 바늘·액체·도끼 소리를 재생합니다. 중화기 카드는 피해 효과 실행 시점에 착탄음을 재생합니다. 공용 일반 피격음은 보류했습니다. [공격·사망 효과음 적용 범위](SoundEffectApplication.md#4477번-적용-내역)
+
+깨진 종과 뒤집힌 모래시계는 강공격 준비와 발동에 각각 전용음을 사용합니다. 잠긴 문지기는 등장과 개방에 소리를 재생하며, 사망음은 닫힌 문과 열린 문 상태에 따라 바뀝니다. [주요 적 패턴 효과음](SoundEffectApplication.md#343번-적용-내역)
 
 ### 적 연출 검증
 

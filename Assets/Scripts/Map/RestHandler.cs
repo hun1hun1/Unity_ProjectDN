@@ -25,6 +25,8 @@ public sealed class RestHandler : MapContentHandler
     {
         recoverButton.onClick.AddListener(Recover);
         if (upgradeButton != null) upgradeButton.onClick.AddListener(OpenUpgrade);
+        UIButtonSound.AddFallbackHover(recoverButton);
+        UIButtonSound.AddFallbackHover(upgradeButton);
     }
 
     private void OnDestroy()

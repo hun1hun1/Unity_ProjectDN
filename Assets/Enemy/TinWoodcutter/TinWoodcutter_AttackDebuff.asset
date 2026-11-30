@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   beforeImpact:
   - {fileID: -3751177116386733279}
+  - {fileID: 11400000, guid: 65761b92c6875efb893bceedcae44ccd, type: 2}
   - {fileID: -1413970250294620451}
   afterImpact:
   - {fileID: 5537267381985076224}
@@ -142,6 +143,7 @@ MonoBehaviour:
   followUpChance: 1
   returnToDefaultIdle: {fileID: 0}
   damage: 8
+  impactSound: 61
 --- !u!114 &8087147700536129505
 MonoBehaviour:
   m_ObjectHideFlags: 0

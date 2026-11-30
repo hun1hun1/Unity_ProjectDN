@@ -25,6 +25,7 @@ public class DeckListUI : MonoBehaviour
     private Vector2 appliedCardSize = new Vector2(-1f, -1f);
 
     internal DeckCardUI CardPrefab => cardPrefab;
+    internal bool IsOpen => panel != null && panel.activeInHierarchy;
 
     private void LateUpdate()
     {
@@ -157,6 +158,7 @@ public class DeckListUI : MonoBehaviour
     public void Close()
     {
         if (CardInspectionUI.BlocksGameplayInput) return;
+        if (IsOpen) GameSfx.Play(SfxId.PanelClose);
         HideAndClear();
     }
 

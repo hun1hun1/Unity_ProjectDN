@@ -60,6 +60,44 @@ public class CardUsePresentationFlowTests
     }
 
     [UnityTest]
+    public IEnumerator CardUseSoundPlaysWhenTheAcceptedCardArrives()
+    {
+        yield return new EnterPlayMode();
+        yield return SceneManager.LoadSceneAsync("BattleScene");
+        yield return null;
+        yield return Until(() =>
+        {
+            BattleManager current = Object.FindFirstObjectByType<BattleManager>();
+            return current != null && current.CanInspectCards &&
+                current.GetPlayer()?.GetComponent<BattleCharacterPresentation>()?.Visual != null &&
+                current.GetHand(CardDeckType.TypeDream)?.GetCardsSnapshot().Any(c => c.CanMulligan) == true;
+        });
+        yield return VerifyCardUseSound();
+    }
+
+    private static IEnumerator VerifyCardUseSound()
+    {
+        BattleManager battle = Object.FindFirstObjectByType<BattleManager>();
+        Assert.That(battle, Is.Not.Null);
+        CardData card = Card(false, out UISpriteAnimation marker);
+        CardUI ui = battle.GetHand(card.deckType).GetCardsSnapshot().First(c => c.CanMulligan);
+        ui.SetCard(card, battle);
+        UISpriteAnimator animator = battle.GetPlayer().GetComponent<BattleCharacterPresentation>().Visual.GetComponent<UISpriteAnimator>();
+        AudioSource shared = GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>();
+        if (shared != null) shared.Stop();
+
+        Assert.That(battle.UseCard(ui), Is.True);
+        Assert.That(battle.UseCard(ui), Is.False, "A duplicate input must be rejected.");
+        shared = GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>();
+        Assert.That(shared != null && shared.isPlaying, Is.False, "The card has not reached the using area.");
+        yield return Until(() => animator.Animation == marker);
+
+        shared = GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>();
+        Assert.That(shared, Is.Not.Null, "An accepted card that reaches the using area should use the shared SFX player.");
+        Assert.That(shared.isPlaying, Is.True, "The confirmation sound should already be playing when the card effect starts.");
+    }
+
+    [UnityTest]
     public IEnumerator XCostCardWaitsInUsingAreaAndSettlesOnceAfterAllEffects()
     {
         yield return new EnterPlayMode();

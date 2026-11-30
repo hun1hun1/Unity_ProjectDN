@@ -108,6 +108,7 @@ MonoBehaviour:
   followUpChance: 1
   returnToDefaultIdle: {fileID: 0}
   damage: 6
+  impactSound: 59
 --- !u!114 &7026081805927789850
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -130,6 +131,7 @@ MonoBehaviour:
   followUpChance: 1
   returnToDefaultIdle: {fileID: 0}
   damage: 6
+  impactSound: 59
 --- !u!114 &7088831503020632281
 MonoBehaviour:
   m_ObjectHideFlags: 0

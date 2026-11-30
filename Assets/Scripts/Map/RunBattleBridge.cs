@@ -47,7 +47,8 @@ public class RunBattleBridge : MonoBehaviour
 
             rewards.ConfigureGoldReward(gold);
             // Deck Awakes have populated the persistent inventory, before starting hands are drawn.
-            session.SaveBattleEntryCheckpoint(progress);
+            if (session.SaveBattleEntryCheckpoint(progress) && session.BlocksSceneInput)
+                battle.QueueEncounterEntranceSound(encounter.entranceSound);
         }
     }
     private void OnDisable()

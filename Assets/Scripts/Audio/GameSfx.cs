@@ -1,20 +1,32 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public static class GameSfx
 {
     private static AudioSource source;
     private static SfxLibrary library;
+    private static readonly Dictionary<SfxId, float> lastPlayTime = new();
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Reset()
     {
         source = null;
         library = null;
+        lastPlayTime.Clear();
     }
 
     public static void Play(SfxId id, float volume = 1f, AudioClip directClip = null)
     {
         if (Application.isPlaying) Play(Resolve(id, directClip), volume);
+    }
+
+    internal static void PlayThrottled(SfxId id, float minimumInterval)
+    {
+        if (!Application.isPlaying) return;
+        float now = Time.unscaledTime;
+        if (lastPlayTime.TryGetValue(id, out float previous) && now - previous < minimumInterval) return;
+        lastPlayTime[id] = now;
+        Play(id);
     }
 
     internal static AudioClip Resolve(SfxId id, AudioClip directClip = null)

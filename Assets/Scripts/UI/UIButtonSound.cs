@@ -23,6 +23,19 @@ public sealed class UIButtonSound : MonoBehaviour, IPointerEnterHandler
             GameSfx.Play(hoverSfx, directClip: hoverClip);
     }
 
+    internal static void PlayFallbackClick(Button target)
+    {
+        if (target == null || !target.TryGetComponent(out UIButtonSound sound) || !sound.isActiveAndEnabled ||
+            (sound.clickSfx == SfxId.None && sound.clickClip == null)) GameSfx.Play(SfxId.GenericUiClick);
+    }
+
+    internal static void AddFallbackHover(Button target)
+    {
+        if (target == null) return;
+        if (!target.TryGetComponent(out UIButtonSound sound)) sound = target.gameObject.AddComponent<UIButtonSound>();
+        if (sound.hoverSfx == SfxId.None && sound.hoverClip == null) sound.hoverSfx = SfxId.GenericUiHover;
+    }
+
     private void PlayClick()
     {
         GameSfx.Play(clickSfx, directClip: clickClip);

@@ -15,6 +15,8 @@ MonoBehaviour:
   belowHealthPercent: 70
   closedStatus: {fileID: 11400000, guid: d388a83b4fa487c4fa953aee2debdbdc, type: 2}
   openingAnimation: {fileID: 11400000, guid: 318df011a52342e4aa4ee97c913cf0fd, type: 2}
+  openingSound: 18
+  openingSoundFrame: 8
   openIdle: {fileID: 11400000, guid: e258b38664595c243a129d65cb43c290, type: 2}
   openDefeat: {fileID: 11400000, guid: 36f2eb5255029794b98dc7de633e3b2c, type: 2}
   openingBlock: 20

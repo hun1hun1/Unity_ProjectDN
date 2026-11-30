@@ -59,6 +59,7 @@ internal sealed class SceneFogTransition
         if (loadingHint != null) loadingHint.gameObject.SetActive(false);
         SetCoverage(0f);
         root.SetActive(true);
+        GameSfx.Play(SfxId.FogTransition);
     }
 
     internal void Hide() => root.SetActive(false);

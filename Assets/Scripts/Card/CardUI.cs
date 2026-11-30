@@ -226,6 +226,7 @@ public class CardUI : MonoBehaviour, IPointerDownHandler, IPointerClickHandler
 
     private IEnumerator DrawAnimation(RectTransform startPoint)
     {
+        GameSfx.PlayThrottled(SfxId.CardDraw, .08f);
         SetFaceUp(false);
 
         cardVisual.localScale = Vector3.one;
@@ -300,6 +301,7 @@ public class CardUI : MonoBehaviour, IPointerDownHandler, IPointerClickHandler
         if (cardVisual == null || discardPilePoint == null)
             yield break;
 
+        GameSfx.PlayThrottled(SfxId.CardDiscard, .08f);
         ResetHover();
         StopScaleAnimation();
         presentationBusy = true;
@@ -475,6 +477,7 @@ public class CardUI : MonoBehaviour, IPointerDownHandler, IPointerClickHandler
         {
             if (absorbPoint != null || exhaust)
             {
+                GameSfx.Play(exhaust ? SfxId.CardExhaust : SfxId.CardAbsorb);
                 Vector3 destination = absorbPoint != null && !exhaust ? absorbPoint.position : cardVisual.position;
                 Vector3 fromPosition = cardVisual.position;
                 Vector3 fromScale = cardVisual.localScale;
@@ -615,6 +618,7 @@ public class CardUI : MonoBehaviour, IPointerDownHandler, IPointerClickHandler
 
         ResetHover();
         isDragging = true;
+        GameSfx.Play(SfxId.CardPickUp);
 
         originalPosition = transform.position;
 
@@ -785,6 +789,7 @@ public class CardUI : MonoBehaviour, IPointerDownHandler, IPointerClickHandler
         // 원래 손패로 복귀
         transform.SetParent(originalParent, true);
         transform.SetSiblingIndex(originalSiblingIndex);
+        GameSfx.Play(SfxId.CardReturn);
         if (handController != null) handController.RefreshCardSizes();
 
         RectTransform parentRect =

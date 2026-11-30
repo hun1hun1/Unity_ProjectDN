@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: LockedGatekeeperDefeat
   m_EditorClassIdentifier: 
   setupVersion: 1
+  defeatSound: 64
   frames:
   - {fileID: -686140650, guid: 933f8a0c790b3cc43aaecff46910bef4, type: 3}
   - {fileID: -1060935784, guid: 933f8a0c790b3cc43aaecff46910bef4, type: 3}

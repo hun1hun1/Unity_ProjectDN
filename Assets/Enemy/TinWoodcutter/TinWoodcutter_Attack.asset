@@ -97,6 +97,7 @@ MonoBehaviour:
   followUpChance: 1
   returnToDefaultIdle: {fileID: 0}
   damage: 14
+  impactSound: 61
 --- !u!114 &2975068543962318427
 MonoBehaviour:
   m_ObjectHideFlags: 0

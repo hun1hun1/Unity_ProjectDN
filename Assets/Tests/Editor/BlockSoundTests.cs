@@ -34,6 +34,11 @@ public class BlockSoundTests
 
         var battle = Object.FindFirstObjectByType<BattleManager>();
         Assert.That(battle, Is.Not.Null);
+        float deadline = Time.realtimeSinceStartup + 15f;
+        while ((!battle.CanInspectCards || battle.HandsAreMoving) && Time.realtimeSinceStartup < deadline)
+            yield return null;
+        Assert.That(battle.CanInspectCards && !battle.HandsAreMoving, Is.True);
+        yield return null;
         var player = battle.GetPlayer();
         var enemy = battle.GetTarget();
         var ward = AssetDatabase.LoadAssetAtPath<StatusEffectData>("Assets/StatusData/Ward.asset");
@@ -44,16 +49,25 @@ public class BlockSoundTests
         foreach (BattleCharacter defender in new BattleCharacter[] { player, enemy })
         {
             BattleCharacter attacker = defender == player ? (BattleCharacter)enemy : player;
+            var existing = GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>();
+            if (existing != null) existing.Stop();
             defender.RestoreHealth(20, 20);
             defender.TakeDamage(1, attacker);
+            existing = GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>();
+            Assert.That(existing != null && existing.isPlaying, Is.False, "A hit without block or Ward should be silent.");
             defender.AddBlock(5);
             Assert.That(defender.StatusEffects.Apply(ward, 1), Is.True);
+            existing = GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>();
+            if (existing != null) existing.Stop();
             defender.TakeDamage(4, attacker);
             Assert.That(defender.GetBlock(), Is.EqualTo(5), "Ward should absorb the hit before block.");
+            Assert.That(defender.StatusEffects.HasStatus(StatusEffectType.Ward), Is.False);
+            existing = GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>();
+            Assert.That(existing, Is.Not.Null, "A consumed Ward should use the shared SFX player.");
+            Assert.That(existing.isPlaying, Is.True, "A consumed Ward should play its own sound.");
+            existing.Stop();
             defender.ResetBlock();
-            var existing = GameObject.Find(nameof(GameSfx));
-            Assert.That(existing != null && existing.GetComponent<AudioSource>().isPlaying, Is.False,
-                "A hit without block, a warded hit, and a block reset should be silent.");
+            Assert.That(existing.isPlaying, Is.False, "Resetting block should be silent.");
 
             foreach (var scenario in new[]
             {
@@ -64,6 +78,7 @@ public class BlockSoundTests
             {
                 defender.RestoreHealth(20, 20);
                 defender.AddBlock(5);
+                existing.Stop();
                 defender.TakeDamage(scenario.Damage, attacker);
                 string description = $"{defender.GetType().Name} with damage {scenario.Damage}";
                 Assert.That(defender.GetBlock(), Is.EqualTo(scenario.Block), description);

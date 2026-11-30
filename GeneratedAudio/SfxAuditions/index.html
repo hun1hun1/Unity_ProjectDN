@@ -1,0 +1,1940 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProjectDN 효과음 후보 목록</title>
+<style>
+  :root {
+    color-scheme: light;
+    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', system-ui, sans-serif;
+    color: #192333;
+    background: #f5f5f0;
+    --ink-soft: #485568;
+    --blue: #213e78;
+    --line: #d7dde5;
+    --paper: #fff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; line-height: 1.55; }
+  a { color: var(--blue); text-underline-offset: .22em; }
+  a:focus-visible, input:focus-visible { outline: 3px solid #5572cc; outline-offset: 4px; }
+  .wrap { width: min(1160px, calc(100% - 2rem)); margin: auto; }
+  header { background: #17223c; color: #fff; padding: 2.5rem 0 2.3rem; }
+  header p { margin: .45rem 0 0; color: #dadeeb; }
+  h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.7rem); letter-spacing: -.06em; }
+  h2 { font-size: 1.35rem; margin: 1.6rem 0 .7rem; }
+  h2 small { color: var(--ink-soft); font-size: .79rem; font-weight: normal; margin-left: .45rem; }
+  .find { display: flex; align-items: center; gap: .65rem 1rem; flex-wrap: wrap; padding: 1.25rem 0 .9rem; }
+  .find label { font-weight: 700; }
+  .find input { padding: .65rem .8rem; border: 1px solid #8795a9; border-radius: .45rem; width: min(100%, 26rem); font: inherit; }
+  #result-count { font-size: .86rem; color: var(--ink-soft); }
+  nav { display: flex; flex-wrap: wrap; gap: .4rem .6rem; padding-bottom: .4rem; }
+  nav a { padding: .28rem .65rem; border: 1px solid #cdd7e7; border-radius: .35rem; text-decoration: none; background: #eef2f8; font-size: .83rem; }
+  nav a:hover { background: #dde6f4; }
+  .group { scroll-margin-top: 1rem; }
+  .cue { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 1.6fr); gap: 1.5rem; background: var(--paper); border: 1px solid var(--line); border-radius: .65rem; padding: 1.05rem 1.2rem; margin-bottom: .65rem; }
+  .cue h3 { margin: 0; font-size: 1.07rem; letter-spacing: -.035em; }
+  .cue-id { color: var(--blue); background: #eaf0f9; font-variant-numeric: tabular-nums; display: inline-block; margin-right: .65rem; padding: .1rem .38rem; border-radius: .25rem; font-size: .8rem; }
+  .original p { color: var(--ink-soft); margin: .5rem 0; font-size: .89rem; }
+  audio { width: min(100%, 20rem); height: 2.35rem; display: block; margin: .82rem 0 0; }
+  .original .file { font-size: .78rem; }
+  .web h4 { margin: 0 0 .33rem; font-size: .89rem; }
+  .web ol { margin: 0; padding-left: 1.4rem; }
+  .web li { padding-left: .13rem; margin: .27rem 0 .59rem; }
+  .web li:last-child { margin-bottom: .05rem; }
+  .web li a { font-size: .88rem; font-weight: 700; overflow-wrap: anywhere; }
+  .web li p { margin: .06rem 0 0; font-size: .82rem; color: var(--ink-soft); overflow-wrap: anywhere; }
+  .web .source { color: #394e68; }
+  footer { margin: 2rem 0 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .83rem; color: var(--ink-soft); }
+  [hidden] { display: none !important; }
+  @media (max-width: 660px) {
+    .cue { grid-template-columns: 1fr; gap: .8rem; }
+    .web { padding-top: .65rem; border-top: 1px solid var(--line); }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>ProjectDN 효과음 후보 목록</h1>
+    <p>우선순위 11개 · 세부 항목 79개 · 항목당 직접 합성한 WAV 1개와 웹 후보 3개</p>
+    <p>WAV는 이 페이지에서 재생할 수 있습니다. 웹 후보의 제목을 누르면 개별 미리듣기 페이지가 열립니다.</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="find">
+    <label for="search">효과음 검색</label>
+    <input type="search" id="search" placeholder="예: 문지기, 방호막, 07" autocomplete="off">
+    <span id="result-count" role="status">79개 항목</span>
+  </div>
+  <nav aria-label="우선순위 이동"><a href="#priority-1">1. 카드 사용</a><a href="#priority-2">2. 피격과 방호막</a><a href="#priority-3">3. 장전·보급</a><a href="#priority-4">4. 주요 적 패턴</a><a href="#priority-5">5. 입력 실패와 턴 재개</a><a href="#priority-6">6. 전투 상태 변화</a><a href="#priority-7">7. 전투·런 결과와 획득</a><a href="#priority-8">8. 카드 이동</a><a href="#priority-9">9. 공격 연출</a><a href="#priority-10">10. 맵·UI 연출</a><a href="#priority-11">11. 적별 세부 연출·상태 면역</a></nav>
+  <p id="empty" hidden>검색어에 해당하는 효과음이 없습니다.</p>
+  <section class="group" id="priority-1"><h2>1. 카드 사용 <small>1개</small></h2><article id="cue-01" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">01</span>카드 사용 확정</h3>
+        <p>카드 모서리가 판에 닿는 소리에 가벼운 나무 울림을 얹었습니다.</p>
+        <audio controls preload="none" src="wav/01-card-confirm.wav" aria-label="카드 사용 확정 제작 시안"></audio>
+        <p class="file"><a href="wav/01-card-confirm.wav" download="01-card-confirm.wav">WAV</a> · 0.19초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/themfish/sounds/45816/" target="_blank" rel="noopener noreferrer">place_cards.wav</a>
+      <p class="source">Freesound · themfish · CC BY 4.0 (출처 표기)</p>
+      <p>카드 여러 장을 한 번 내려놓는 짧은 폴리</p>
+    </li><li>
+      <a href="https://freesound.org/people/khiser83/sounds/336353/" target="_blank" rel="noopener noreferrer">cards thrown.wav</a>
+      <p class="source">Freesound · khiser83 · CC0 1.0</p>
+      <p>탁자에 던지는 카드 타격 여러 테이크</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-pounding-cards-on-table-99355/" target="_blank" rel="noopener noreferrer">Pounding Cards On Table</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>탁자에 카드를 두드리는 강한 카드 타격</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-2"><h2>2. 피격과 방호막 <small>2개</small></h2><article id="cue-02" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">02</span>일반 피격</h3>
+        <p>짧고 묵직한 충격과 끝의 마른 타격으로 HP 감소 순간을 강조했습니다.</p>
+        <audio controls preload="none" src="wav/02-damage-hit.wav" aria-label="일반 피격 제작 시안"></audio>
+        <p class="file"><a href="wav/02-damage-hit.wav" download="02-damage-hit.wav">WAV</a> · 0.22초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-hit-flesh-03-266308/" target="_blank" rel="noopener noreferrer">Hit Flesh 03</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>살에 닿는 짧고 무딘 타격</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-combat-impact-276688/" target="_blank" rel="noopener noreferrer">Combat Impact</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>게임 전투에 맞춘 단발 충격</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-punch-sounds-314934/" target="_blank" rel="noopener noreferrer">Punch Sounds</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>주먹 타격 계열의 변형을 고를 수 있는 클립</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-03" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">03</span>방호막 상쇄</h3>
+        <p>단단한 첫 충격 뒤 유리빛 울림이 위로 흩어집니다.</p>
+        <audio controls preload="none" src="wav/03-barrier-absorb.wav" aria-label="방호막 상쇄 제작 시안"></audio>
+        <p class="file"><a href="wav/03-barrier-absorb.wav" download="03-barrier-absorb.wav">WAV</a> · 0.45초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/rafaelzimrp/sounds/570853/" target="_blank" rel="noopener noreferrer">magicShield_block.wav</a>
+      <p class="source">Freesound · rafaelzimrp · CC0 1.0</p>
+      <p>마법 방호막이 공격을 막는 전용 큐</p>
+    </li><li>
+      <a href="https://freesound.org/people/PoundSoundUK/sounds/719339/" target="_blank" rel="noopener noreferrer">SFX_Energy_Shield_Impact_01</a>
+      <p class="source">Freesound · PoundSoundUK · CC BY 4.0 (출처 표기)</p>
+      <p>에너지 방호막에 닿는 충돌 중 한 구간을 고를 수 있는 클립</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-shield-block-shortsword-143940/" target="_blank" rel="noopener noreferrer">Shield Block Shortsword</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>짧은 검날 충돌 중심의 물리적인 방패 상쇄</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-3"><h2>3. 장전·보급 <small>2개</small></h2><article id="cue-04" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">04</span>장전</h3>
+        <p>걸쇠가 걸리고 짧게 미끄러진 뒤 잠기는 세 동작을 냅니다.</p>
+        <audio controls preload="none" src="wav/04-reload.wav" aria-label="장전 제작 시안"></audio>
+        <p class="file"><a href="wav/04-reload.wav" download="04-reload.wav">WAV</a> · 0.33초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-gun-reload-504026/" target="_blank" rel="noopener noreferrer">Gun Reload</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>금속성 재장전을 한 번에 전달하는 짧은 클립</p>
+    </li><li>
+      <a href="https://freesound.org/people/michorvath/sounds/427593/" target="_blank" rel="noopener noreferrer">9mm pistol load and chamber</a>
+      <p class="source">Freesound · michorvath · CC0 1.0</p>
+      <p>탄창이 들어가고 약실이 움직이는 연속 폴리</p>
+    </li><li>
+      <a href="https://freesound.org/people/ken788/sounds/386744/" target="_blank" rel="noopener noreferrer">Handgun_Reload.wav</a>
+      <p class="source">Freesound · ken788 · CC0 1.0</p>
+      <p>권총 재장전의 기계적 동작을 담은 폴리</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-05" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">05</span>보급</h3>
+        <p>상자가 놓이고 안의 금속 물자가 짧게 흔들립니다.</p>
+        <audio controls preload="none" src="wav/05-ammo-supply.wav" aria-label="보급 제작 시안"></audio>
+        <p class="file"><a href="wav/05-ammo-supply.wav" download="05-ammo-supply.wav">WAV</a> · 0.43초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Physon712/sounds/580872/" target="_blank" rel="noopener noreferrer">Ammo pick up soundeffect.wav</a>
+      <p class="source">Freesound · Physon712 · CC0 1.0</p>
+      <p>게임에서 탄약을 회수하는 짧은 획득 큐</p>
+    </li><li>
+      <a href="https://freesound.org/people/unfa/sounds/193428/" target="_blank" rel="noopener noreferrer">Pickup Ammo</a>
+      <p class="source">Freesound · unfa · CC0 1.0</p>
+      <p>합성음으로 탄약 획득을 전달하는 클립</p>
+    </li><li>
+      <a href="https://freesound.org/people/rdaly95/sounds/387134/" target="_blank" rel="noopener noreferrer">collecting_ammo.wav</a>
+      <p class="source">Freesound · rdaly95 · CC BY 3.0 (출처 표기)</p>
+      <p>탄약 수집용 효과음으로 만든 게임 큐</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-4"><h2>4. 주요 적 패턴 <small>5개</small></h2><article id="cue-06" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">06</span>잠긴 문지기 개방</h3>
+        <p>열쇠, 빗장, 돌문이 밀리는 소리를 시간차로 배치했습니다.</p>
+        <audio controls preload="none" src="wav/06-gatekeeper-open.wav" aria-label="잠긴 문지기 개방 제작 시안"></audio>
+        <p class="file"><a href="wav/06-gatekeeper-open.wav" download="06-gatekeeper-open.wav">WAV</a> · 2.05초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/OGsoundFX/sounds/423146/" target="_blank" rel="noopener noreferrer">Secret door - Fantasy - WAV</a>
+      <p class="source">Freesound · OGsoundFX · CC BY 4.0 (출처 표기)</p>
+      <p>기구 작동 뒤 묵직한 문이 바닥을 긁으며 열리는 소리</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-tomb-door-open-stone-scrape-102748/" target="_blank" rel="noopener noreferrer">Tomb Door Open, Stone Scrape</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>석문이 움직이는 돌 마찰 중심의 효과</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-keys-and-door-latch-250304/" target="_blank" rel="noopener noreferrer">Keys and door latch</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>열쇠 뒤 걸쇠가 풀리는 개방 첫 구간용 폴리</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-07" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">07</span>깨진 종 강공격 준비</h3>
+        <p>갈라진 종의 낮은 배음이 모이다가 끝에서 긴장을 남깁니다.</p>
+        <audio controls preload="none" src="wav/07-bell-charge.wav" aria-label="깨진 종 강공격 준비 제작 시안"></audio>
+        <p class="file"><a href="wav/07-bell-charge.wav" download="07-bell-charge.wav">WAV</a> · 1.25초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-creepy-bell-fx-246592/" target="_blank" rel="noopener noreferrer">Creepy Bell Fx</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>짧고 불길한 종 울림을 준비 큐로 쓸 수 있는 클립</p>
+    </li><li>
+      <a href="https://freesound.org/people/HenryRichard/sounds/451653/" target="_blank" rel="noopener noreferrer">Metallic Riser.wav</a>
+      <p class="source">Freesound · HenryRichard · CC0 1.0</p>
+      <p>금속 공명이 커지며 강공격을 예고하는 상승음</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/horror-scary-bells-359875/" target="_blank" rel="noopener noreferrer">Scary Bells</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>어두운 종의 울림과 여운을 담은 준비음 후보</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-08" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">08</span>깨진 종 강공격 발동</h3>
+        <p>깊게 울리는 종소리에 갈라진 금속 떨림과 충격을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/08-bell-strike.wav" aria-label="깨진 종 강공격 발동 제작 시안"></audio>
+        <p class="file"><a href="wav/08-bell-strike.wav" download="08-bell-strike.wav">WAV</a> · 1.50초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/newlocknew/sounds/759874/" target="_blank" rel="noopener noreferrer">DSGNErie_A Creepy Bell-Shaped Dirty Hit.Designed x2_EM</a>
+      <p class="source">Freesound · newlocknew · CC BY 4.0 (출처 표기)</p>
+      <p>거칠게 가공한 종 타격 중 한 타격을 고를 수 있는 클립</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/city-deep-bell-a-sharp-93630/" target="_blank" rel="noopener noreferrer">Deep Bell A Sharp</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>저음 종의 묵직한 단일 타격과 여운</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-evil-bell-343686/" target="_blank" rel="noopener noreferrer">Evil Bell</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>어두운 종의 충격을 강조하는 발동 큐</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-09" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">09</span>뒤집힌 모래시계 강공격 준비</h3>
+        <p>가느다란 모래 알갱이가 모이며 바람의 음높이가 올라갑니다.</p>
+        <audio controls preload="none" src="wav/09-hourglass-charge.wav" aria-label="뒤집힌 모래시계 강공격 준비 제작 시안"></audio>
+        <p class="file"><a href="wav/09-hourglass-charge.wav" download="09-hourglass-charge.wav">WAV</a> · 1.15초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Wagna/sounds/326304/" target="_blank" rel="noopener noreferrer">sandfall5.wav</a>
+      <p class="source">Freesound · Wagna · CC0 1.0</p>
+      <p>짧게 떨어지는 모래 알갱이 질감</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-pouring-sand-onto-sand-8-seconds-291368/" target="_blank" rel="noopener noreferrer">Pouring Sand Onto Sand (8 seconds)</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>모래 위로 모래를 붓는 길고 일정한 폴리</p>
+    </li><li>
+      <a href="https://freesound.org/people/Lonofi/sounds/446950/" target="_blank" rel="noopener noreferrer">Sand blown by the wind</a>
+      <p class="source">Freesound · Lonofi · CC BY 4.0 (출처 표기)</p>
+      <p>모래가 가까워지는 움직임을 표현한 바람</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-10" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">10</span>뒤집힌 모래시계 강공격 발동</h3>
+        <p>한 번의 둔한 폭발에 마른 모래가 세게 퍼지고 바닥에 흩어집니다.</p>
+        <audio controls preload="none" src="wav/10-hourglass-burst.wav" aria-label="뒤집힌 모래시계 강공격 발동 제작 시안"></audio>
+        <p class="file"><a href="wav/10-hourglass-burst.wav" download="10-hourglass-burst.wav">WAV</a> · 0.99초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-elemental-spell-impact-wind-478376/" target="_blank" rel="noopener noreferrer">Elemental Spell Impact (Wind)</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>급하게 몰아치는 바람과 마법 충격</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/sand-transition-451861/" target="_blank" rel="noopener noreferrer">Sand Transition</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>모래 알갱이의 휩쓸림을 살린 짧은 전환음</p>
+    </li><li>
+      <a href="https://freesound.org/people/Vrymaa/sounds/802725/" target="_blank" rel="noopener noreferrer">Magic - Blast or Whoosh</a>
+      <p class="source">Freesound · Vrymaa · CC0 1.0</p>
+      <p>분출 순간을 강조할 마법 바람 타격</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-5"><h2>5. 입력 실패와 턴 재개 <small>6개</small></h2><article id="cue-11" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">11</span>코스트 부족</h3>
+        <p>하강하는 짧은 두 음으로 카드 자원 부족을 표시합니다.</p>
+        <audio controls preload="none" src="wav/11-cost-insufficient.wav" aria-label="코스트 부족 제작 시안"></audio>
+        <p class="file"><a href="wav/11-cost-insufficient.wav" download="11-cost-insufficient.wav">WAV</a> · 0.29초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-ui-error-denied-sound-4-547863/" target="_blank" rel="noopener noreferrer">UI Error Denied Sound #4</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>선택이 거절됐음을 즉시 알리는 UI음</p>
+    </li><li>
+      <a href="https://freesound.org/people/SignatureSoundsOrg/sounds/869268/" target="_blank" rel="noopener noreferrer">03_UI_Game_Error_SFX</a>
+      <p class="source">Freesound · SignatureSoundsOrg · CC0 1.0</p>
+      <p>게임 행동 오류를 표시하는 짧은 전자음</p>
+    </li><li>
+      <a href="https://freesound.org/people/LilMati/sounds/404150/" target="_blank" rel="noopener noreferrer">Select, Denied 01.wav</a>
+      <p class="source">Freesound · LilMati · CC0 1.0</p>
+      <p>0.14초의 간결한 선택 거절 비프</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-12" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">12</span>탄약 부족</h3>
+        <p>텅 빈 기계식 딸깍음과 약한 반동을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/12-ammo-insufficient.wav" aria-label="탄약 부족 제작 시안"></audio>
+        <p class="file"><a href="wav/12-ammo-insufficient.wav" download="12-ammo-insufficient.wav">WAV</a> · 0.15초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/881271/" target="_blank" rel="noopener noreferrer">Empty Weapon Dry Fire</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>빈 무기 클릭과 낮은 버즈가 들어 있는 짧은 게임 큐</p>
+    </li><li>
+      <a href="https://freesound.org/people/TampaJoey/sounds/588733/" target="_blank" rel="noopener noreferrer">Dry_Fire.wav</a>
+      <p class="source">Freesound · TampaJoey · CC0 1.0</p>
+      <p>짧고 마른 방아쇠 클릭 폴리</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-empty-gun-shot-6209/" target="_blank" rel="noopener noreferrer">Empty Gun Shot</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>빈 총을 발사하려 할 때의 금속 클릭</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-13" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">13</span>상점 잔액 부족</h3>
+        <p>작게 울린 동전 뒤에 낮은 두 음이 따라옵니다.</p>
+        <audio controls preload="none" src="wav/13-gold-insufficient.wav" aria-label="상점 잔액 부족 제작 시안"></audio>
+        <p class="file"><a href="wav/13-gold-insufficient.wav" download="13-gold-insufficient.wav">WAV</a> · 0.41초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/technology-wrong-buzzer-double-491796/" target="_blank" rel="noopener noreferrer">Wrong buzzer - double</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>결제 거절로 읽히는 두 번의 버저</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-wrong-buzzer-6268/" target="_blank" rel="noopener noreferrer">Wrong Buzzer</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>구매 거절을 빠르게 전달할 단순 버저</p>
+    </li><li>
+      <a href="https://freesound.org/people/Breviceps/sounds/493163/" target="_blank" rel="noopener noreferrer">Buzzer sounds (Wrong answer / Error)</a>
+      <p class="source">Freesound · Breviceps · CC0 1.0</p>
+      <p>짧은 거절 구간을 고를 수 있는 오류 버저 모음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-14" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">14</span>저장 실패</h3>
+        <p>낮은 세 음이 점차 내려가며 마지막 음만 짧게 끊깁니다.</p>
+        <audio controls preload="none" src="wav/14-save-fail.wav" aria-label="저장 실패 제작 시안"></audio>
+        <p class="file"><a href="wav/14-save-fail.wav" download="14-save-fail.wav">WAV</a> · 0.41초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-computer-error-149908/" target="_blank" rel="noopener noreferrer">Computer Error</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>컴퓨터 작업 실패에 어울리는 오류 큐</p>
+    </li><li>
+      <a href="https://freesound.org/people/unfa/sounds/249705/" target="_blank" rel="noopener noreferrer">Short Glitch</a>
+      <p class="source">Freesound · unfa · CC0 1.0</p>
+      <p>저장 실패 알림에 겹칠 0.03초 전자 잡음</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-error-notification-129258/" target="_blank" rel="noopener noreferrer">Error Notification</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>저장 실패 팝업에 붙이기 쉬운 알림음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-15" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">15</span>복원 실패</h3>
+        <p>올라가던 짧은 음이 끊기고 낮은 음으로 되돌아옵니다.</p>
+        <audio controls preload="none" src="wav/15-restore-fail.wav" aria-label="복원 실패 제작 시안"></audio>
+        <p class="file"><a href="wav/15-restore-fail.wav" download="15-restore-fail.wav">WAV</a> · 0.47초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/GabrielAraujo/sounds/242503/" target="_blank" rel="noopener noreferrer">Failure/wrong action.wav</a>
+      <p class="source">Freesound · GabrielAraujo · CC0 1.0</p>
+      <p>복원 요청이 실패했음을 알리는 게임 오류음</p>
+    </li><li>
+      <a href="https://freesound.org/people/Leszek_Szary/sounds/171672/" target="_blank" rel="noopener noreferrer">failure 2</a>
+      <p class="source">Freesound · Leszek_Szary · CC0 1.0</p>
+      <p>복원 진행이 끊겼음을 알리는 실패 큐</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-classic-game-action-negative-4-224418/" target="_blank" rel="noopener noreferrer">Classic Game Action Negative 4</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>복원 실패를 구분하는 레트로풍 부정 피드백</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-16" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">16</span>플레이어 턴 재개</h3>
+        <p>둥근 두 음이 위로 열리며 손패를 다시 조작할 수 있음을 알립니다.</p>
+        <audio controls preload="none" src="wav/16-turn-ready.wav" aria-label="플레이어 턴 재개 제작 시안"></audio>
+        <p class="file"><a href="wav/16-turn-ready.wav" download="16-turn-ready.wav">WAV</a> · 0.53초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/SilverIllusionist/sounds/665190/" target="_blank" rel="noopener noreferrer">New Game (Short and Sweet)</a>
+      <p class="source">Freesound · SilverIllusionist · CC BY 4.0 (출처 표기)</p>
+      <p>게임의 새 구간을 여는 징글</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/technology-ui-success-chime-513565/" target="_blank" rel="noopener noreferrer">UI Success Chime</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>입력이 돌아오는 시점에 붙일 1초대 알림</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/technology-cheerful-traditional-harp-positive-ui-alert-540977/" target="_blank" rel="noopener noreferrer">Cheerful Traditional Harp Positive UI Alert</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>입력 가능 상태를 여는 밝은 하프 알림</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-6"><h2>6. 전투 상태 변화 <small>10개</small></h2><article id="cue-17" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">17</span>회복</h3>
+        <p>부드럽게 퍼지는 화음과 맑은 끝음이 HP 회복을 표시합니다.</p>
+        <audio controls preload="none" src="wav/17-heal.wav" aria-label="회복 제작 시안"></audio>
+        <p class="file"><a href="wav/17-heal.wav" download="17-heal.wav">WAV</a> · 0.76초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Assetsmith/sounds/876169/" target="_blank" rel="noopener noreferrer">Healing Spell Chime (Fantasy RPG)</a>
+      <p class="source">Freesound · Assetsmith · CC0 1.0</p>
+      <p>판타지 회복을 바로 전달하는 마법 차임</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-holy-healing-spell-533279/" target="_blank" rel="noopener noreferrer">Holy Healing Spell</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>회복의 신성한 마법 분위기를 담은 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878621/" target="_blank" rel="noopener noreferrer">Heal Restore</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>체력 복원을 위해 만든 게임용 회복 큐</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-18" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">18</span>방어도 획득</h3>
+        <p>낮은 금속 잠금음 위로 짧은 안정음이 얹힙니다.</p>
+        <audio controls preload="none" src="wav/18-gain-block.wav" aria-label="방어도 획득 제작 시안"></audio>
+        <p class="file"><a href="wav/18-gain-block.wav" download="18-gain-block.wav">WAV</a> · 0.42초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/spookymodem/sounds/249818/" target="_blank" rel="noopener noreferrer">Magic Shield.wav</a>
+      <p class="source">Freesound · spookymodem · CC0 1.0</p>
+      <p>방어막이 펼쳐지는 판타지 주문음</p>
+    </li><li>
+      <a href="https://freesound.org/people/Bychop/sounds/136881/" target="_blank" rel="noopener noreferrer">Shield recharging</a>
+      <p class="source">Freesound · Bychop · CC0 1.0</p>
+      <p>보호막이 다시 채워지는 충전 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/Loyalty_Freak_Music/sounds/407481/" target="_blank" rel="noopener noreferrer">equip.mp3</a>
+      <p class="source">Freesound · Loyalty_Freak_Music · CC0 1.0</p>
+      <p>방어 장비를 갖추는 짧은 장착음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-19" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">19</span>버프 부여</h3>
+        <p>밝게 떠오르는 세 음과 가벼운 반짝임을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/19-buff.wav" aria-label="버프 부여 제작 시안"></audio>
+        <p class="file"><a href="wav/19-buff.wav" download="19-buff.wav">WAV</a> · 0.57초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/SypherZent/sounds/420676/" target="_blank" rel="noopener noreferrer">Spell Cast / Buff / High Tone</a>
+      <p class="source">Freesound · SypherZent · CC0 1.0</p>
+      <p>고음 주문으로 아군 강화 적용을 알리는 큐</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-power-up-sparkle-1-177983/" target="_blank" rel="noopener noreferrer">Power Up Sparkle 1</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>반짝이는 상승감의 강화 획득음</p>
+    </li><li>
+      <a href="https://freesound.org/people/EminYILDIRIM/sounds/668244/" target="_blank" rel="noopener noreferrer">Dark Power Wild Buff</a>
+      <p class="source">Freesound · EminYILDIRIM · CC BY 4.0 (출처 표기)</p>
+      <p>어두운 힘 증폭 주문에서 필요한 구간을 고를 수 있는 클립</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-20" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">20</span>디버프 부여</h3>
+        <p>거칠게 내려앉는 음이 불편한 짧은 화음을 남깁니다.</p>
+        <audio controls preload="none" src="wav/20-debuff.wav" aria-label="디버프 부여 제작 시안"></audio>
+        <p class="file"><a href="wav/20-debuff.wav" download="20-debuff.wav">WAV</a> · 0.54초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/qubodup/sounds/827664/" target="_blank" rel="noopener noreferrer">Negative Spell Effect</a>
+      <p class="source">Freesound · qubodup · CC0 1.0</p>
+      <p>음성 없이 불리한 주문 적용을 알리는 마법음</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-dark-magic-curse-light-impact-2-546571/" target="_blank" rel="noopener noreferrer">Dark Magic Curse Light Impact #2</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>짧은 저주 타격으로 해로운 상태 부여를 강조</p>
+    </li><li>
+      <a href="https://freesound.org/people/qubodup/sounds/219566/" target="_blank" rel="noopener noreferrer">Poison Spell Magic</a>
+      <p class="source">Freesound · qubodup · CC BY 4.0 (출처 표기)</p>
+      <p>독 마법 질감으로 불리한 효과를 전달하는 큐</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-21" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">21</span>공격력 상승·감소 완전 상쇄</h3>
+        <p>서로 반대 방향으로 움직인 음이 같은 높이에서 만나 멎습니다.</p>
+        <audio controls preload="none" src="wav/21-modifier-cancel.wav" aria-label="공격력 상승·감소 완전 상쇄 제작 시안"></audio>
+        <p class="file"><a href="wav/21-modifier-cancel.wav" download="21-modifier-cancel.wav">WAV</a> · 0.50초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/qubodup/sounds/817464/" target="_blank" rel="noopener noreferrer">Magic Dispell</a>
+      <p class="source">Freesound · qubodup · CC0 1.0</p>
+      <p>남아 있던 마법이 해제되는 소리</p>
+    </li><li>
+      <a href="https://soundza.com/sound/magic-dispel-reverse" target="_blank" rel="noopener noreferrer">Magic Dispel Reverse</a>
+      <p class="source">Soundza · CC0 1.0</p>
+      <p>효과가 거꾸로 빨려 들어가며 지워지는 상쇄 연출에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Kostas17/sounds/542826/" target="_blank" rel="noopener noreferrer">Magical Dissipating Effect</a>
+      <p class="source">Freesound · Kostas17 · CC BY 3.0 (출처 표기)</p>
+      <p>마법 잔향이 흩어지는 구간을 고를 수 있는 해소음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-22" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">22</span>가시 반격</h3>
+        <p>가느다란 휘익 소리 직후 뾰족하고 짧은 타격이 납니다.</p>
+        <audio controls preload="none" src="wav/22-thorns-retaliate.wav" aria-label="가시 반격 제작 시안"></audio>
+        <p class="file"><a href="wav/22-thorns-retaliate.wav" download="22-thorns-retaliate.wav">WAV</a> · 0.21초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Breviceps/sounds/464839/" target="_blank" rel="noopener noreferrer">Anime Sound Effect - Piercing impact / Stabbing</a>
+      <p class="source">Freesound · Breviceps · CC0 1.0</p>
+      <p>가시가 찌르는 순간에 맞는 관통 타격</p>
+    </li><li>
+      <a href="https://freesound.org/people/snowflakes/sounds/72191/" target="_blank" rel="noopener noreferrer">whip03.wav</a>
+      <p class="source">Freesound · snowflakes · CC0 1.0</p>
+      <p>스틱을 휘두른 짧은 소리로 가시가 튀어나오는 순간을 강조</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-sword-slash-05-266312/" target="_blank" rel="noopener noreferrer">Sword Slash 05</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>반격 순간에 빠르게 지나가는 날카로운 베기</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-23" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">23</span>화상 피해</h3>
+        <p>가라앉는 열기 위로 불씨가 두 번 튑니다.</p>
+        <audio controls preload="none" src="wav/23-burn-tick.wav" aria-label="화상 피해 제작 시안"></audio>
+        <p class="file"><a href="wav/23-burn-tick.wav" download="23-burn-tick.wav">WAV</a> · 0.33초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-burn-flesh-01-266302/" target="_blank" rel="noopener noreferrer">Burn Flesh 01</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>살이 타는 피해를 표현한 전용 효과</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-fire-swoosh-whoosh-short-139703/" target="_blank" rel="noopener noreferrer">Fire - Swoosh / Whoosh - Short</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>짧은 불길로 화상 피해 순간을 강조</p>
+    </li><li>
+      <a href="https://freesound.org/people/EminYILDIRIM/sounds/544634/" target="_blank" rel="noopener noreferrer">Fire Sizzle</a>
+      <p class="source">Freesound · EminYILDIRIM · CC BY 4.0 (출처 표기)</p>
+      <p>피해가 들어오는 순간에 붙일 2.4초의 불 지짐음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-24" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">24</span>코스트 충전</h3>
+        <p>연속해서 차오르는 짧은 음과 맑은 마침음을 냅니다.</p>
+        <audio controls preload="none" src="wav/24-cost-charge.wav" aria-label="코스트 충전 제작 시안"></audio>
+        <p class="file"><a href="wav/24-cost-charge.wav" download="24-cost-charge.wav">WAV</a> · 0.49초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/technology-057967-power-charge-88127/" target="_blank" rel="noopener noreferrer">057967_Power Charge</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>코스트가 채워지는 전자 에너지 충전 큐</p>
+    </li><li>
+      <a href="https://freesound.org/people/zenosounds/sounds/878449/" target="_blank" rel="noopener noreferrer">Power-Up Energy Charge</a>
+      <p class="source">Freesound · zenosounds · CC BY 4.0 (출처 표기)</p>
+      <p>상승하는 힘을 담은 에너지 충전 효과</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/technology-energy-charge-1-482503/" target="_blank" rel="noopener noreferrer">energy charge (1)</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>마법 자원이 차오르는 느낌의 충전음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-25" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">25</span>탄창 확장</h3>
+        <p>금속 부품이 늘어난 뒤 걸쇠가 단단히 고정됩니다.</p>
+        <audio controls preload="none" src="wav/25-ammo-capacity.wav" aria-label="탄창 확장 제작 시안"></audio>
+        <p class="file"><a href="wav/25-ammo-capacity.wav" download="25-ammo-capacity.wav">WAV</a> · 0.60초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-inserting-magazine-80639/" target="_blank" rel="noopener noreferrer">Inserting Magazine</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>새 탄창이 자리에 고정되는 짧은 삽입음</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-gun-mag-insert-1-395178/" target="_blank" rel="noopener noreferrer">Gun Mag Insert 1</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>탄창 체결의 단일 금속 클릭</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-ratchet-socket-wrench-tool-95253/" target="_blank" rel="noopener noreferrer">ratchet socket wrench tool</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>탄창 확장 끝에 걸리는 짧은 금속 래칫</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-26" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">26</span>지연 예약</h3>
+        <p>짧은 시계 소리 두 번 뒤에 여운이 남습니다.</p>
+        <audio controls preload="none" src="wav/26-delay-schedule.wav" aria-label="지연 예약 제작 시안"></audio>
+        <p class="file"><a href="wav/26-delay-schedule.wav" download="26-delay-schedule.wav">WAV</a> · 0.56초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/pbimal/sounds/534094/" target="_blank" rel="noopener noreferrer">clock-tick-01.flac</a>
+      <p class="source">Freesound · pbimal · CC0 1.0</p>
+      <p>예약 시점에 찍는 짧은 시계 틱</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-countdown-beep-377323/" target="_blank" rel="noopener noreferrer">Countdown beep</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>지연 발동을 표시하는 전자 카운트다운</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-timer-with-chime-101253/" target="_blank" rel="noopener noreferrer">Timer with Chime</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>시계 작동과 차임으로 예약 타이머를 표현</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-7"><h2>7. 전투·런 결과와 획득 <small>10개</small></h2><article id="cue-27" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">27</span>승리</h3>
+        <p>짧은 네 음이 상승하고 따뜻한 화음에서 멈춥니다.</p>
+        <audio controls preload="none" src="wav/27-victory.wav" aria-label="승리 제작 시안"></audio>
+        <p class="file"><a href="wav/27-victory.wav" download="27-victory.wav">WAV</a> · 1.34초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/xkeril/sounds/706753/" target="_blank" rel="noopener noreferrer">Victory (short sting)</a>
+      <p class="source">Freesound · xkeril · CC0 1.0</p>
+      <p>밝은 장조의 짧은 승리 프레이즈</p>
+    </li><li>
+      <a href="https://freesound.org/people/el_boss/sounds/677858/" target="_blank" rel="noopener noreferrer">Game Success Fanfare Short</a>
+      <p class="source">Freesound · el_boss · CC0 1.0</p>
+      <p>보상 화면 전환에 맞는 짧은 성공 팡파르</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/musical-victory-fanfare-152480/" target="_blank" rel="noopener noreferrer">Victory Fanfare</a>
+      <p class="source">Pixabay · Universfield · Pixabay Content License</p>
+      <p>결과 화면에서 승리를 또렷하게 알리는 팡파르</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-28" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">28</span>패배</h3>
+        <p>낮아지는 단조 음과 어두운 잔향으로 런의 종료를 알립니다.</p>
+        <audio controls preload="none" src="wav/28-defeat.wav" aria-label="패배 제작 시안"></audio>
+        <p class="file"><a href="wav/28-defeat.wav" download="28-defeat.wav">WAV</a> · 1.38초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/jhyland/sounds/539674/" target="_blank" rel="noopener noreferrer">Game Over</a>
+      <p class="source">Freesound · jhyland · CC0 1.0</p>
+      <p>패배 화면에 맞는 짧고 가라앉는 테마</p>
+    </li><li>
+      <a href="https://freesound.org/people/el_boss/sounds/677855/" target="_blank" rel="noopener noreferrer">Game Fail Fanfare</a>
+      <p class="source">Freesound · el_boss · CC0 1.0</p>
+      <p>실패를 직접 전달하는 짧은 팡파르</p>
+    </li><li>
+      <a href="https://freesound.org/people/organizedlaziness/sounds/790253/" target="_blank" rel="noopener noreferrer">Game Over (french horn)</a>
+      <p class="source">Freesound · organizedlaziness · CC BY 4.0 (출처 표시)</p>
+      <p>프렌치호른으로 패배를 무게 있게 마감</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-29" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">29</span>보스 격파</h3>
+        <p>낮은 충격 뒤 넓게 벌어지는 짧은 화음이 이어집니다.</p>
+        <audio controls preload="none" src="wav/29-boss-defeated.wav" aria-label="보스 격파 제작 시안"></audio>
+        <p class="file"><a href="wav/29-boss-defeated.wav" download="29-boss-defeated.wav">WAV</a> · 1.51초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Sheyvan/sounds/470083/" target="_blank" rel="noopener noreferrer">Music: Orchestral Victory Fanfare</a>
+      <p class="source">Freesound · Sheyvan · CC BY 4.0 (출처 표시)</p>
+      <p>보스 처치 순간을 강조하는 오케스트라 팡파르</p>
+    </li><li>
+      <a href="https://freesound.org/people/humanoide9000/sounds/466133/" target="_blank" rel="noopener noreferrer">Victory Fanfare</a>
+      <p class="source">Freesound · humanoide9000 · CC BY 4.0 (출처 표시)</p>
+      <p>보스 보상 전환에 쓰기 좋은 승리 팡파르</p>
+    </li><li>
+      <a href="https://freesound.org/people/humanoide9000/sounds/505426/" target="_blank" rel="noopener noreferrer">superhero fanfare</a>
+      <p class="source">Freesound · humanoide9000 · CC BY 4.0 (출처 표시)</p>
+      <p>강한 영웅적 톤으로 격파 성취를 강조</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-30" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">30</span>런 마무리</h3>
+        <p>높은 빛이 낮고 편안한 마지막 화음으로 내려옵니다.</p>
+        <audio controls preload="none" src="wav/30-run-complete.wav" aria-label="런 마무리 제작 시안"></audio>
+        <p class="file"><a href="wav/30-run-complete.wav" download="30-run-complete.wav">WAV</a> · 1.78초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/deleteCookies/sounds/376009/" target="_blank" rel="noopener noreferrer">levelComplete.mp3</a>
+      <p class="source">Freesound · deleteCookies · CC0 1.0</p>
+      <p>런 결과 확정 시 쓰는 완주 알림</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878611/" target="_blank" rel="noopener noreferrer">Stage Clear</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>화면 전환에 붙일 수 있는 스테이지 종료음</p>
+    </li><li>
+      <a href="https://freesound.org/people/suntemple/sounds/253177/" target="_blank" rel="noopener noreferrer">Retro &quot;Accomplished&quot; SFX</a>
+      <p class="source">Freesound · suntemple · CC0 1.0</p>
+      <p>런 내역 표시와 어울리는 레트로 성취음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-31" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">31</span>골드 획득</h3>
+        <p>동전 세 개가 빠르게 포개지면서 맑게 울립니다.</p>
+        <audio controls preload="none" src="wav/31-gold-received.wav" aria-label="골드 획득 제작 시안"></audio>
+        <p class="file"><a href="wav/31-gold-received.wav" download="31-gold-received.wav">WAV</a> · 0.50초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878613/" target="_blank" rel="noopener noreferrer">Coin Shower</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>여러 골드가 들어오는 코인 샤워 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/CogFireStudios/sounds/420995/" target="_blank" rel="noopener noreferrer">Coin.wav</a>
+      <p class="source">Freesound · CogFireStudios · CC0 1.0</p>
+      <p>짧고 명료한 동전 획득 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/ralph.whitehead/sounds/565699/" target="_blank" rel="noopener noreferrer">Coin Bag Pickup Drop.wav</a>
+      <p class="source">Freesound · ralph.whitehead · CC0 1.0</p>
+      <p>묵직한 동전 주머니를 받는 소리</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-32" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">32</span>카드 획득</h3>
+        <p>종이가 펴지는 소리와 부드러운 두 음을 결합했습니다.</p>
+        <audio controls preload="none" src="wav/32-card-received.wav" aria-label="카드 획득 제작 시안"></audio>
+        <p class="file"><a href="wav/32-card-received.wav" download="32-card-received.wav">WAV</a> · 0.62초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/qubodup/sounds/822565/" target="_blank" rel="noopener noreferrer">Picking Up A Small Item</a>
+      <p class="source">Freesound · qubodup · CC0 1.0</p>
+      <p>작은 아이템을 건지는 카드 획득 알림</p>
+    </li><li>
+      <a href="https://freesound.org/people/IENBA/sounds/656643/" target="_blank" rel="noopener noreferrer">Game Reward</a>
+      <p class="source">Freesound · IENBA · CC0 1.0</p>
+      <p>카드 보상 확정에 덧붙일 게임 보상음</p>
+    </li><li>
+      <a href="https://freesound.org/people/gordeszkakerek/sounds/234924/" target="_blank" rel="noopener noreferrer">Pick up or found it secret item</a>
+      <p class="source">Freesound · gordeszkakerek · CC0 1.0</p>
+      <p>희귀 카드 발견을 알리는 획득음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-33" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">33</span>매개체 획득</h3>
+        <p>깊은 공명 위로 세 음이 모이며 획득을 강조합니다.</p>
+        <audio controls preload="none" src="wav/33-conduit-received.wav" aria-label="매개체 획득 제작 시안"></audio>
+        <p class="file"><a href="wav/33-conduit-received.wav" download="33-conduit-received.wav">WAV</a> · 0.95초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878614/" target="_blank" rel="noopener noreferrer">Gem Sparkle</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>유물 획득의 반짝임을 강조하는 보석 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878617/" target="_blank" rel="noopener noreferrer">Rare Item Found</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>희귀 매개체 획득을 알려 주는 짧은 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/TommasoMotteran/sounds/859080/" target="_blank" rel="noopener noreferrer">Fantasy Achievement Unlock - Magical Stinger</a>
+      <p class="source">Freesound · TommasoMotteran · CC BY 4.0 (출처 표시)</p>
+      <p>매개체 등장에 어울리는 판타지 성취음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-34" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">34</span>골드 지불</h3>
+        <p>동전이 하나씩 아래로 떨어지고 받침에 닿습니다.</p>
+        <audio controls preload="none" src="wav/34-gold-spent.wav" aria-label="골드 지불 제작 시안"></audio>
+        <p class="file"><a href="wav/34-gold-spent.wav" download="34-gold-spent.wav">WAV</a> · 0.37초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878619/" target="_blank" rel="noopener noreferrer">Purchase Ka-Ching</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>구매 확정을 강조하는 계산대 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/The-Sacha-Rush/sounds/400115/" target="_blank" rel="noopener noreferrer">Natural Metal Coin Sound 1.wav</a>
+      <p class="source">Freesound · The-Sacha-Rush · CC0 1.0</p>
+      <p>단일 금속 동전이 거래대에 닿는 층</p>
+    </li><li>
+      <a href="https://freesound.org/people/Licorne_En_Fer/sounds/772975/" target="_blank" rel="noopener noreferrer">Pocket of coins emptied - Multiple takes</a>
+      <p class="source">Freesound · Licorne_En_Fer · CC0 1.0</p>
+      <p>복수 동전을 건네는 거래 마감 효과</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-35" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">35</span>카드 제거</h3>
+        <p>건조한 종이가 세 번 걸리며 짧게 찢어집니다.</p>
+        <audio controls preload="none" src="wav/35-card-removed.wav" aria-label="카드 제거 제작 시안"></audio>
+        <p class="file"><a href="wav/35-card-removed.wav" download="35-card-removed.wav">WAV</a> · 0.40초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/florianreichelt/sounds/447385/" target="_blank" rel="noopener noreferrer">tear paper</a>
+      <p class="source">Freesound · florianreichelt · CC0 1.0</p>
+      <p>여러 번 찢는 실제 종이 녹음에서 제거 순간을 선택</p>
+    </li><li>
+      <a href="https://freesound.org/people/sphion/sounds/158526/" target="_blank" rel="noopener noreferrer">Tearing paper</a>
+      <p class="source">Freesound · sphion · CC0 1.0</p>
+      <p>종이가 갈라지는 구간을 카드 제거에 사용</p>
+    </li><li>
+      <a href="https://freesound.org/people/keweldog/sounds/181772/" target="_blank" rel="noopener noreferrer">tearing paper.wav</a>
+      <p class="source">Freesound · keweldog · CC0 1.0</p>
+      <p>종이 제거 연출의 섬유 질감</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-36" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">36</span>카드 강화</h3>
+        <p>종이 넘김 뒤 금속성 맑은 울림이 두 단계 올라갑니다.</p>
+        <audio controls preload="none" src="wav/36-card-upgraded.wav" aria-label="카드 강화 제작 시안"></audio>
+        <p class="file"><a href="wav/36-card-upgraded.wav" download="36-card-upgraded.wav">WAV</a> · 0.90초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/qubodup/sounds/442943/" target="_blank" rel="noopener noreferrer">Level Up</a>
+      <p class="source">Freesound · qubodup · CC0 1.0</p>
+      <p>강화 완료를 알리는 레벨 상승음</p>
+    </li><li>
+      <a href="https://freesound.org/people/komit.wav/sounds/402295/" target="_blank" rel="noopener noreferrer">Power Up</a>
+      <p class="source">Freesound · komit.wav · CC0 1.0</p>
+      <p>강화 시 상승 에너지를 주는 짧은 파워업</p>
+    </li><li>
+      <a href="https://freesound.org/people/TommasoMotteran/sounds/854024/" target="_blank" rel="noopener noreferrer">Fantasy UI Stinger - Magical Level Up 02</a>
+      <p class="source">Freesound · TommasoMotteran · CC BY 4.0 (출처 표시)</p>
+      <p>판타지 톤의 카드 강화 완료 신호</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-8"><h2>8. 카드 이동 <small>7개</small></h2><article id="cue-37" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">37</span>카드 집기</h3>
+        <p>붙어 있던 카드 모서리가 들리며 가볍게 튕깁니다.</p>
+        <audio controls preload="none" src="wav/37-card-pick-up.wav" aria-label="카드 집기 제작 시안"></audio>
+        <p class="file"><a href="wav/37-card-pick-up.wav" download="37-card-pick-up.wav">WAV</a> · 0.17초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/SilverDubloons/sounds/817547/" target="_blank" rel="noopener noreferrer">PickupCard01</a>
+      <p class="source">Freesound · SilverDubloons · CC0 1.0</p>
+      <p>플라스틱 덱에서 한 장을 집는 0.31초 폴리</p>
+    </li><li>
+      <a href="https://freesound.org/people/SilverDubloons/sounds/817548/" target="_blank" rel="noopener noreferrer">PickupCard02</a>
+      <p class="source">Freesound · SilverDubloons · CC0 1.0</p>
+      <p>카드를 집는 별도 테이크, 0.23초</p>
+    </li><li>
+      <a href="https://freesound.org/people/SilverDubloons/sounds/817550/" target="_blank" rel="noopener noreferrer">PickupCard04</a>
+      <p class="source">Freesound · SilverDubloons · CC0 1.0</p>
+      <p>빠른 입력에 맞는 0.15초 카드 집기</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-38" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">38</span>카드 돌려놓기</h3>
+        <p>카드가 짧게 미끄러진 뒤 패 위에 부드럽게 얹힙니다.</p>
+        <audio controls preload="none" src="wav/38-card-return.wav" aria-label="카드 돌려놓기 제작 시안"></audio>
+        <p class="file"><a href="wav/38-card-return.wav" download="38-card-return.wav">WAV</a> · 0.23초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/filmfan87/sounds/108395/" target="_blank" rel="noopener noreferrer">card placed on table.wav</a>
+      <p class="source">Freesound · filmfan87 · CC0 1.0</p>
+      <p>테이블에 카드가 다시 닿는 짧은 폴리</p>
+    </li><li>
+      <a href="https://www.zapsplat.com/music/playing-card-place-down-on-table-1/" target="_blank" rel="noopener noreferrer">Playing card place down on table 1</a>
+      <p class="source">ZapSplat · ZapSplat Standard License (Basic은 출처 표시)</p>
+      <p>한 장을 테이블에 가볍게 내려놓는 소리</p>
+    </li><li>
+      <a href="https://www.zapsplat.com/music/single-trading-card-or-playing-card-flip-turn-over-on-table-2/" target="_blank" rel="noopener noreferrer">Single trading card or playing card flip, turn over on table 2</a>
+      <p class="source">ZapSplat · ZapSplat Standard License (Basic은 출처 표시)</p>
+      <p>제자리에서 카드를 뒤집어 내려놓는 질감</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-39" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">39</span>카드 뽑기</h3>
+        <p>카드가 덱에서 길게 빠지면서 가장자리가 스칩니다.</p>
+        <audio controls preload="none" src="wav/39-card-draw.wav" aria-label="카드 뽑기 제작 시안"></audio>
+        <p class="file"><a href="wav/39-card-draw.wav" download="39-card-draw.wav">WAV</a> · 0.25초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/SomeoneCool15/sounds/423769/" target="_blank" rel="noopener noreferrer">Playing cards being delt.mp3</a>
+      <p class="source">Freesound · SomeoneCool15 · CC0 1.0</p>
+      <p>여러 장을 연달아 뽑을 때 맞는 딜링 폴리</p>
+    </li><li>
+      <a href="https://freesound.org/people/Cultureshock007/sounds/719539/" target="_blank" rel="noopener noreferrer">Cards Loose shuffle with drawing and placing a single card</a>
+      <p class="source">Freesound · Cultureshock007 · CC0 1.0</p>
+      <p>한 장을 뽑는 구간을 쓸 수 있는 폴리</p>
+    </li><li>
+      <a href="https://www.zapsplat.com/music/board-game-playing-card-remove-slide-out-from-pile-of-cards-1/" target="_blank" rel="noopener noreferrer">Board game playing card remove, slide out from pile of cards 1</a>
+      <p class="source">ZapSplat · ZapSplat Standard License (Basic은 출처 표시)</p>
+      <p>카드 더미에서 한 장을 밀어 빼는 소리</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-40" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">40</span>카드 버리기</h3>
+        <p>날아간 카드가 버림 더미 위로 기울어진 채 떨어집니다.</p>
+        <audio controls preload="none" src="wav/40-card-discard.wav" aria-label="카드 버리기 제작 시안"></audio>
+        <p class="file"><a href="wav/40-card-discard.wav" download="40-card-discard.wav">WAV</a> · 0.25초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/themfish/sounds/45821/" target="_blank" rel="noopener noreferrer">slap-cards.wav</a>
+      <p class="source">Freesound · themfish · CC BY 4.0 (출처 표시)</p>
+      <p>카드를 내려쳐 버리는 약 1초 폴리</p>
+    </li><li>
+      <a href="https://freesound.org/people/khiser83/sounds/336353/" target="_blank" rel="noopener noreferrer">cards thrown.wav</a>
+      <p class="source">Freesound · khiser83 · CC0 1.0</p>
+      <p>카드를 실제로 던져 떨구는 폴리</p>
+    </li><li>
+      <a href="https://sfxmint.com/sounds/card-deal-slide-04" target="_blank" rel="noopener noreferrer">Hard Card Deal Slide (0.15 s)</a>
+      <p class="source">SFXMint · CC0 1.0 (합성 효과음)</p>
+      <p>버림 더미 도착 프레임에 붙일 강한 카드 접촉음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-41" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">41</span>덱 섞기</h3>
+        <p>두 카드 더미가 연달아 맞물린 뒤 가지런히 모입니다.</p>
+        <audio controls preload="none" src="wav/41-deck-shuffle.wav" aria-label="덱 섞기 제작 시안"></audio>
+        <p class="file"><a href="wav/41-deck-shuffle.wav" download="41-deck-shuffle.wav">WAV</a> · 0.63초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Kodack/sounds/256508/" target="_blank" rel="noopener noreferrer">Riffle Card Shuffle</a>
+      <p class="source">Freesound · Kodack · CC0 1.0</p>
+      <p>일반 카드 덱의 리플 셔플</p>
+    </li><li>
+      <a href="https://freesound.org/people/5ro4/sounds/611107/" target="_blank" rel="noopener noreferrer">cards riffle shuffle.wav</a>
+      <p class="source">Freesound · 5ro4 · CC0 1.0</p>
+      <p>리플 셔플의 긴 테이크</p>
+    </li><li>
+      <a href="https://freesound.org/people/Right_Kidney/sounds/823805/" target="_blank" rel="noopener noreferrer">Riffle shuffle with bridge</a>
+      <p class="source">Freesound · Right_Kidney · CC0 1.0</p>
+      <p>브리지 동작까지 담긴 별도 셔플 녹음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-42" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">42</span>카드 흡수</h3>
+        <p>종이 소리 뒤에 안쪽으로 빨려 들어가는 낮은 여운이 납니다.</p>
+        <audio controls preload="none" src="wav/42-card-absorb.wav" aria-label="카드 흡수 제작 시안"></audio>
+        <p class="file"><a href="wav/42-card-absorb.wav" download="42-card-absorb.wav">WAV</a> · 0.66초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/newagesoup/sounds/337878/" target="_blank" rel="noopener noreferrer">shift01.wav</a>
+      <p class="source">Freesound · newagesoup · CC BY 4.0 (출처 표시)</p>
+      <p>카드가 안쪽으로 끌려 들어가는 전환음</p>
+    </li><li>
+      <a href="https://freesound.org/people/ihitokage/sounds/413221/" target="_blank" rel="noopener noreferrer">Energy pass/swoosh</a>
+      <p class="source">Freesound · ihitokage · CC0 1.0</p>
+      <p>카드 흡수 방향을 살리는 에너지 스위시</p>
+    </li><li>
+      <a href="https://freesound.org/people/afleetingspeck/sounds/140700/" target="_blank" rel="noopener noreferrer">Packaging Paper Tube Air Suck.wav</a>
+      <p class="source">Freesound · afleetingspeck · CC0 1.0</p>
+      <p>공기가 안으로 당겨지는 종이 튜브의 질감</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-43" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">43</span>카드 소멸</h3>
+        <p>카드 가장자리가 가루처럼 흩어지고 가벼운 끝음이 사라집니다.</p>
+        <audio controls preload="none" src="wav/43-card-exhaust.wav" aria-label="카드 소멸 제작 시안"></audio>
+        <p class="file"><a href="wav/43-card-exhaust.wav" download="43-card-exhaust.wav">WAV</a> · 0.70초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/880778/" target="_blank" rel="noopener noreferrer">Magic Vanish Disappear</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>소멸하며 사라지는 작은 마법 효과</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-magical-sparkle-whoosh-298750/" target="_blank" rel="noopener noreferrer">Magical Sparkle Whoosh</a>
+      <p class="source">Pixabay · DJARTMUSIC · Pixabay Content License</p>
+      <p>입자가 흩어지는 반짝임과 스위시</p>
+    </li><li>
+      <a href="https://freesound.org/people/euanmj/sounds/442873/" target="_blank" rel="noopener noreferrer">PuffOfSmoke.wav</a>
+      <p class="source">Freesound · euanmj · CC0 1.0</p>
+      <p>연기처럼 빠지는 짧은 팝</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-9"><h2>9. 공격 연출 <small>12개</small></h2><article id="cue-44" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">44</span>속사 추가 음향</h3>
+        <p>세 번의 짧은 타격에 다소 거친 오락용 잔향을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/44-rapid-fire.wav" aria-label="속사 추가 음향 제작 시안"></audio>
+        <p class="file"><a href="wav/44-rapid-fire.wav" download="44-rapid-fire.wav">WAV</a> · 0.71초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/randbsoundbites/sounds/868438/" target="_blank" rel="noopener noreferrer">Spaceship laser burst 2</a>
+      <p class="source">Freesound · randbsoundbites · CC0 1.0</p>
+      <p>짧게 몰아치는 합성 우주선 블래스터</p>
+    </li><li>
+      <a href="https://freesound.org/people/peridactyloptrix/sounds/214990/" target="_blank" rel="noopener noreferrer">Laser blast x3</a>
+      <p class="source">Freesound · peridactyloptrix · CC0 1.0</p>
+      <p>세 번 이어지는 레이저 발사음</p>
+    </li><li>
+      <a href="https://freesound.org/people/clif_creates/sounds/747186/" target="_blank" rel="noopener noreferrer">Arcade Gun 2</a>
+      <p class="source">Freesound · clif_creates · CC0 1.0</p>
+      <p>레트로 연사 녹음에서 짧은 구간을 선택</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-45" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">45</span>저격 추가 음향</h3>
+        <p>한 번의 날카로운 충격 뒤에 낮고 긴 반향이 이어집니다.</p>
+        <audio controls preload="none" src="wav/45-sniper-accent.wav" aria-label="저격 추가 음향 제작 시안"></audio>
+        <p class="file"><a href="wav/45-sniper-accent.wav" download="45-sniper-accent.wav">WAV</a> · 0.91초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Kinoton/sounds/351429/" target="_blank" rel="noopener noreferrer">Gun, Laser, Single Shot, Sci Fi</a>
+      <p class="source">Freesound · Kinoton · CC0 1.0</p>
+      <p>기존 발사음에 붙이기 좋은 단발 레이저 강조음</p>
+    </li><li>
+      <a href="https://freesound.org/people/newlocknew/sounds/514062/" target="_blank" rel="noopener noreferrer">blaster shot 9_1(Sytrus,rsmpl,multiprcsng)single.wav</a>
+      <p class="source">Freesound · newlocknew · CC BY 4.0 (출처 표시)</p>
+      <p>합성 블래스터 단발의 날카로운 시작점</p>
+    </li><li>
+      <a href="https://freesound.org/people/dimapain/sounds/867558/" target="_blank" rel="noopener noreferrer">sci-fi weapon shot laser gun blaster futuristic realistic synthesized shooter game-audio combat asset</a>
+      <p class="source">Freesound · dimapain · CC0 1.0</p>
+      <p>단발 타이밍에 얹는 미래형 발사 악센트</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-46" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">46</span>철갑탄 추가 음향</h3>
+        <p>금속 타격이 꺾여 내려가고 작은 파편이 튑니다.</p>
+        <audio controls preload="none" src="wav/46-armor-piercing-accent.wav" aria-label="철갑탄 추가 음향 제작 시안"></audio>
+        <p class="file"><a href="wav/46-armor-piercing-accent.wav" download="46-armor-piercing-accent.wav">WAV</a> · 0.50초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/dheming/sounds/177781/" target="_blank" rel="noopener noreferrer">Metal_Hit_01.wav</a>
+      <p class="source">Freesound · dheming · CC BY 4.0 (출처 표시)</p>
+      <p>금속판에 부딪히는 날카로운 금속 악센트</p>
+    </li><li>
+      <a href="https://freesound.org/people/magnuswaker/sounds/530075/" target="_blank" rel="noopener noreferrer">Metal Scrape</a>
+      <p class="source">Freesound · magnuswaker · CC0 1.0</p>
+      <p>관통 직후 스치는 금속 질감</p>
+    </li><li>
+      <a href="https://freesound.org/people/freemaster2/sounds/402384/" target="_blank" rel="noopener noreferrer">Metal clang</a>
+      <p class="source">Freesound · freemaster2 · CC0 1.0</p>
+      <p>갑옷 착탄 프레임의 짧은 금속 울림</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-47" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">47</span>중화기 착탄</h3>
+        <p>둔중한 착탄에 튀는 흙과 짧은 저음 여운을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/47-heavy-impact.wav" aria-label="중화기 착탄 제작 시안"></audio>
+        <p class="file"><a href="wav/47-heavy-impact.wav" download="47-heavy-impact.wav">WAV</a> · 1.16초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/mikiko850/sounds/848736/" target="_blank" rel="noopener noreferrer">Powerful Magic Fireball Impact</a>
+      <p class="source">Freesound · mikiko850 · CC BY 4.0 (출처 표시)</p>
+      <p>무거운 판타지 발사체가 터지는 충격</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/879282/" target="_blank" rel="noopener noreferrer">Synthesized Explosion</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>스타일화한 저역 폭발 바탕</p>
+    </li><li>
+      <a href="https://freesound.org/people/qubodup/sounds/741173/" target="_blank" rel="noopener noreferrer">Big Explosion</a>
+      <p class="source">Freesound · qubodup · CC0 1.0</p>
+      <p>중화기 착탄 후 퍼지는 큰 폭발의 잔향</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-48" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">48</span>근접 휘두르기</h3>
+        <p>공기를 크게 가르며 지나가는 낮은 휘두름입니다.</p>
+        <audio controls preload="none" src="wav/48-melee-swing.wav" aria-label="근접 휘두르기 제작 시안"></audio>
+        <p class="file"><a href="wav/48-melee-swing.wav" download="48-melee-swing.wav">WAV</a> · 0.37초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Danjocross/sounds/507466/" target="_blank" rel="noopener noreferrer">Clean fast Swoosh.aiff</a>
+      <p class="source">Freesound · Danjocross · CC0 1.0</p>
+      <p>빠르게 공기를 가르는 근접 휘두름</p>
+    </li><li>
+      <a href="https://freesound.org/people/Squirrel_404/sounds/737748/" target="_blank" rel="noopener noreferrer">Large sword swing</a>
+      <p class="source">Freesound · Squirrel_404 · CC BY 4.0 (출처 표시)</p>
+      <p>크고 무거운 칼의 휘두름</p>
+    </li><li>
+      <a href="https://freesound.org/people/velcronator/sounds/733890/" target="_blank" rel="noopener noreferrer">Whoosh 03</a>
+      <p class="source">Freesound · velcronator · CC0 1.0</p>
+      <p>짧은 근접 스윙에 맞출 공기층</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-49" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">49</span>재질별 타격 · 바늘</h3>
+        <p>가는 금속 팅 소리에 작게 찌르는 타격을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/49-needle-hit.wav" aria-label="재질별 타격 · 바늘 제작 시안"></audio>
+        <p class="file"><a href="wav/49-needle-hit.wav" download="49-needle-hit.wav">WAV</a> · 0.20초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/enginesoundman/sounds/578634/" target="_blank" rel="noopener noreferrer">Pin Drops (Metal) 24bit 192Khz.wav</a>
+      <p class="source">Freesound · enginesoundman · CC BY 4.0 (출처 표시)</p>
+      <p>실제 핀이 금속에 닿을 때의 미세 고역</p>
+    </li><li>
+      <a href="https://freesound.org/people/BenjaminNelan/sounds/410363/" target="_blank" rel="noopener noreferrer">Metal Tap</a>
+      <p class="source">Freesound · BenjaminNelan · CC0 1.0</p>
+      <p>바늘 타격에 붙일 단단한 금속 탭</p>
+    </li><li>
+      <a href="https://freesound.org/people/GammaGool/sounds/855309/" target="_blank" rel="noopener noreferrer">Metal Taps</a>
+      <p class="source">Freesound · GammaGool · CC0 1.0</p>
+      <p>짧은 금속 탭 중 원하는 세기를 고를 수 있는 녹음</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-50" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">50</span>재질별 타격 · 액체</h3>
+        <p>젖은 덩어리가 터지듯 퍼지고 작은 물방울이 흩어집니다.</p>
+        <audio controls preload="none" src="wav/50-liquid-hit.wav" aria-label="재질별 타격 · 액체 제작 시안"></audio>
+        <p class="file"><a href="wav/50-liquid-hit.wav" download="50-liquid-hit.wav">WAV</a> · 0.45초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Ryanz-Official/sounds/646568/" target="_blank" rel="noopener noreferrer">WaterSplash</a>
+      <p class="source">Freesound · Ryanz-Official · CC0 1.0</p>
+      <p>타격 순간 튀는 물의 질감</p>
+    </li><li>
+      <a href="https://freesound.org/people/codebolt7/sounds/719970/" target="_blank" rel="noopener noreferrer">One-Shot Water Splashes</a>
+      <p class="source">Freesound · codebolt7 · CC0 1.0</p>
+      <p>액체 타격에 쓸 수 있는 여러 번의 단발 물 튐</p>
+    </li><li>
+      <a href="https://freesound.org/people/nilbul/sounds/404829/" target="_blank" rel="noopener noreferrer">Water splash</a>
+      <p class="source">Freesound · nilbul · CC0 1.0</p>
+      <p>실제 물 튐을 더하는 보조 층</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-51" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">51</span>재질별 타격 · 도끼</h3>
+        <p>날이 붙는 마찰음과 둔탁한 나무 충격을 겹쳤습니다.</p>
+        <audio controls preload="none" src="wav/51-axe-hit.wav" aria-label="재질별 타격 · 도끼 제작 시안"></audio>
+        <p class="file"><a href="wav/51-axe-hit.wav" download="51-axe-hit.wav">WAV</a> · 0.46초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/xkeril/sounds/753925/" target="_blank" rel="noopener noreferrer">Axe chopping wood</a>
+      <p class="source">Freesound · xkeril · CC0 1.0</p>
+      <p>도끼가 나무에 박히는 충격</p>
+    </li><li>
+      <a href="https://freesound.org/people/ldezem/sounds/386224/" target="_blank" rel="noopener noreferrer">Wood - Chopping 1 snappy</a>
+      <p class="source">Freesound · ldezem · CC0 1.0</p>
+      <p>날이 박히는 순간에 붙일 또렷한 목재 타격</p>
+    </li><li>
+      <a href="https://freesound.org/people/Hano_van_Dalen/sounds/767326/" target="_blank" rel="noopener noreferrer">WOODImpt_Large Axe Chopping Small Log_HvD_OwSFX</a>
+      <p class="source">Freesound · Hano_van_Dalen · CC0 1.0</p>
+      <p>큰 도끼의 묵직한 착탄 질감</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-52" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">52</span>재질별 사망 · 종이·천</h3>
+        <p>접힌 섬유가 힘을 잃고 풀리다가 바닥에 가볍게 내려앉습니다.</p>
+        <audio controls preload="none" src="wav/52-paper-cloth-death.wav" aria-label="재질별 사망 · 종이·천 제작 시안"></audio>
+        <p class="file"><a href="wav/52-paper-cloth-death.wav" download="52-paper-cloth-death.wav">WAV</a> · 0.69초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/stephendemaria/sounds/155673/" target="_blank" rel="noopener noreferrer">paper_crumble_rip.wav</a>
+      <p class="source">Freesound · stephendemaria · CC BY 3.0 (출처 표시)</p>
+      <p>종이가 구겨지고 찢기는 붕괴 질감</p>
+    </li><li>
+      <a href="https://freesound.org/people/Rudmer_Rotteveel/sounds/591195/" target="_blank" rel="noopener noreferrer">Cloth Rip Fast</a>
+      <p class="source">Freesound · Rudmer_Rotteveel · CC0 1.0</p>
+      <p>천이 빠르게 갈라지는 짧은 사망 효과</p>
+    </li><li>
+      <a href="https://freesound.org/people/ValentinPetiteau/sounds/627626/" target="_blank" rel="noopener noreferrer">Clothes - fabric - tear - rip - bedsheet - close.wav</a>
+      <p class="source">Freesound · ValentinPetiteau · CC0 1.0</p>
+      <p>천의 가까운 찢김을 겹칠 수 있는 폴리</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-53" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">53</span>재질별 사망 · 금속·돌</h3>
+        <p>금속이 헐거워지고 돌 조각이 두 차례 떨어집니다.</p>
+        <audio controls preload="none" src="wav/53-metal-stone-death.wav" aria-label="재질별 사망 · 금속·돌 제작 시안"></audio>
+        <p class="file"><a href="wav/53-metal-stone-death.wav" download="53-metal-stone-death.wav">WAV</a> · 0.88초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/xkeril/sounds/703248/" target="_blank" rel="noopener noreferrer">Fall debris (crash)</a>
+      <p class="source">Freesound · xkeril · CC0 1.0</p>
+      <p>쓰러진 뒤 잔해가 흩어지는 붕괴음</p>
+    </li><li>
+      <a href="https://freesound.org/people/bolkmar/sounds/539178/" target="_blank" rel="noopener noreferrer">FX - Rock / stone falling debris</a>
+      <p class="source">Freesound · bolkmar · CC BY 4.0 (출처 표시)</p>
+      <p>돌 파편이 떨어지는 마무리 층</p>
+    </li><li>
+      <a href="https://freesound.org/people/SamsterBirdies/sounds/587442/" target="_blank" rel="noopener noreferrer">Dropping sheet metal</a>
+      <p class="source">Freesound · SamsterBirdies · CC0 1.0</p>
+      <p>금속판이 바닥에 떨어지는 충격과 떨림</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-54" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">54</span>잠긴 문지기 닫힌 상태 사망</h3>
+        <p>빗장이 꺾이고 닫힌 석문 전체가 무너집니다.</p>
+        <audio controls preload="none" src="wav/54-gatekeeper-closed-death.wav" aria-label="잠긴 문지기 닫힌 상태 사망 제작 시안"></audio>
+        <p class="file"><a href="wav/54-gatekeeper-closed-death.wav" download="54-gatekeeper-closed-death.wav">WAV</a> · 1.64초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/craigsmith/sounds/483191/" target="_blank" rel="noopener noreferrer">R09-01-Metal Door Slam.wav</a>
+      <p class="source">Freesound · craigsmith · CC0 1.0</p>
+      <p>닫힌 문짝이 세게 부딪히는 금속 마감</p>
+    </li><li>
+      <a href="https://freesound.org/people/kyles/sounds/406197/" target="_blank" rel="noopener noreferrer">door metal big heavy close kinda slam thud echo offmic.wav</a>
+      <p class="source">Freesound · kyles · CC0 1.0</p>
+      <p>무거운 문짝에 어울리는 둔탁한 울림</p>
+    </li><li>
+      <a href="https://freesound.org/people/qubodup/sounds/218888/" target="_blank" rel="noopener noreferrer">Door Smash 3</a>
+      <p class="source">Freesound · qubodup · CC0 1.0</p>
+      <p>무거운 문이 닫히는 소리로 최종 충격을 강조</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-55" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">55</span>잠긴 문지기 열린 상태 사망</h3>
+        <p>안으로 빨리던 바람이 끊기고 양옆으로 돌 조각이 떨어집니다.</p>
+        <audio controls preload="none" src="wav/55-gatekeeper-open-death.wav" aria-label="잠긴 문지기 열린 상태 사망 제작 시안"></audio>
+        <p class="file"><a href="wav/55-gatekeeper-open-death.wav" download="55-gatekeeper-open-death.wav">WAV</a> · 1.68초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/880777/" target="_blank" rel="noopener noreferrer">Magic Vortex Swirl</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>열린 문 안에서 돌던 마력 소용돌이 질감</p>
+    </li><li>
+      <a href="https://freesound.org/people/zenosounds/sounds/877697/" target="_blank" rel="noopener noreferrer">Echo Collapse</a>
+      <p class="source">Freesound · zenosounds · CC BY 4.0 (출처 표시)</p>
+      <p>열린 상태에서 잔향이 수축하는 최종 붕괴음</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/film-special-effects-whoosh-vortex-243128/" target="_blank" rel="noopener noreferrer">Whoosh Vortex</a>
+      <p class="source">Pixabay · SoundReality · Pixabay Content License</p>
+      <p>흡입이 멈추기 직전에 겹치는 소용돌이 전환음</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-10"><h2>10. 맵·UI 연출 <small>11개</small></h2><article id="cue-56" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">56</span>경로 진행</h3>
+        <p>낮은 나무 클릭과 길이 열리는 듯한 열린 두 음입니다.</p>
+        <audio controls preload="none" src="wav/56-route-progress.wav" aria-label="경로 진행 제작 시안"></audio>
+        <p class="file"><a href="wav/56-route-progress.wav" download="56-route-progress.wav">WAV</a> · 0.79초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/petebuchwald/sounds/273354/" target="_blank" rel="noopener noreferrer">Footsteps in Gravel</a>
+      <p class="source">Freesound · petebuchwald · CC0 1.0</p>
+      <p>야외 자갈길 연속 발소리로, 경로를 따라 몇 걸음 이동하는 연출에 적합합니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Anthousai/sounds/398778/" target="_blank" rel="noopener noreferrer">footsteps - gravel 01.wav</a>
+      <p class="source">Freesound · Anthousai · CC0 1.0</p>
+      <p>발 가까이 녹음한 자갈 소리로, 한두 걸음을 잘라 써도 질감이 남습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/GiocoSound/sounds/401345/" target="_blank" rel="noopener noreferrer">SFX_Steps_Gravel_Walk.wav</a>
+      <p class="source">Freesound · GiocoSound · CC0 1.0</p>
+      <p>스튜디오에서 짧게 녹음한 자갈 발소리로, 노드 사이 이동에 쓰기 좋습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-57" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">57</span>미지 공개</h3>
+        <p>차갑고 가벼운 바람이 걷힌 뒤 짧은 종소리가 드러납니다.</p>
+        <audio controls preload="none" src="wav/57-unknown-reveal.wav" aria-label="미지 공개 제작 시안"></audio>
+        <p class="file"><a href="wav/57-unknown-reveal.wav" download="57-unknown-reveal.wav">WAV</a> · 0.90초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/JW_Audio/sounds/831795/" target="_blank" rel="noopener noreferrer">MAGMisc_Reverse, Mid-Tone, Dark, Sweeping, Slow_12_JW Audio</a>
+      <p class="source">Freesound · JW_Audio · CC0 1.0</p>
+      <p>낮게 역재생되는 마법 스윕으로, 미지 노드가 서서히 드러날 때 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Nate_tha_Late/sounds/831696/" target="_blank" rel="noopener noreferrer">Rev dark mag voc</a>
+      <p class="source">Freesound · Nate_tha_Late · CC0 1.0</p>
+      <p>음정과 메아리를 겹친 역재생 목소리로, 불길한 미지 사건 공개에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/mikiko850/sounds/848208/" target="_blank" rel="noopener noreferrer">Magical Airy Transition-Riser</a>
+      <p class="source">Freesound · mikiko850 · CC BY 4.0 (출처 표기)</p>
+      <p>공기가 차오르는 마법 스윕으로, 안개 뒤 내용이 드러나는 순간을 강조합니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-58" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">58</span>매개체 발견</h3>
+        <p>조용한 공명에서 높은 한 음이 나타나며 발견을 표시합니다.</p>
+        <audio controls preload="none" src="wav/58-conduit-discovered.wav" aria-label="매개체 발견 제작 시안"></audio>
+        <p class="file"><a href="wav/58-conduit-discovered.wav" download="58-conduit-discovered.wav">WAV</a> · 0.86초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878617/" target="_blank" rel="noopener noreferrer">Rare Item Found</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>패드 화음과 유리 종이 겹쳐 희귀 매개체에 발견감을 줍니다.</p>
+    </li><li>
+      <a href="https://sfxmint.com/sounds/gem-collect-03" target="_blank" rel="noopener noreferrer">Sparkling Gem Collect 03</a>
+      <p class="source">SFXMint · CC0 1.0</p>
+      <p>0.65초짜리 밝은 보석 차임으로, 짧게 매개체 발견을 알리기 좋습니다.</p>
+    </li><li>
+      <a href="https://sfxmint.com/sounds/magic-sparkle-15" target="_blank" rel="noopener noreferrer">Treasure Magic Reveal 15</a>
+      <p class="source">SFXMint · CC0 1.0</p>
+      <p>반짝임이 부풀다 차임으로 끝나므로, 매개체가 화면에 떠오르는 연출에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-59" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">59</span>안개 전환</h3>
+        <p>공기층이 들어왔다가 점차 얇아지는 부드러운 바람입니다.</p>
+        <audio controls preload="none" src="wav/59-fog-transition.wav" aria-label="안개 전환 제작 시안"></audio>
+        <p class="file"><a href="wav/59-fog-transition.wav" download="59-fog-transition.wav">WAV</a> · 1.08초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/NIKOKnecht/sounds/569109/" target="_blank" rel="noopener noreferrer">Short Wind/Air Woosh | A gust of wind</a>
+      <p class="source">Freesound · NIKOKnecht · CC0 1.0</p>
+      <p>짧은 돌풍을 스윕처럼 쓸 수 있어 안개가 화면을 가로지를 때 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/florianreichelt/sounds/459977/" target="_blank" rel="noopener noreferrer">Soft Wind</a>
+      <p class="source">Freesound · florianreichelt · CC0 1.0</p>
+      <p>부드러운 바람 질감으로, 안개가 천천히 끼거나 걷힐 때 배경으로 쓰기 좋습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/junggle/sounds/73263/" target="_blank" rel="noopener noreferrer">whoosh.soft.wav</a>
+      <p class="source">Freesound · junggle · CC BY 4.0 (출처 표기)</p>
+      <p>얇고 부드러운 공기 통과음으로, 짧은 안개 전환에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-60" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">60</span>선택 표시</h3>
+        <p>부드러운 나무 탭에 아주 짧은 높은 음을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/60-selection.wav" aria-label="선택 표시 제작 시안"></audio>
+        <p class="file"><a href="wav/60-selection.wav" download="60-selection.wav">WAV</a> · 0.20초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Krokulator/sounds/653382/" target="_blank" rel="noopener noreferrer">select.wav</a>
+      <p class="source">Freesound · Krokulator · CC0 1.0</p>
+      <p>짧은 전자 선택음으로, 항목의 선택 표시가 바뀌는 순간에 맞습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/unfa/sounds/584187/" target="_blank" rel="noopener noreferrer">UI Select</a>
+      <p class="source">Freesound · unfa · CC0 1.0</p>
+      <p>UI 항목 선택을 위해 만든 음으로, 선택값 표시 순간에 맞습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/CS279/sounds/198449/" target="_blank" rel="noopener noreferrer">Menu Scroll/ Selection Sound</a>
+      <p class="source">Freesound · CS279 · CC0 1.0</p>
+      <p>메뉴 탐색용 선택음으로, 항목 사이를 이동할 때 반복 재생하기 좋습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-61" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">61</span>일반 확정</h3>
+        <p>중간 높이의 두 음과 단단한 첫 탭으로 확정을 표시합니다.</p>
+        <audio controls preload="none" src="wav/61-confirm.wav" aria-label="일반 확정 제작 시안"></audio>
+        <p class="file"><a href="wav/61-confirm.wav" download="61-confirm.wav">WAV</a> · 0.30초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Nomagician/sounds/833631/" target="_blank" rel="noopener noreferrer">UI Accept / Continue / Next /click sound</a>
+      <p class="source">Freesound · Nomagician · CC0 1.0</p>
+      <p>계속 또는 다음 버튼을 위한 클릭으로, 일반 확정에 바로 대응합니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/lowve/sounds/772277/" target="_blank" rel="noopener noreferrer">UI Notification - Success</a>
+      <p class="source">Freesound · lowve · CC0 1.0</p>
+      <p>성공 알림용 합성음으로, 확정이 적용됐음을 조금 더 또렷하게 알립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/InspectorJ/sounds/403019/" target="_blank" rel="noopener noreferrer">UI Confirmation Alert, C4.wav</a>
+      <p class="source">Freesound · InspectorJ · CC BY 4.0 (출처 표기)</p>
+      <p>C4 음높이의 확인음으로, 단순 클릭보다 음정이 있는 확정음을 만들 수 있습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-62" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">62</span>창 열기</h3>
+        <p>짧게 올라가는 바람으로 패널이 열리는 동작을 표현했습니다.</p>
+        <audio controls preload="none" src="wav/62-panel-open.wav" aria-label="창 열기 제작 시안"></audio>
+        <p class="file"><a href="wav/62-panel-open.wav" download="62-panel-open.wav">WAV</a> · 0.26초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878250/" target="_blank" rel="noopener noreferrer">UI Panel Slide In</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>패널 진입을 표현한 움직임 소리로, 슬라이드형 창 열기에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878253/" target="_blank" rel="noopener noreferrer">UI Pop-up Open</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>위로 올라가는 짧은 팝으로, 대화창이 튀어나오는 순간에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878249/" target="_blank" rel="noopener noreferrer">UI Modal Open Chime</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>유리 질감의 두 음으로, 모달이나 안내 창이 열릴 때 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-63" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">63</span>창 닫기</h3>
+        <p>작게 내려가는 마찰음 끝에 부드러운 클릭이 납니다.</p>
+        <audio controls preload="none" src="wav/63-panel-close.wav" aria-label="창 닫기 제작 시안"></audio>
+        <p class="file"><a href="wav/63-panel-close.wav" download="63-panel-close.wav">WAV</a> · 0.23초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878252/" target="_blank" rel="noopener noreferrer">UI Pop-up Close</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>내려가는 짧은 팝으로, 팝업 닫힘을 알립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/SamsterBirdies/sounds/587834/" target="_blank" rel="noopener noreferrer">UI Close menu</a>
+      <p class="source">Freesound · SamsterBirdies · CC0 1.0</p>
+      <p>메뉴를 닫거나 빠져나갈 때 쓰도록 만든 하강형 UI 음입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878251/" target="_blank" rel="noopener noreferrer">UI Panel Slide Out</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>패널이 화면 밖으로 미끄러지는 연출에 쓰기 좋습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-64" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">64</span>뒤로</h3>
+        <p>한 단계 뒤로 가는 느낌을 주는 낮은 두 음입니다.</p>
+        <audio controls preload="none" src="wav/64-back.wav" aria-label="뒤로 제작 시안"></audio>
+        <p class="file"><a href="wav/64-back.wav" download="64-back.wav">WAV</a> · 0.26초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Nomagician/sounds/833628/" target="_blank" rel="noopener noreferrer">UI Button Sound (Cancel / Back / Exit)</a>
+      <p class="source">Freesound · Nomagician · CC0 1.0</p>
+      <p>취소와 뒤로 버튼을 위해 만든 짧은 합성 클릭입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/plasterbrain/sounds/423168/" target="_blank" rel="noopener noreferrer">Cartoon UI Back/Cancel</a>
+      <p class="source">Freesound · plasterbrain · CC0 1.0</p>
+      <p>메뉴를 빠져나가는 동작을 경쾌하게 표현한 만화풍 UI 음입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/unfa/sounds/565133/" target="_blank" rel="noopener noreferrer">UI_Cancel</a>
+      <p class="source">Freesound · unfa · CC0 1.0</p>
+      <p>약 0.57초 길이의 UI 취소음으로, 이전 화면으로 돌아갈 때 쓰기 좋습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-65" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">65</span>기타 UI 클릭</h3>
+        <p>가벼운 나무 탭에 짧은 접촉음을 붙였습니다.</p>
+        <audio controls preload="none" src="wav/65-ui-click.wav" aria-label="기타 UI 클릭 제작 시안"></audio>
+        <p class="file"><a href="wav/65-ui-click.wav" download="65-ui-click.wav">WAV</a> · 0.08초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/benzix2/sounds/467951/" target="_blank" rel="noopener noreferrer">UI Button Click</a>
+      <p class="source">Freesound · benzix2 · CC0 1.0</p>
+      <p>버튼 입력에 붙일 수 있는 짧은 피드백 클릭입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/BaggoNotes/sounds/721502/" target="_blank" rel="noopener noreferrer">Button_Click1</a>
+      <p class="source">Freesound · BaggoNotes · CC0 1.0</p>
+      <p>게임 UI 버튼 상호작용에 실제 사용한 클릭음입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Jummit/sounds/528561/" target="_blank" rel="noopener noreferrer">Soft UI Button Click</a>
+      <p class="source">Freesound · Jummit · CC0 1.0</p>
+      <p>부드러운 UI 버튼 클릭으로, 작은 보조 버튼에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-66" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">66</span>기타 UI 호버</h3>
+        <p>반복해서 들어도 튀지 않는 부드러운 종이 마찰음입니다.</p>
+        <audio controls preload="none" src="wav/66-ui-hover.wav" aria-label="기타 UI 호버 제작 시안"></audio>
+        <p class="file"><a href="wav/66-ui-hover.wav" download="66-ui-hover.wav">WAV</a> · 0.10초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878246/" target="_blank" rel="noopener noreferrer">UI Hover Digital Blip</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>짧고 부드러운 전자음에 작은 메아리가 있어 호버를 가볍게 알립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/steaq/sounds/757328/" target="_blank" rel="noopener noreferrer">UI hover item</a>
+      <p class="source">Freesound · steaq · CC0 1.0</p>
+      <p>종이같이 조용한 마찰음으로, 작게 반응하는 버튼 호버에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Qvantor/sounds/878248/" target="_blank" rel="noopener noreferrer">UI Hover Micro Swish</a>
+      <p class="source">Freesound · Qvantor · CC0 1.0</p>
+      <p>매우 짧은 공기 움직임 소리로, 커서를 빠르게 옮길 때 부담이 적습니다.</p>
+    </li></ol>
+      </div>
+    </article></section>
+<section class="group" id="priority-11"><h2>11. 적별 세부 연출·상태 면역 <small>13개</small></h2><article id="cue-67" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">67</span>잠긴 문지기 등장</h3>
+        <p>멀리서 올라오는 석문 떨림과 존재를 알리는 깊은 충격입니다.</p>
+        <audio controls preload="none" src="wav/67-gatekeeper-entrance.wav" aria-label="잠긴 문지기 등장 제작 시안"></audio>
+        <p class="file"><a href="wav/67-gatekeeper-entrance.wav" download="67-gatekeeper-entrance.wav">WAV</a> · 1.66초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/PostProdDog/sounds/578491/" target="_blank" rel="noopener noreferrer">Heavy stone door opens 2</a>
+      <p class="source">Freesound · PostProdDog · CC0 1.0</p>
+      <p>무거운 석판이 느리게 밀리는 소리로, 문지기의 묵직한 등장에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/harrisonlace/sounds/833925/" target="_blank" rel="noopener noreferrer">DOORSton_Stone Door Opening, Secret Passage Entry</a>
+      <p class="source">Freesound · harrisonlace · CC0 1.0</p>
+      <p>숨겨진 통로의 석문을 대상으로 만든 소리로, 고대 장치가 작동하는 인상을 줍니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/NahuelMartinez/sounds/844329/" target="_blank" rel="noopener noreferrer">Stone Slab Door Grinding - Heavy Rock Scrape (Mono)</a>
+      <p class="source">Freesound · NahuelMartinez · CC0 1.0</p>
+      <p>무거운 석판이 갈리는 모노 소리로, 문지기가 시야에 들어서는 첫 움직임에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-68" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">68</span>종이·천 바스락거림</h3>
+        <p>섬유가 연달아 접히는 짧은 마찰을 세 번 배치했습니다.</p>
+        <audio controls preload="none" src="wav/68-paper-cloth-rustle.wav" aria-label="종이·천 바스락거림 제작 시안"></audio>
+        <p class="file"><a href="wav/68-paper-cloth-rustle.wav" download="68-paper-cloth-rustle.wav">WAV</a> · 0.37초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/CHallSmith/sounds/870604/" target="_blank" rel="noopener noreferrer">Wild Cloth Movement for Foley</a>
+      <p class="source">Freesound · CHallSmith · CC0 1.0</p>
+      <p>천을 들썩이고 움켜쥐는 소리로, 허수아비나 천 유령 동작에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/khenshom/sounds/481075/" target="_blank" rel="noopener noreferrer">Foley - Cotton clothes rustling - Fabric movement sound.wav</a>
+      <p class="source">Freesound · khenshom · CC0 1.0</p>
+      <p>면직물 움직임 폴리로, 천 유령의 가벼운 이동에 쓰기 좋습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/SoundsLikeFoley/sounds/472642/" target="_blank" rel="noopener noreferrer">Paper Airborne Rustling</a>
+      <p class="source">Freesound · SoundsLikeFoley · CC0 1.0</p>
+      <p>공중에서 종이가 바스락거리는 소리로, 종이 병사나 가벼운 재질의 움직임에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-69" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">69</span>날갯짓</h3>
+        <p>얇은 날개가 공기를 두 차례 빠르게 밀어냅니다.</p>
+        <audio controls preload="none" src="wav/69-wing-flap.wav" aria-label="날갯짓 제작 시안"></audio>
+        <p class="file"><a href="wav/69-wing-flap.wav" download="69-wing-flap.wav">WAV</a> · 0.37초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/craigsmith/sounds/479605/" target="_blank" rel="noopener noreferrer">R21-40b-Bird Wings Flapping.wav</a>
+      <p class="source">Freesound · craigsmith · CC0 1.0</p>
+      <p>여러 짧은 날갯짓이 들어 있어, 비상과 착지에 맞는 구간을 골라 쓸 수 있습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/IENBA/sounds/832945/" target="_blank" rel="noopener noreferrer">Bird Wings</a>
+      <p class="source">Freesound · IENBA · CC0 1.0</p>
+      <p>작은 새의 빠르고 짧은 움직임을 재현한 폴리입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Elfman-Rox/sounds/238555/" target="_blank" rel="noopener noreferrer">Bird flapping wings</a>
+      <p class="source">Freesound · Elfman-Rox · CC0 1.0</p>
+      <p>장갑으로 만든 날갯짓 폴리로, 전투에서 반복할 동작음에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-70" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">70</span>까마귀 울음</h3>
+        <p>거칠고 코맹맹이 같은 두 번의 판타지 까마귀 울음입니다.</p>
+        <audio controls preload="none" src="wav/70-crow-call.wav" aria-label="까마귀 울음 제작 시안"></audio>
+        <p class="file"><a href="wav/70-crow-call.wav" download="70-crow-call.wav">WAV</a> · 0.73초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/InspectorJ/sounds/418262/" target="_blank" rel="noopener noreferrer">Crow Call, Single, A.wav</a>
+      <p class="source">Freesound · InspectorJ · CC BY 4.0 (출처 표기)</p>
+      <p>까마귀 단발 울음으로, 주의를 끌어야 하는 순간에 붙이기 좋습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/fudgealtoid/sounds/716962/" target="_blank" rel="noopener noreferrer">Raven Croak or Crow Caw</a>
+      <p class="source">Freesound · fudgealtoid · CC0 1.0</p>
+      <p>낮고 거친 까마귀 계열 울음으로, 위협하는 인상을 줍니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Jofae/sounds/361470/" target="_blank" rel="noopener noreferrer">Crow Caw</a>
+      <p class="source">Freesound · Jofae · CC0 1.0</p>
+      <p>나무에서 날아오르는 까마귀의 짧은 한 번 울음입니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-71" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">71</span>움직이는 빗자루 긁힘</h3>
+        <p>빗자루 솔이 거친 바닥을 훑고 작은 알갱이가 흩어집니다.</p>
+        <audio controls preload="none" src="wav/71-broom-scratch.wav" aria-label="움직이는 빗자루 긁힘 제작 시안"></audio>
+        <p class="file"><a href="wav/71-broom-scratch.wav" download="71-broom-scratch.wav">WAV</a> · 0.65초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Vrymaa/sounds/734668/" target="_blank" rel="noopener noreferrer">Broom - Sweep, outdoor</a>
+      <p class="source">Freesound · Vrymaa · CC0 1.0</p>
+      <p>단단한 짚 빗자루를 콘크리트에 긁는 소리가 가까이 녹음됐습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/F.M.Audio/sounds/552052/" target="_blank" rel="noopener noreferrer">Sweeping Old Broom Against Concrete Floor 1.wav</a>
+      <p class="source">Freesound · F.M.Audio · CC BY 4.0 (출처 표기)</p>
+      <p>낡은 빗자루를 콘크리트 바닥에 문질러 거친 긁힘을 냅니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/misperpodcast/sounds/733572/" target="_blank" rel="noopener noreferrer">Sweeping floor with broom or brush</a>
+      <p class="source">Freesound · misperpodcast · CC0 1.0</p>
+      <p>빗자루나 솔의 바닥 쓸기 소리로, 연속 동작에서도 질감을 살릴 수 있습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-72" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">72</span>재봉거미 바늘</h3>
+        <p>두 개의 가는 금속점이 스치며 가볍게 튕깁니다.</p>
+        <audio controls preload="none" src="wav/72-spider-needle.wav" aria-label="재봉거미 바늘 제작 시안"></audio>
+        <p class="file"><a href="wav/72-spider-needle.wav" download="72-spider-needle.wav">WAV</a> · 0.25초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/WavJunction.com/sounds/456772/" target="_blank" rel="noopener noreferrer">Sewing Pin Through Fabric.wav</a>
+      <p class="source">Freesound · WavJunction.com · CC0 1.0</p>
+      <p>바느질 핀이 천을 통과하는 소리로, 맨 앞의 찌름에 맞습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/joesgarage/sounds/563779/" target="_blank" rel="noopener noreferrer">point broderie.mp3</a>
+      <p class="source">Freesound · joesgarage · CC0 1.0</p>
+      <p>실제 자수 바늘이 리넨을 뚫을 때의 소리로, 작은 연속 동작에 맞습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/HowardV/sounds/646047/" target="_blank" rel="noopener noreferrer">stitching flesh in the Frankenstein&#x27;s Lab - extra squelchy version.wav</a>
+      <p class="source">Freesound · HowardV · CC0 1.0</p>
+      <p>축축한 바느질 폴리로, 바늘이 닿는 순간을 더 강하게 표현할 수 있습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-73" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">73</span>재봉거미 가위</h3>
+        <p>두 번의 마른 절단과 가위날의 얇은 울림입니다.</p>
+        <audio controls preload="none" src="wav/73-spider-scissors.wav" aria-label="재봉거미 가위 제작 시안"></audio>
+        <p class="file"><a href="wav/73-spider-scissors.wav" download="73-spider-scissors.wav">WAV</a> · 0.38초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Kolombooo/sounds/629018/" target="_blank" rel="noopener noreferrer">Scissors cut</a>
+      <p class="source">Freesound · Kolombooo · CC0 1.0</p>
+      <p>금속 가위를 닫는 약 0.17초 단발음으로, 가위 공격 판정 시점에 맞습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Crinkem/sounds/481791/" target="_blank" rel="noopener noreferrer">Scissors open close various.wav</a>
+      <p class="source">Freesound · Crinkem · CC0 1.0</p>
+      <p>가위를 여닫는 동작을 가까이 녹음해 준비음과 타격음 구간을 고를 수 있습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Nephthys0911/sounds/353057/" target="_blank" rel="noopener noreferrer">Scissors.wav</a>
+      <p class="source">Freesound · Nephthys0911 · CC0 1.0</p>
+      <p>허공에서 몇 가지 속도로 자른 소리라 연속 가위질에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-74" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">74</span>양철 나무꾼 금속 관절</h3>
+        <p>낡은 관절이 갈렸다가 한 번 걸립니다.</p>
+        <audio controls preload="none" src="wav/74-metal-joint.wav" aria-label="양철 나무꾼 금속 관절 제작 시안"></audio>
+        <p class="file"><a href="wav/74-metal-joint.wav" download="74-metal-joint.wav">WAV</a> · 0.54초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/dilsun/sounds/508281/" target="_blank" rel="noopener noreferrer">Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Squeaky_Door_Hinge.wav</a>
+      <p class="source">Freesound · dilsun · CC0 1.0</p>
+      <p>오래된 차량 경첩의 짧은 삐걱임과 덜컹임으로, 금속 관절 움직임에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/hinchinbrook/sounds/496836/" target="_blank" rel="noopener noreferrer">Metallic Groan</a>
+      <p class="source">Freesound · hinchinbrook · CC0 1.0</p>
+      <p>무거운 벙커 문 경첩 소리로, 큰 관절의 무게를 표현할 수 있습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Melloja/sounds/672389/" target="_blank" rel="noopener noreferrer">Old metal squeaking.m4a</a>
+      <p class="source">Freesound · Melloja · CC0 1.0</p>
+      <p>오래된 금속이 삐걱거리는 녹음에서 관절이 꺾이는 짧은 구간을 고를 수 있습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-75" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">75</span>슬라임 점액</h3>
+        <p>끈적한 기포가 부풀고 두 번 터집니다.</p>
+        <audio controls preload="none" src="wav/75-slime.wav" aria-label="슬라임 점액 제작 시안"></audio>
+        <p class="file"><a href="wav/75-slime.wav" download="75-slime.wav">WAV</a> · 0.49초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/greenlinker/sounds/794272/" target="_blank" rel="noopener noreferrer">Slime slapping</a>
+      <p class="source">Freesound · greenlinker · CC0 1.0</p>
+      <p>늘어난 점액을 흔들고 치는 소리로, 점액이 튀는 동작에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/nathvandykOWI/sounds/655814/" target="_blank" rel="noopener noreferrer">Squishy wet sound of goo.wav</a>
+      <p class="source">Freesound · nathvandykOWI · CC0 1.0</p>
+      <p>젖은 젤을 눌러 뭉개는 소리로, 눌리거나 밟히는 점액에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/NightDrawr/sounds/867967/" target="_blank" rel="noopener noreferrer">Slime</a>
+      <p class="source">Freesound · NightDrawr · CC0 1.0</p>
+      <p>목소리를 편집한 약 0.13초의 점액 소리로, 짧은 게임 동작에 쓸 수 있습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-76" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">76</span>도마뱀 쉭 소리</h3>
+        <p>가늘게 올라와 재빨리 약해지는 마른 숨입니다.</p>
+        <audio controls preload="none" src="wav/76-lizard-hiss.wav" aria-label="도마뱀 쉭 소리 제작 시안"></audio>
+        <p class="file"><a href="wav/76-lizard-hiss.wav" download="76-lizard-hiss.wav">WAV</a> · 0.61초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://pixabay.com/sound-effects/nature-iguana-220061/" target="_blank" rel="noopener noreferrer">Iguana</a>
+      <p class="source">Pixabay · Pixabay Content License</p>
+      <p>이구아나의 목소리와 쉭 소리를 묘사한 효과음으로, 도마뱀의 위협에 어울립니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/JesterWhoo/sounds/706977/" target="_blank" rel="noopener noreferrer">Angry snake hissing. OWI.wav</a>
+      <p class="source">Freesound · JesterWhoo · CC0 1.0</p>
+      <p>뱀의 거친 쉭 소리를 도마뱀 위협음의 대체 후보로 쓸 수 있습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Reitanna/sounds/241562/" target="_blank" rel="noopener noreferrer">hiss.wav</a>
+      <p class="source">Freesound · Reitanna · CC0 1.0</p>
+      <p>사람 입으로 만든 쉭 소리로, 짧은 파충류 위협음으로 편집하기 좋습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-77" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">77</span>깨진 종 울림</h3>
+        <p>강공격보다 가벼운 종소리가 두 음으로 엇갈려 떨립니다.</p>
+        <audio controls preload="none" src="wav/77-broken-bell-resonance.wav" aria-label="깨진 종 울림 제작 시안"></audio>
+        <p class="file"><a href="wav/77-broken-bell-resonance.wav" download="77-broken-bell-resonance.wav">WAV</a> · 0.98초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/Physon712/sounds/580871/" target="_blank" rel="noopener noreferrer">Broken bell.wav</a>
+      <p class="source">Freesound · Physon712 · CC0 1.0</p>
+      <p>깨진 종의 불길하고 불규칙한 금속 울림입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Slopes./sounds/747834/" target="_blank" rel="noopener noreferrer">bell_distorted_ring</a>
+      <p class="source">Freesound · Slopes. · CC0 1.0</p>
+      <p>종음을 낮추고 화음을 겹친 소리로, 무거운 잔향을 남깁니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Syni44/sounds/535080/" target="_blank" rel="noopener noreferrer">detuned_bellnoise.wav</a>
+      <p class="source">Freesound · Syni44 · CC0 1.0</p>
+      <p>음이 어긋난 합성 종으로, 뒤틀린 울림 구간을 고를 수 있습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-78" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">78</span>뒤집힌 모래시계 모래음</h3>
+        <p>좁은 목을 통과하는 모래가 일정하게 떨어지다 멎습니다.</p>
+        <audio controls preload="none" src="wav/78-hourglass-sand.wav" aria-label="뒤집힌 모래시계 모래음 제작 시안"></audio>
+        <p class="file"><a href="wav/78-hourglass-sand.wav" download="78-hourglass-sand.wav">WAV</a> · 0.81초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://freesound.org/people/el_boss/sounds/625655/" target="_blank" rel="noopener noreferrer">Turning a Small Hour Glass.wav</a>
+      <p class="source">Freesound · el_boss · CC0 1.0</p>
+      <p>작은 모래시계를 뒤집을 때 가까이 녹음한 모래음입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Vrymaa/sounds/825859/" target="_blank" rel="noopener noreferrer">Hourglass - Sand flow light</a>
+      <p class="source">Freesound · Vrymaa · CC0 1.0</p>
+      <p>장식용 모래시계의 조용한 모래 흐름으로, 뒤집은 뒤 잔잔하게 이어지는 소리에 맞습니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/Vrymaa/sounds/825842/" target="_blank" rel="noopener noreferrer">Hourglass - Enormous Sandfall</a>
+      <p class="source">Freesound · Vrymaa · CC0 1.0</p>
+      <p>큰 모래 낙하를 표현한 실험음으로, 시간 마법의 규모감을 살릴 수 있습니다.</p>
+    </li></ol>
+      </div>
+    </article><article id="cue-79" class="cue">
+      <div class="original">
+        <h3><span class="cue-id">79</span>방청유의 녹슬음 면역</h3>
+        <p>녹을 막아내는 짧은 금속성 튕김과 맑은 끝음입니다.</p>
+        <audio controls preload="none" src="wav/79-anti-rust-immunity.wav" aria-label="방청유의 녹슬음 면역 제작 시안"></audio>
+        <p class="file"><a href="wav/79-anti-rust-immunity.wav" download="79-anti-rust-immunity.wav">WAV</a> · 0.38초</p>
+      </div>
+      <div class="web">
+        <h4>웹 후보</h4>
+        <ol><li>
+      <a href="https://sfxmint.com/sounds/shield-block-13" target="_blank" rel="noopener noreferrer">Glancing Parry Sword Shield Block 13</a>
+      <p class="source">SFXMint · CC0 1.0 (AI 생성)</p>
+      <p>금속 표면을 스쳐 튕겨 나가는 짧은 마찰음입니다.</p>
+    </li><li>
+      <a href="https://freesound.org/people/loganzsound/sounds/873763/" target="_blank" rel="noopener noreferrer">Knife Swipe Deflect</a>
+      <p class="source">Freesound · loganzsound · CC0 1.0</p>
+      <p>가는 금속 접촉음 중 짧은 부분을 잘라 면역음에 쓸 수 있습니다.</p>
+    </li><li>
+      <a href="https://pixabay.com/sound-effects/household-swords-clank-metal-ting-63670/" target="_blank" rel="noopener noreferrer">swords clank metal ting</a>
+      <p class="source">Pixabay · rsellick · Pixabay Content License</p>
+      <p>짧고 밝은 금속 팅 소리가 녹을 막는 순간에 어울립니다.</p>
+    </li></ol>
+      </div>
+    </article></section>
+  <footer>
+    <p>자체 시안은 44.1 kHz · 16비트 · 모노 PCM입니다. 대상 효과음을 공유하도록 정해 둔 경우에는 해당 사용처에 공통 시안 한 개를 만들었습니다.</p>
+    <p>웹 후보는 공개 설명·태그와 라이선스를 기준으로 선별했습니다. 사이트별 라이선스 안내를 볼 수 있습니다. <a href="https://freesound.org/help/faq/" target="_blank" rel="noopener noreferrer">Freesound</a> · <a href="https://pixabay.com/service/license-summary/" target="_blank" rel="noopener noreferrer">Pixabay</a> · <a href="https://www.zapsplat.com/license-type/standard-license/" target="_blank" rel="noopener noreferrer">ZapSplat</a> · <a href="https://sfxmint.com/license" target="_blank" rel="noopener noreferrer">SFXMint</a> · <a href="https://soundza.com/sound/magic-dispel-reverse" target="_blank" rel="noopener noreferrer">Soundza 후보의 라이선스</a></p>
+  </footer>
+</main>
+<script>
+  const search = document.querySelector('#search');
+  const groups = Array.from(document.querySelectorAll('.group'));
+  const cues = Array.from(document.querySelectorAll('.cue'), cue => ({element: cue, text: cue.textContent.toLocaleLowerCase('ko')}));
+  const players = Array.from(document.querySelectorAll('audio'));
+  search.addEventListener('input', () => {
+    const terms = search.value.trim().toLocaleLowerCase('ko').split(/\s+/u).filter(Boolean);
+    let visible = 0;
+    for (const cue of cues) {
+      cue.element.hidden = !terms.every(term => cue.text.includes(term));
+      if (cue.element.hidden) cue.element.querySelector('audio').pause();
+      else visible++;
+    }
+    for (const group of groups) group.hidden = !group.querySelector('.cue:not([hidden])');
+    document.querySelector('#result-count').textContent = `${visible}개 항목`;
+    document.querySelector('#empty').hidden = visible > 0;
+  });
+  for (const player of players) {
+    player.addEventListener('play', () => {
+      for (const other of players) if (other !== player && !other.paused) other.pause();
+    });
+  }
+  for (const anchor of document.querySelectorAll('nav a')) {
+    anchor.addEventListener('click', () => {
+      if (document.querySelector(anchor.hash).hidden) {
+        search.value = '';
+        search.dispatchEvent(new Event('input'));
+      }
+    });
+  }
+</script>
+</body>
+</html>

@@ -30,6 +30,15 @@ public class CardRewardUI : MonoBehaviour
     private float entranceStartedAt;
     internal RectTransform HoverLowerBoundary => confirmButton != null ? (RectTransform)confirmButton.transform : null;
 
+    private void Awake()
+    {
+        UIButtonSound.AddFallbackHover(goldButton);
+        UIButtonSound.AddFallbackHover(cardButton);
+        UIButtonSound.AddFallbackHover(dreamButton);
+        UIButtonSound.AddFallbackHover(nightmareButton);
+        UIButtonSound.AddFallbackHover(confirmButton);
+    }
+
     private void OnEnable()
     {
         if (rewards != null)
@@ -173,17 +182,32 @@ public class CardRewardUI : MonoBehaviour
         visibility.interactable && !CardInspectionUI.BlocksGameplayInput;
 
     public void ClaimGold() { if (CanUseControls) rewards.ClaimGold(); }
-    public void ShowReward() { if (CanUseControls) rewards.OpenCardReward(); }
-    public void SelectDream() { if (CanUseControls) rewards.SelectDeck(CardDeckType.TypeDream); }
-    public void SelectNightmare() { if (CanUseControls) rewards.SelectDeck(CardDeckType.TypeNightmare); }
-    public void SkipCard() { if (CanUseControls) rewards.SkipCard(); }
+    public void ShowReward()
+    {
+        if (CanUseControls && rewards.OpenCardReward() && rewards.State == BattleRewardState.DeckChoice)
+            GameSfx.Play(SfxId.PanelOpen);
+    }
+    public void SelectDream() => SelectDeck(CardDeckType.TypeDream, dreamButton);
+    public void SelectNightmare() => SelectDeck(CardDeckType.TypeNightmare, nightmareButton);
+    private void SelectDeck(CardDeckType type, Button button)
+    {
+        if (CanUseControls && rewards.SelectDeck(type) && rewards.State == BattleRewardState.CardChoice)
+            UIButtonSound.PlayFallbackClick(button);
+    }
+    public void SkipCard()
+    {
+        if (CanUseControls && rewards.SkipCard() && rewards.State == BattleRewardState.Summary && !rewards.CardAvailable)
+            GameSfx.Play(SfxId.UiBack);
+    }
     public void SkipRemaining() { if (CanUseControls) rewards.SkipRemaining(); }
     public void SelectCard(int index)
     {
         if (!CanUseControls || rewards.State != BattleRewardState.CardChoice ||
             index < 0 || index >= rewards.Offers.Count || index >= rewardCardSlots.Length || rewards.Offers[index] == null) return;
+        if (selectedCardIndex == index) return;
         selectedCardIndex = index;
         RefreshSelection();
+        GameSfx.Play(SfxId.UiSelection);
     }
     public void ConfirmCard()
     {

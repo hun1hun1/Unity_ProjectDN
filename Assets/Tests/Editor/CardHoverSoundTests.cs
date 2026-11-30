@@ -55,6 +55,7 @@ public class CardHoverSoundTests
         var settings = Object.FindFirstObjectByType<SettingsUI>();
         settings.Toggle();
         Assert.That(settings.IsOpen, Is.True);
+        SharedSource()?.Stop();
         foreach (var target in new[] { handCard.gameObject, piles[0].gameObject })
         {
             ExecuteEvents.Execute(target, Pointer(), ExecuteEvents.pointerEnterHandler);

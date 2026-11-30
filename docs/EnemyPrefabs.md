@@ -1,6 +1,6 @@
 # 적 프리팹과 전투 화면
 
-구성 확인일은 2026-11-30입니다.
+구성 확인일은 2026-12-01입니다.
 
 맵에서 선택한 전투 데이터의 적 프리팹을 BattleScene에 생성한다. 이미지·애니메이션·캐릭터 HP와 상태창은 프리팹에 포함하고, 전투 화면 공통 행동 예고는 생성한 적에 다시 연결한다.
 
@@ -25,11 +25,11 @@
 1. `Slime.prefab`을 복제하거나 Prefab Variant를 만든다.
 2. 프리팹의 `Visual`에 적 이미지를 지정한다. 대기 스프라이트 시트를 Unity에서 분할하여 `UISpriteAnimation`을 만들고 `BattleCharacterPresentation`의 대기 애니메이션으로 연결한다. 사망 모션이 있으면 사망용 `UISpriteAnimation`을 별도로 만들고 같은 컴포넌트의 `Defeat Animation`에 지정한다. [캐릭터 아트 연결](CharacterPresentation.md#inspector에서-크기와-ui-교체)
 3. 프리팹 루트에는 `RectTransform`과 `Enemy`가 있어야 한다. 현재 화면은 Canvas 기반이므로 외형에는 uGUI Image를 사용한다. 기본 프리팹은 생성 영역을 채우는 루트와 비율 유지 이미지로 구성되어 있다.
-4. HP·방어도·상태 UI는 프리팹 내부 참조로 유지한다. 프리팹의 `Action UI`에는 씬 오브젝트를 연결하지 않는다. 전투 화면의 공통 행동 예고는 생성 시 연결된다.
-5. `Create → Map → Battle Encounter`로 전투 데이터를 만들고 `Enemy Prefab`, `Behavior`, `Enemy Max HP`, `Gold Reward`를 지정한다.
+4. 프리팹의 `Enemy` 컴포넌트에서 `Max HP`를 지정하고, HP·방어도·상태 UI는 프리팹 내부 참조로 연결한다. 전투 화면의 공통 `Action UI`는 적을 생성할 때 연결한다.
+5. `Create → Map → Battle Encounter`로 전투 데이터를 만들고 `Enemy Prefab`, `Behavior`, `Gold Reward`를 지정한다.
 6. 사용할 층의 `FloorMapDefinition` 전투 풀에 전투 데이터를 등록한다. 노드에 선택된 전투 데이터와 프리팹은 전투 화면에서도 그대로 사용한다.
 
-전투 데이터의 HP와 행동 설정이 해당 전투의 기준이다. 1층 적의 HP와 행동을 바꾸려면 [1층 에셋](../Assets/MapData/FirstFloor.asset)의 `Normal Battles`, `Late Normal Battles`, `Elite Battles`, `Boss Battles`에서 해당 조우를 열어 `Enemy Max HP`와 `Behavior`를 수정한다. 1층 조우 13개는 최대 HP 50과 적별 전용 행동 목록을 사용한다. 선택한 전투 데이터를 인스턴스에 먼저 적용한 뒤 활성화하고, 행동별 공격·자세 전환 연출은 각 행동의 `Presentation`에서 재생한다. [적 행동 연출](CardPresentations.md#적-행동-연출)
+적의 최대 HP는 `Enemy Prefab`에 연결된 프리팹의 `Max HP`에서 관리한다. 전투에서 적을 초기화할 때 그 값까지 현재 HP를 채운다. 행동 목록은 [1층 에셋](../Assets/MapData/FirstFloor.asset)의 `Normal Battles`, `Late Normal Battles`, `Elite Battles`, `Boss Battles`에서 조우를 열어 `Behavior`로 지정한다. 선택한 전투 데이터를 인스턴스에 적용한 뒤 활성화하고, 행동별 공격·자세 전환 연출은 각 행동의 `Presentation`에서 재생한다. [적 행동 연출](CardPresentations.md#적-행동-연출)
 
 루트는 공통 생성 영역 안에서 배치하고, 외형의 별도 이동·확대가 필요하면 시각 요소를 자식으로 구성하여 그 자식에 애니메이션을 적용할 수 있다. HP UI까지 함께 움직이게 할지는 프리팹 구조에서 결정한다.
 
@@ -39,7 +39,7 @@
 
 맵이 적을 선택한 뒤 BattleScene에서 다시 적을 추첨하지 않는다. 생성한 인스턴스에 전투 상태를 보관하며 프리팹 원본이나 공유 전투 데이터를 수정하지 않는다.
 
-기존 전투 데이터에서 `Enemy Prefab`이 비어 있으면 씬에 배치한 적에 HP·행동만 적용하는 기존 방식도 유지한다. BattleScene 단독 실행 시에는 기본 적 프리팹 인스턴스를 사용한다.
+기존 전투 데이터에서 `Enemy Prefab`이 비어 있으면 씬에 배치한 적의 최대 HP를 기준으로 현재 HP를 채우고, 조우의 행동을 적용한다. BattleScene 단독 실행 시에는 기본 적 프리팹 인스턴스를 사용한다.
 
 ## 에디터 설정 도구
 

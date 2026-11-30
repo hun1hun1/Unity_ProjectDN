@@ -52,6 +52,8 @@ public class SettingsUI : MonoBehaviour
         if(masterSlider!=null)masterSlider.onValueChanged.AddListener(OnVolumeChanged);
         if(musicSlider!=null)musicSlider.onValueChanged.AddListener(OnVolumeChanged);
         if(effectsSlider!=null)effectsSlider.onValueChanged.AddListener(OnVolumeChanged);
+        if (resolutionDropdown != null) resolutionDropdown.onValueChanged.AddListener(OnResolutionChanged);
+        if (fullscreenToggle != null) fullscreenToggle.onValueChanged.AddListener(OnFullscreenChanged);
     }
 
     public void BindSettings(GameSettingsService settings)
@@ -69,16 +71,27 @@ public class SettingsUI : MonoBehaviour
         if(CardInspectionUI.BlocksGameplayInput || Time.frameCount<=blockedUntilFrame || panel==null ||
             (RunSession.Instance!=null && RunSession.Instance.IsTransitioning) ||
             (requireBattle && (battle==null || (!battle.CanInspectCards && !CanOpenAfterBattle))))return;
-        if(deckOverview!=null)deckOverview.Close();
-        if(pileList!=null)pileList.Close();
+        if(deckOverview!=null)deckOverview.CloseForOtherPanel();
+        if(pileList!=null)pileList.HideAndClear();
         foreach(CardHoverUI hover in FindObjectsByType<CardHoverUI>(FindObjectsSortMode.None))hover.ResetHover();
         foreach(DeckCardHoverUI hover in FindObjectsByType<DeckCardHoverUI>(FindObjectsSortMode.None))hover.ResetHover();
         foreach(DeckPileHoverUI hover in FindObjectsByType<DeckPileHoverUI>(FindObjectsSortMode.None))hover.ResetHover();
         previousSelection=EventSystem.current!=null?EventSystem.current.currentSelectedGameObject:null;
         panel.SetActive(true);panel.transform.SetAsLastSibling();opened=true;
+        GameSfx.Play(SfxId.PanelOpen);
         if(navigationError!=null)navigationError.text="";
         RefreshAll();
         if(EventSystem.current!=null && closeButton!=null)EventSystem.current.SetSelectedGameObject(closeButton.gameObject);
+    }
+
+    private void OnResolutionChanged(int value)
+    {
+        if (CanChangeSettings) GameSfx.Play(SfxId.GenericUiClick);
+    }
+
+    private void OnFullscreenChanged(bool value)
+    {
+        if (CanChangeSettings) GameSfx.Play(SfxId.GenericUiClick);
     }
 
     private void OnVolumeChanged(float value)
@@ -116,19 +129,25 @@ public class SettingsUI : MonoBehaviour
         if(!CanChangeSettings || service==null || resolutionDropdown==null || fullscreenToggle==null)return;
         int index=Mathf.Clamp(resolutionDropdown.value,0,service.Resolutions.Count-1);
         service.SetDisplay(service.Resolutions[index],fullscreenToggle.isOn);RefreshAll();
+        GameSfx.Play(SfxId.GeneralConfirm);
     }
     public void ResetDefaults() { if(!CanChangeSettings || service==null)return;service.ResetDefaults();RefreshAll(); }
 
     public void RequestQuit()
     {
-        if(!IsOpen || quitConfirmation==null)return;
+        if(!IsOpen || quitConfirmation==null || quitConfirmation.activeSelf)return;
         quitConfirmation.SetActive(true);quitConfirmation.transform.SetAsLastSibling();
+        GameSfx.Play(SfxId.PanelOpen);
         if(mainControls!=null){mainControls.interactable=false;mainControls.blocksRaycasts=false;}
         if(EventSystem.current!=null && cancelQuitButton!=null)EventSystem.current.SetSelectedGameObject(cancelQuitButton.gameObject);
     }
     public void CancelQuit()
     {
-        if(quitConfirmation!=null)quitConfirmation.SetActive(false);
+        if(quitConfirmation!=null && quitConfirmation.activeSelf)
+        {
+            quitConfirmation.SetActive(false);
+            GameSfx.Play(SfxId.UiBack);
+        }
         if(mainControls!=null){mainControls.interactable=true;mainControls.blocksRaycasts=true;}
         if(IsOpen && EventSystem.current!=null && quitButton!=null)EventSystem.current.SetSelectedGameObject(quitButton.gameObject);
     }
@@ -137,7 +156,7 @@ public class SettingsUI : MonoBehaviour
         if(!IsOpen || quitConfirmation==null || !quitConfirmation.activeSelf)return;
         if(!returnToTitle){service?.Quit();return;}
         RunSession session=RunSession.GetOrCreate();
-        if(session.ReturnToTitle())Close();
+        if(session.ReturnToTitle())ForceClose();
         else if(navigationError!=null)navigationError.text="저장 또는 이동에 실패했습니다. 다시 시도해 주세요.";
     }
     private bool CanOpenAfterBattle => returnToTitle && battle!=null && battle.Result!=BattleResult.None &&
@@ -148,10 +167,18 @@ public class SettingsUI : MonoBehaviour
         if(!IsOpen)return;
         if(quitConfirmation!=null && quitConfirmation.activeSelf){CancelQuit();return;}
         if(resolutionDropdown!=null && (resolutionDropdown.IsExpanded || dropdownWasExpanded))
-        {resolutionDropdown.Hide();dropdownWasExpanded=false;return;}
+        {
+            resolutionDropdown.Hide();dropdownWasExpanded=false;
+            GameSfx.Play(SfxId.UiBack);
+            return;
+        }
         Close();
     }
-    public void Close() { ForceClose(); }
+    public void Close()
+    {
+        if (IsOpen) GameSfx.Play(SfxId.PanelClose);
+        ForceClose();
+    }
     private void ForceClose()
     {
         bool wasOpen=opened;
@@ -171,7 +198,9 @@ public class SettingsUI : MonoBehaviour
     private void LateUpdate()
     {
         if(opened && (!IsOpen || (requireBattle && (battle==null || !battle.isActiveAndEnabled || (!battle.CanContinueEffects && !CanOpenAfterBattle)))))ForceClose();
-        dropdownWasExpanded=IsOpen && resolutionDropdown!=null && resolutionDropdown.IsExpanded;
+        bool expanded = CanChangeSettings && resolutionDropdown != null && resolutionDropdown.IsExpanded;
+        if (expanded && !dropdownWasExpanded) GameSfx.Play(SfxId.GenericUiClick);
+        dropdownWasExpanded = expanded;
     }
     private void OnBattleEnded(BattleResult result) { ForceClose(); }
     private void OnDisable()
@@ -181,6 +210,8 @@ public class SettingsUI : MonoBehaviour
         if(masterSlider!=null)masterSlider.onValueChanged.RemoveListener(OnVolumeChanged);
         if(musicSlider!=null)musicSlider.onValueChanged.RemoveListener(OnVolumeChanged);
         if(effectsSlider!=null)effectsSlider.onValueChanged.RemoveListener(OnVolumeChanged);
+        if (resolutionDropdown != null) resolutionDropdown.onValueChanged.RemoveListener(OnResolutionChanged);
+        if (fullscreenToggle != null) fullscreenToggle.onValueChanged.RemoveListener(OnFullscreenChanged);
         ForceClose();if(instance==this)instance=null;
     }
 }

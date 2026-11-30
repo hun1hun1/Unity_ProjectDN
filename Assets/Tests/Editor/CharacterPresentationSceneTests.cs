@@ -56,10 +56,11 @@ public class CharacterPresentationSceneTests
             try
             {
                 encounter.enemyPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Enemy/" + name + ".prefab").GetComponent<Enemy>();
-                encounter.enemyMaxHP = 73;
+                int prefabMaxHP = encounter.enemyPrefab.GetMaxHP();
                 battle.ConfigureEncounter(encounter); yield return null; yield return WaitForPlayTime(.15f);
                 enemy = battle.GetTarget().GetComponent<BattleCharacterPresentation>();
-                Assert.That(battle.GetTarget().GetCurrentHP(), Is.EqualTo(73));
+                Assert.That(battle.GetTarget().GetMaxHP(), Is.EqualTo(prefabMaxHP));
+                Assert.That(battle.GetTarget().GetCurrentHP(), Is.EqualTo(prefabMaxHP));
                 Assert.That(fallback.gameObject.activeSelf, Is.False);
                 Assert.That(enemy.ActionUI.transform.IsChildOf(enemy.transform), Is.True);
                 AssertLayout(enemy);
@@ -84,7 +85,8 @@ public class CharacterPresentationSceneTests
 
         Enemy boss = battle.GetTarget();
         Assert.That(boss.name, Does.StartWith("LockedGatekeeper"));
-        Assert.That(boss.GetCurrentHP(), Is.EqualTo(encounter.enemyMaxHP));
+        Assert.That(boss.GetMaxHP(), Is.EqualTo(encounter.enemyPrefab.GetMaxHP()));
+        Assert.That(boss.GetCurrentHP(), Is.EqualTo(encounter.enemyPrefab.GetMaxHP()));
         var view = boss.GetComponent<BattleCharacterPresentation>();
         UISpriteAnimator animator = view.Visual.GetComponent<UISpriteAnimator>();
         UISpriteAnimation idle = view.IdleAnimation;

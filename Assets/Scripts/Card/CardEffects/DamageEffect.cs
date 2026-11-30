@@ -6,6 +6,7 @@ public class DamageEffect : CardEffect
     [SerializeField] public int damage;
 
     [SerializeField] private EffectAmountMode amountMode;
+    [SerializeField] private SfxId impactSound;
 
     public override void Preview(CardPreviewContext context, string path)
     {
@@ -22,8 +23,12 @@ public class DamageEffect : CardEffect
                 break;
 
             case CardTarget.Enemy:
-                battleManager.GetTarget().TakeDamage(amount, battleManager.GetPlayer());
+            {
+                Enemy enemy = battleManager.GetTarget();
+                if (amount > 0 && enemy.GetCurrentHP() > 0) GameSfx.Play(impactSound);
+                enemy.TakeDamage(amount, battleManager.GetPlayer());
                 break;
+            }
         }
     }
     public override string GetEffectSummary(System.Collections.Generic.HashSet<CardEffect> visiting)

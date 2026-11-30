@@ -29,6 +29,7 @@ public class DeckPileButton : MonoBehaviour
     private void OnClick()
     {
         if (CardInspectionUI.BlocksGameplayInput || DeckOverviewUI.BlocksBattleInput || SettingsUI.BlocksBattleInput) return;
+        bool opening = !deckListUI.IsOpen;
         if (isDiscardPile)
         {
             deckListUI.ShowCards(deckController.GetDiscardPile(deckType), handController);
@@ -37,5 +38,6 @@ public class DeckPileButton : MonoBehaviour
         {
             deckListUI.ShowCards(deckController.GetDrawPile(deckType), handController);
         }
+        if (opening && deckListUI.IsOpen) GameSfx.Play(SfxId.PanelOpen);
     }
 }

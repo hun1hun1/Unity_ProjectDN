@@ -39,7 +39,8 @@ public class Enemy : BattleCharacter
             view.SetBattleIdle(null);
             view.SetBattleDefeat(null);
         }
-        RestoreHealth(encounter.enemyMaxHP, encounter.enemyMaxHP);
+        int maximumHealth = GetMaxHP();
+        RestoreHealth(maximumHealth, maximumHealth);
         PrepareEncounterPhase();
         RefreshNextActionUI();
     }
@@ -283,8 +284,16 @@ public class Enemy : BattleCharacter
                 using (var context = new CardPresentationContext(battle, PresentationTarget.Enemy))
                 {
                     context.Play(animator, phase.OpeningAnimation);
+                    bool playedOpeningSound = phase.OpeningSound == SfxId.None;
                     while (context.CanContinue && animator != null && animator.isActiveAndEnabled && !animator.IsComplete)
+                    {
+                        if (!playedOpeningSound && animator.CurrentFrame >= phase.OpeningSoundFrame)
+                        {
+                            playedOpeningSound = true;
+                            context.Sound(GameSfx.Resolve(phase.OpeningSound), 1f);
+                        }
                         yield return null;
+                    }
                 }
             }
 

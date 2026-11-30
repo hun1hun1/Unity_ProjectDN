@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: TinWoodcutterDefeat
   m_EditorClassIdentifier: 
   setupVersion: 1
+  defeatSound: 63
   frames:
   - {fileID: 1613116681, guid: 74770eb61b6b0a54eb238d2194d21c9b, type: 3}
   - {fileID: 1981844090, guid: 74770eb61b6b0a54eb238d2194d21c9b, type: 3}

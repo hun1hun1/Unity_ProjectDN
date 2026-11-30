@@ -59,6 +59,7 @@ MonoBehaviour:
   - {fileID: -9177342975956728976}
   - {fileID: -1396287316627106207}
   - {fileID: 1355318312594724300}
+  - {fileID: -7000000000000000022}
   - {fileID: -3179455703656462980}
   afterImpact:
   - {fileID: 950530444835918307}
@@ -122,3 +123,20 @@ MonoBehaviour:
     width: 1.25
     height: 0.7916667
   behindActor: 0
+--- !u!114 &-7000000000000000022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ac82979531e4355bfcba8788c0ed454, type: 3}
+  m_Name: HourglassBurstSound
+  m_EditorClassIdentifier:
+  sfxId: 22
+  clip: {fileID: 0}
+  volume: 1
+  waitForCompletion: 0
+  finishPlayingAfterPresentation: 1

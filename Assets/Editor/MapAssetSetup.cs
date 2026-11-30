@@ -31,7 +31,7 @@ public static class MapAssetSetup
             encounter.displayName = "일반 전투";
             encounter.enemyPrefab = PrefabUtility.GetCorrespondingObjectFromSource(battle.GetTarget());
             encounter.behavior = (EnemyBehavior)new SerializedObject(battle.GetTarget()).FindProperty("behavior").objectReferenceValue;
-            encounter.enemyMaxHP = battle.GetTarget().GetMaxHP(); encounter.goldReward = rewards.GoldReward;
+            encounter.goldReward = rewards.GoldReward;
             AssetDatabase.CreateAsset(encounter, "Assets/MapData/NormalEncounter.asset");
         }
         FloorMapDefinition floor = AssetDatabase.LoadAssetAtPath<FloorMapDefinition>("Assets/MapData/TemporaryFloor.asset");

@@ -76,12 +76,16 @@ public class BattleRewardSystem : MonoBehaviour
         (RunSession.Instance==null || !RunSession.Instance.IsTransitioning) && (!boundToRun ||
         (RunSession.Instance!=null && ReferenceEquals(RunSession.Instance.Progress,owner) && owner.Phase==RunPhase.Rewards &&
         owner.FloorIndex==ownerFloor && owner.NodeIndex==ownerNode));
+    private bool RewardSaved => !boundToRun || RunSession.Instance?.SaveError == null;
+
     public bool ClaimGold()
     {
         if (!CanInteract || State != BattleRewardState.Summary || !GoldAvailable) return false;
+        int previousGold = RunGoldInventory.Gold;
         GoldAvailable = false;
         RunGoldInventory.Add(GoldReward);
         Changed?.Invoke();
+        if (!GoldAvailable && RunGoldInventory.Gold > previousGold && RewardSaved) GameSfx.Play(SfxId.GoldReceived);
         return !GoldAvailable;
     }
     public bool OpenCardReward()
@@ -108,7 +112,9 @@ public class BattleRewardSystem : MonoBehaviour
         State = BattleRewardState.Summary;
         deckController.AddCardToDeck(card, card.deckType);
         offers.Clear();
-        Changed?.Invoke(); return !CardAvailable;
+        Changed?.Invoke();
+        if (!CardAvailable && RewardSaved) GameSfx.Play(SfxId.CardReceived);
+        return !CardAvailable;
     }
     public bool SkipCard()
     {

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: OpenDefeat
   m_EditorClassIdentifier: 
   setupVersion: 0
+  defeatSound: 65
   frames:
   - {fileID: 1455588661, guid: 1ebbc0f4b8159064ba542a1932009002, type: 3}
   - {fileID: -1538048328, guid: 1ebbc0f4b8159064ba542a1932009002, type: 3}

@@ -6,6 +6,7 @@ public class UISpriteAnimation : ScriptableObject
 {
     [HideInInspector] public int setupVersion;
     public Sprite[] frames = Array.Empty<Sprite>();
+    public SfxId defeatSound;
     [Min(0.01f)] public float frameDuration = 0.1f;
     public Vector2 groundPivot = new Vector2(0.5f, 0.0625f);
     public Rect contentBounds = new Rect(0, 0, 1, 1);

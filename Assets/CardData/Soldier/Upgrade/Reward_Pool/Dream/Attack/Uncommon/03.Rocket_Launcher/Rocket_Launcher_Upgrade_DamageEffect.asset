@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: Rocket_Launcher_Upgrade_DamageEffect
   m_EditorClassIdentifier: 
   target: 1
+  impactSound: 57
   damage: 19
   amountMode: 0

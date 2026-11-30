@@ -4,6 +4,7 @@ using UnityEngine;
 [CreateAssetMenu(menuName = "Card/Presentation/Steps/Move Visual")]
 public sealed class MoveVisualPresentationStep : CardPresentationStep
 {
+    public SfxId startSound;
     public Vector2 offset;
     public bool relativeToSize = true;
     public float rotation;
@@ -17,6 +18,7 @@ public sealed class MoveVisualPresentationStep : CardPresentationStep
     {
         BattleCharacterPresentation view = context.View(target);
         if (view == null || view.Visual == null) yield break;
+        GameSfx.Play(startSound);
         Vector2 start = context.Offset(view), end = relativeToSize ? Vector2.Scale(offset, view.Visual.rect.size) : offset;
         float fromRotation = context.Rotation(view), elapsed = 0;
         while (context.CanContinue && elapsed < duration)

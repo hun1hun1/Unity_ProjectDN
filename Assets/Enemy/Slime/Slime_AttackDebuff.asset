@@ -158,3 +158,4 @@ MonoBehaviour:
   replaceIdleAfterAction: 0
   idleAfterAction: {fileID: 0}
   damage: 7
+  impactSound: 60

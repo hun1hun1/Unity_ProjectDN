@@ -15,7 +15,11 @@ public sealed class GameOverUI : MonoBehaviour
     [SerializeField] private TMP_Text navigationError;
     [SerializeField] private Button returnButton;
 
-    private void Awake() => returnButton.onClick.AddListener(ReturnToTitle);
+    private void Awake()
+    {
+        returnButton.onClick.AddListener(ReturnToTitle);
+        UIButtonSound.AddFallbackHover(returnButton);
+    }
 
     internal void Show(Player player, RunProgress progress)
     {
@@ -72,7 +76,11 @@ public sealed class GameOverUI : MonoBehaviour
         if (!returnButton.interactable) return;
 
         returnButton.interactable = false;
-        if (RunSession.GetOrCreate().ReturnToTitle()) return;
+        if (RunSession.GetOrCreate().ReturnToTitle())
+        {
+            GameSfx.Play(SfxId.UiBack);
+            return;
+        }
 
         navigationError.text = "저장 또는 이동에 실패했습니다. 다시 시도해 주세요.";
         returnButton.interactable = true;

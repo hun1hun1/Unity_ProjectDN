@@ -61,6 +61,8 @@ public sealed class ShopHandler : MapContentHandler
     private void Awake()
     {
         leaveButton.onClick.AddListener(Leave);
+        UIButtonSound.AddFallbackHover(leaveButton);
+        UIButtonSound.AddFallbackHover(cardRemovalButton);
         if (cardRemovalButton == null || cardRemovalPriceTemplate == null || deckOverview == null) return;
 
         cardRemovalPrice = Instantiate(cardRemovalPriceTemplate, cardRemovalButton.transform, false);
@@ -242,7 +244,11 @@ public sealed class ShopHandler : MapContentHandler
         if (visit != expectedVisit || !panel.activeInHierarchy || offer.SoldOut || card == null || offer.Card != card ||
             offer.Price != price || price < 0 || dreamStartingDeckDatabase == null || nightmareStartingDeckDatabase == null)
             return "카드를 구매할 수 없습니다.";
-        if (RunGoldInventory.Gold < price) return "골드가 부족합니다.";
+        if (RunGoldInventory.Gold < price)
+        {
+            GameSfx.Play(SfxId.GoldInsufficient);
+            return "골드가 부족합니다.";
+        }
 
         bool committed = CommitAcquisition(visit, () =>
         {
@@ -253,6 +259,7 @@ public sealed class ShopHandler : MapContentHandler
         });
         if (!committed) return "저장에 실패했습니다. 다시 시도해 주세요.";
 
+        GameSfx.Play(price > 0 ? SfxId.GoldSpent : SfxId.CardReceived);
         RefreshStock();
         return null;
     }
@@ -274,7 +281,7 @@ public sealed class ShopHandler : MapContentHandler
         long price = RunGoldInventory.CardRemovalPrice;
         CardInspectionUI.TryOpenShopAction(selection.Card, $"{price}골드로 제거", goldText.font,
             cardRemovalButton.targetGraphic as UnityEngine.UI.RawImage,
-            () => Remove(expectedVisit, ref selection, price));
+            () => Remove(expectedVisit, ref selection, price), SfxId.UiSelection);
     }
 
     private string Remove(RunNodeVisit expectedVisit, ref RunDeckInventory.CardSelection selection, long price)
@@ -283,7 +290,11 @@ public sealed class ShopHandler : MapContentHandler
             price != RunGoldInventory.CardRemovalPrice ||
             !RunDeckInventory.CanRemoveCard(dreamStartingDeckDatabase, nightmareStartingDeckDatabase, selection))
             return "카드를 제거할 수 없습니다.";
-        if (RunGoldInventory.Gold < price) return "골드가 부족합니다.";
+        if (RunGoldInventory.Gold < price)
+        {
+            GameSfx.Play(SfxId.GoldInsufficient);
+            return "골드가 부족합니다.";
+        }
 
         var target = selection;
         bool committed = CommitAcquisition(visit, () =>
@@ -301,6 +312,8 @@ public sealed class ShopHandler : MapContentHandler
             return "저장에 실패했습니다. 다시 시도해 주세요.";
         }
 
+        if (price > 0) GameSfx.Play(SfxId.GoldSpent);
+        GameSfx.Play(SfxId.CardRemoved);
         RefreshWallet();
         deckOverview.CloseRemovalChoices();
         if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(cardRemovalButton.gameObject);

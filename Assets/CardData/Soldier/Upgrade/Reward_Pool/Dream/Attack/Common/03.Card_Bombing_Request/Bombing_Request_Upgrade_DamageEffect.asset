@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: Bombing_Request_Upgrade_DamageEffect
   m_EditorClassIdentifier: 
   target: 1
+  impactSound: 57
   damage: 26
   amountMode: 0

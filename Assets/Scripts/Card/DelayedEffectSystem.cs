@@ -24,6 +24,7 @@ public sealed class DelayedEffectSystem
         pending.Add(entry);
         source?.RegisterDelay();
         RefreshSourceTurns();
+        GameSfx.Play(SfxId.DelayScheduled);
         Changed?.Invoke();
         return entry;
     }

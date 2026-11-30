@@ -171,6 +171,7 @@ public sealed class StatusEffectSystem
         entry.ContinuousSources.Add(source);
         Action refreshDuration = () => { if (active.Contains(entry)) Changed?.Invoke(); };
         source.DurationChanged += refreshDuration;
+        GameSfx.Play(SfxId.DebuffApplied);
         Changed?.Invoke();
         bool released = false;
         return () =>
@@ -192,7 +193,11 @@ public sealed class StatusEffectSystem
             return false;
         if (definition.IsAttackPower)
         {
+            int previous = AttackPowerModifier;
             ApplyAttackPower(definition, buffPower);
+            int current = AttackPowerModifier;
+            if (current != 0 && current != previous)
+                GameSfx.Play(definition.Category == StatusEffectCategory.Buff ? SfxId.BuffApplied : SfxId.DebuffApplied);
             return true;
         }
         if (definition.Category == StatusEffectCategory.Buff)
@@ -203,8 +208,10 @@ public sealed class StatusEffectSystem
                 entry = new ActiveStatusEffect(definition, 0);
                 active.Add(entry);
             }
+            bool alreadyWarded = definition.Type == StatusEffectType.Ward && entry.IsActive;
             entry.Definition = definition;
             entry.AddBuff(definition.Duration, buffPower, turns);
+            if (!alreadyWarded && definition.Type != StatusEffectType.GateClosed) GameSfx.Play(SfxId.BuffApplied);
             Changed?.Invoke();
             return true;
         }
@@ -215,10 +222,15 @@ public sealed class StatusEffectSystem
             bool changed = effect.Amount != total || effect.Definition != definition;
             effect.Amount = total;
             effect.Definition = definition;
-            if (changed) Changed?.Invoke();
+            if (changed)
+            {
+                GameSfx.Play(SfxId.DebuffApplied);
+                Changed?.Invoke();
+            }
             return true;
         }
         active.Add(new ActiveStatusEffect(definition, turns));
+        GameSfx.Play(SfxId.DebuffApplied);
         Changed?.Invoke();
         return true;
     }
@@ -277,6 +289,7 @@ public sealed class StatusEffectSystem
         ActiveStatusEffect burn = active.Find(effect => effect.Type == StatusEffectType.Burn);
         if (burn == null) return;
 
+        if (burn.StackCount > 0 && owner.GetCurrentHP() > 0) GameSfx.Play(SfxId.BurnDamage);
         owner.TakeFixedDamage(burn.StackCount);
         // Damage can end the battle and notify listeners before we resume.
         if (!active.Contains(burn)) return;

@@ -84,7 +84,7 @@ public class MapChoiceLayoutTests
 
         // Authoring data must drive separate labels and replace, rather than retain, old art.
         Image artwork = card.Find("ArtworkFrame/Artwork").GetComponent<Image>();
-        Assert.That(artwork.sprite, Is.Not.Null);
+        Assert.That(AssetDatabase.GetAssetPath(artwork.sprite), Does.EndWith("/normal-battle-v1-296x196.png"));
         var config = new SerializedObject(Object.FindFirstObjectByType<MapController>());
         var presentation = config.FindProperty("choicePresentations").GetArrayElementAtIndex(0);
         presentation.FindPropertyRelative("title").stringValue = "검증용 노드";
@@ -150,13 +150,34 @@ public class MapChoiceLayoutTests
                 if (i == 0) firstCenter = center;
                 lastCenter = center;
                 Assert.That(card.Find("Description").GetComponent<TMP_Text>().text, Is.Not.Empty);
-                Assert.That(card.Find("CombatIcon").GetComponent<Image>().enabled,
-                    Is.EqualTo(session.Progress.CurrentNode.Choices[i].Type == MapContentType.NormalBattle));
+                MapContentType type = session.Progress.CurrentNode.Choices[i].Type;
+                Assert.That(card.Find("CombatIcon").GetComponent<Image>().enabled, Is.EqualTo(type == MapContentType.NormalBattle));
+                if (type == MapContentType.EliteBattle)
+                {
+                    Sprite sprite = card.Find("ArtworkFrame/Artwork").GetComponent<Image>().sprite;
+                    Assert.That(AssetDatabase.GetAssetPath(sprite), Does.EndWith("/elite-battle-v1-296x196.png"));
+                }
             }
             Assert.That(active, Is.EqualTo(count));
             Assert.That((firstCenter + lastCenter) / 2, Is.EqualTo((rowCorners[0].x + rowCorners[2].x) / 2).Within(1));
             MapSceneTests.CaptureMap("map-card-" + count + ".png");
         }
+
+        RunProgress bossPreview = session.Progress;
+        while (bossPreview.NodeIndex < previewFloor.nodeCount - 1)
+        {
+            Assert.That(bossPreview.TrySelectOption(0), Is.True);
+            if (bossPreview.Phase == RunPhase.Battle)
+                Assert.That(bossPreview.RecordBattleResult(BattleResult.Victory), Is.True);
+            Assert.That(bossPreview.CompleteNode(0, bossPreview.NodeIndex), Is.True);
+        }
+        Assert.That(bossPreview.CurrentNode.Choices.Single().Type, Is.EqualTo(MapContentType.BossBattle));
+        yield return SceneManager.LoadSceneAsync("MapScene");
+        yield return null;
+
+        Image bossArtwork = GameObject.Find("Canvas/Content/Choices/Choice1/ArtworkFrame/Artwork").GetComponent<Image>();
+        Assert.That(AssetDatabase.GetAssetPath(bossArtwork.sprite), Does.EndWith("/boss-battle-v1-296x196.png"));
+        MapSceneTests.CaptureMap("map-card-boss.png");
     }
 
     [UnityTest] public IEnumerator ThirteenNodesFitInOneRowAndLongerFloorsRevealTheCurrentNode()

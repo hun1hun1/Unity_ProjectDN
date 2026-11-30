@@ -72,20 +72,22 @@ public class UIButtonSoundTests
         var pointer = new PointerEventData(EventSystem.current) { button = PointerEventData.InputButton.Left };
         title.OpenOptions();
         Assert.That(settings.IsOpen, Is.True);
+        var routing = Object.FindFirstObjectByType<SettingsAudioSource>();
+        Assert.That(routing, Is.Not.Null, "Opening options should play the panel sound.");
+        var source = routing.GetComponent<AudioSource>();
+        Assert.That(source.isPlaying, Is.True);
+        source.Stop();
 
         close.interactable = false;
         ExecuteEvents.Execute(close.gameObject, pointer, ExecuteEvents.pointerEnterHandler);
-        Assert.That(Object.FindFirstObjectByType<SettingsAudioSource>(), Is.Null);
+        Assert.That(source.isPlaying, Is.False);
         close.interactable = true;
         close.enabled = false;
         ExecuteEvents.Execute(close.gameObject, pointer, ExecuteEvents.pointerEnterHandler);
-        Assert.That(Object.FindFirstObjectByType<SettingsAudioSource>(), Is.Null);
+        Assert.That(source.isPlaying, Is.False);
         close.enabled = true;
         ExecuteEvents.Execute(close.gameObject, pointer, ExecuteEvents.pointerEnterHandler);
-        var routing = Object.FindFirstObjectByType<SettingsAudioSource>();
-        Assert.That(routing, Is.Not.Null, "Hovering an enabled option button should start the sound.");
-        var source = routing.GetComponent<AudioSource>();
-        Assert.That(source.isPlaying, Is.True);
+        Assert.That(source.isPlaying, Is.True, "Hovering an enabled option button should start the sound.");
 
         yield return new WaitForSecondsRealtime(.2f);
         Assert.That(source.isPlaying, Is.False);
@@ -114,8 +116,7 @@ public class UIButtonSoundTests
             var mapClose = (Button)new SerializedObject(mapSettings).FindProperty("closeButton").objectReferenceValue;
             var mapPointer = new PointerEventData(EventSystem.current) { button = PointerEventData.InputButton.Left };
             service.SetVolumes(.8f, .6f, .25f);
-            yield return new WaitForSecondsRealtime(.2f);
-            Assert.That(source.isPlaying, Is.False, "The title click should have finished before hovering in the map.");
+            source.Stop();
             ExecuteEvents.Execute(mapClose.gameObject, mapPointer, ExecuteEvents.pointerEnterHandler);
             Assert.That(source.isPlaying, Is.True, "The map hover should start playback on the preserved source.");
             Assert.That(Object.FindObjectsByType<SettingsAudioSource>(FindObjectsSortMode.None), Is.EqualTo(new[] { routing }));

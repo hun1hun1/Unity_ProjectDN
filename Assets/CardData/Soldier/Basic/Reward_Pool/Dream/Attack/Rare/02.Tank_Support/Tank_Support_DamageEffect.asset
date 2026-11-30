@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: Tank_Support_DamageEffect
   m_EditorClassIdentifier: 
   target: 1
+  impactSound: 57
   damage: 34

@@ -59,11 +59,16 @@ public class RunSession : MonoBehaviour
                 inventory.relics = new[] { RunRelicInventory.CaptureStartingConduit(startingConduit, catalog) };
             initial = new RunSaveData { progress = next.Capture(catalog), inventory = inventory };
             RunSaveCodec.Validate(initial, catalog);
-            if(!RunSaves.Store.TryWrite(initial,out string error))throw new InvalidOperationException("Could not save the new run: "+error);
+            if (!RunSaves.Store.TryWrite(initial, out string error))
+            {
+                ReportSaveFailure(error);
+                throw new InvalidOperationException("Could not save the new run: " + error);
+            }
         }
         RunDeckInventory.ResetForNewGame();
         RunRelicInventory.ResetForNewGame();
-        if (startingConduit != null) startingConduit.Acquire();
+        if (startingConduit != null && startingConduit.Acquire())
+            GameSfx.Play(RunRelicInventory.MaxAmmoBonus > 0 ? SfxId.AmmoCapacity : SfxId.ConduitReceived);
         RunGoldInventory.Add(startingGold);
         Progress = next; finishedRaised = false;checkpoint=initial;SaveError=null;
         Publish();
@@ -80,6 +85,7 @@ public class RunSession : MonoBehaviour
         RunSaveData previous = checkpoint;
         if (!SaveCheckpoint()) { Progress.UndoNodeEntry(); checkpoint = previous; Publish(); return false; }
         MapNode selectedNode = Progress.CurrentNode;
+        GameSfx.Play(SfxId.GeneralConfirm);
         if (reveal != null && Application.isPlaying)
         {
             IsTransitioning = true;
@@ -152,10 +158,11 @@ public class RunSession : MonoBehaviour
         RunProgressData before = catalog != null ? Progress.Capture(catalog) : null;
         RunSaveData previous = checkpoint;
         ConduitData conduit = Progress.GetEliteVictoryConduit();
+        int previousCapacity = RunRelicInventory.MaxAmmoBonus;
         RunRelicData[] relicsBefore = catalog != null && conduit != null ? RunRelicInventory.Capture(catalog) : null;
         Progress.CaptureHealth(currentHP, maxHP);
         if (!Progress.CompleteNode(floor, node, conduit)) return false;
-        if (conduit != null) conduit.Acquire();
+        bool conduitAcquired = conduit != null && conduit.Acquire();
         if (!(Progress.IsFinished ? ClearCheckpoint() : SaveCheckpoint()))
         {
             if (before != null) Progress.RestoreCheckpointInPlace(before, catalog);
@@ -164,6 +171,10 @@ public class RunSession : MonoBehaviour
             Publish();
             return false;
         }
+        if (RunRelicInventory.MaxAmmoBonus > previousCapacity) GameSfx.Play(SfxId.AmmoCapacity);
+        else if (conduitAcquired) GameSfx.Play(SfxId.ConduitReceived);
+        if (Progress.Phase == RunPhase.Completed) GameSfx.Play(SfxId.RunComplete);
+        else GameSfx.Play(SfxId.RouteProgress);
         Publish();
         LoadScene(Progress.Definition.mapScene);
         return true;
@@ -182,7 +193,9 @@ public class RunSession : MonoBehaviour
         int missingHP = Progress.MaxHP - Progress.CurrentHP;
         int proportionalRecovery = (int)Math.Ceiling(missingHP * (decimal)Mathf.Clamp(recoveryPercent, 0, 100) / 100);
         int recovery = (int)Math.Min(missingHP, proportionalRecovery + GetRestFlatRecovery(flatRecovery));
-        return CompleteContent(visit.Progress, visit.Floor, visit.Node, recovery);
+        bool completed = CompleteContent(visit.Progress, visit.Floor, visit.Node, recovery);
+        if (completed && recovery > 0) GameSfx.Play(SfxId.Heal);
+        return completed;
     }
 
     internal bool CompleteRestUpgrade(RunNodeVisit visit, RunDeckInventory.CardSelection selection, CardData replacement)
@@ -192,6 +205,7 @@ public class RunSession : MonoBehaviour
 
         bool completed = RunDeckInventory.TryReplaceCard(selection, replacement,
             () => SaveContentCompletion(visit.Progress, visit.Floor, visit.Node, 0));
+        if (completed) GameSfx.Play(SfxId.CardUpgraded);
         Publish();
         return completed;
     }
@@ -202,6 +216,8 @@ public class RunSession : MonoBehaviour
 
         var catalog = RunAssetCatalog.Load();
         RunInventoryData inventory = RunSaveCodec.CaptureInventory(catalog);
+        int previousCapacity = RunRelicInventory.MaxAmmoBonus;
+        int previousRelics = RunRelicInventory.Count;
         bool completed;
         try
         {
@@ -214,6 +230,8 @@ public class RunSession : MonoBehaviour
             completed = false;
         }
         if (!completed) RunSaveCodec.RestoreInventory(inventory, catalog);
+        else if (RunRelicInventory.MaxAmmoBonus > previousCapacity) GameSfx.Play(SfxId.AmmoCapacity);
+        else if (RunRelicInventory.Count > previousRelics) GameSfx.Play(SfxId.ConduitReceived);
         Publish();
         return completed;
     }
@@ -251,7 +269,12 @@ public class RunSession : MonoBehaviour
         RunSaveData previous = checkpoint;
         if (!Progress.CompleteNode(floor, node)) return false;
         if (recovery > 0) Progress.CaptureHealth(Progress.CurrentHP + recovery, Progress.MaxHP);
-        if (Progress.IsFinished ? ClearCheckpoint() : SaveCheckpoint()) return true;
+        if (Progress.IsFinished ? ClearCheckpoint() : SaveCheckpoint())
+        {
+            if (Progress.Phase == RunPhase.Completed) GameSfx.Play(SfxId.RunComplete);
+            else GameSfx.Play(SfxId.RouteProgress);
+            return true;
+        }
 
         if (before != null) Progress.RestoreCheckpointInPlace(before, catalog);
         checkpoint = previous;
@@ -275,12 +298,20 @@ public class RunSession : MonoBehaviour
             var next=RunSaveCodec.Capture(Progress,RunAssetCatalog.Load(),rewards,contentState);
             RunSaveCodec.Validate(next,RunAssetCatalog.Load());
             checkpoint=next;
-            if(!RunSaves.Store.TryWrite(next,out string error)){SaveError=error;return false;}
+            if (!RunSaves.Store.TryWrite(next, out string error)) return ReportSaveFailure(error);
             SaveError=null;return true;
         }
         catch(Exception error) when(error is InvalidOperationException || error is ArgumentException)
-        {SaveError=error.Message;return false;}
+        { return ReportSaveFailure(error.Message); }
     }
+
+    private bool ReportSaveFailure(string error)
+    {
+        SaveError = error;
+        GameSfx.Play(SfxId.SaveFail);
+        return false;
+    }
+
     public bool SaveRewards(RunProgress expected,int floor,int node,RunRewardData rewards)
     {
         if(!CanCommit || !ReferenceEquals(expected,Progress) || Progress.Phase!=RunPhase.Rewards ||
@@ -320,7 +351,12 @@ public class RunSession : MonoBehaviour
     public bool ResumeSavedRun()
     {
         if(IsTransitioning)return false;
-        if(!RunSaves.TryLoad(out RunSaveData saved,out string error)){SaveError=error??"No saved run.";return false;}
+        if (!RunSaves.TryLoad(out RunSaveData saved, out string error))
+        {
+            SaveError = error ?? "No saved run.";
+            GameSfx.Play(SfxId.RestoreFail);
+            return false;
+        }
         try
         {
             var catalog=RunAssetCatalog.Load();var restored=RunProgress.Restore(saved.progress,catalog);
@@ -331,13 +367,17 @@ public class RunSession : MonoBehaviour
             Publish();LoadScene(scene);return true;
         }
         catch(Exception exception) when(exception is InvalidOperationException || exception is ArgumentException)
-        {SaveError=exception.Message;return false;}
+        {
+            SaveError = exception.Message;
+            GameSfx.Play(SfxId.RestoreFail);
+            return false;
+        }
     }
     public bool ReturnToTitle()
     {
         if(IsTransitioning)return false;
         if(Application.isPlaying && !Application.CanStreamedLevelBeLoaded("TitleScene")){SaveError="TitleScene is not enabled.";return false;}
-        if(checkpoint!=null && !RunSaves.Store.TryWrite(checkpoint,out string error)){SaveError=error;return false;}
+        if (checkpoint != null && !RunSaves.Store.TryWrite(checkpoint, out string error)) return ReportSaveFailure(error);
         if(Progress!=null && Progress.IsFinished && !ClearCheckpoint())return false;
         // Invalidate callbacks before disabling scene components or starting the transition.
         Progress=null;SaveError=null;
@@ -348,7 +388,9 @@ public class RunSession : MonoBehaviour
     {
         checkpoint=null;
         if(!Application.isPlaying)return true;
-        bool deleted=RunSaves.Store.TryDelete(out string error);SaveError=error;return deleted;
+        if (!RunSaves.Store.TryDelete(out string error)) return ReportSaveFailure(error);
+        SaveError = null;
+        return true;
     }
 
     private void Publish()

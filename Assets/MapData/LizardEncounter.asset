@@ -15,6 +15,5 @@ MonoBehaviour:
   displayName: "\uB3C4\uB9C8\uBC40"
   behavior: {fileID: 11400000, guid: 293ff07f0cda90649b05e717cd31eafe, type: 2}
   enemyPrefab: {fileID: 5708284767357650150, guid: 0db2f4e2c4ee1664aaa70559026b99fc, type: 3}
-  enemyMaxHP: 50
   goldReward: 20
   victoryConduit: {fileID: 0}

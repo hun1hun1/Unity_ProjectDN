@@ -62,8 +62,8 @@ public abstract class BattleCharacter : MonoBehaviour
     {
         bool isAttack = damage > 0 && currentHP > 0 && attacker != null && attacker != this && attacker.currentHP > 0;
         int thorns = isAttack ? StatusEffects.GetBuffPower(StatusEffectType.Thorns) : 0;
-        damage = isAttack && StatusEffects.HasStatus(StatusEffectType.Ward)
-            ? 0 : DamageCalculator.Calculate(damage, attacker, this);
+        bool wardAbsorbed = isAttack && StatusEffects.HasStatus(StatusEffectType.Ward);
+        damage = wardAbsorbed ? 0 : DamageCalculator.Calculate(damage, attacker, this);
         // 방어도가 먼저 피해를 흡수
         int blockBeforeDamage = block;
         int remainingDamage = damage - block;
@@ -82,10 +82,14 @@ public abstract class BattleCharacter : MonoBehaviour
         ApplyDamageToHealth(damage, remainingDamage);
         if (!isAttack) return;
         StatusEffects.ConsumeTriggeredBuffs(BuffDuration.NextIncomingAttack);
+        if (wardAbsorbed) GameSfx.Play(SfxId.WardAbsorb);
         if (attacker != null) attacker.StatusEffects.ConsumeTriggeredBuffs(BuffDuration.NextAttack);
         // Fixed retaliation does not count as attacking and cannot trigger another reaction.
         if (thorns > 0 && currentHP > 0 && attacker != null && attacker.currentHP > 0)
+        {
+            GameSfx.Play(SfxId.ThornsRetaliate);
             attacker.TakeFixedDamage(thorns);
+        }
     }
 
     internal void TakeFixedDamage(int damage) => ApplyDamageToHealth(damage, damage);
@@ -117,6 +121,7 @@ public abstract class BattleCharacter : MonoBehaviour
         Debug.Log($"{gameObject.name} 방어도 +{amount} / 현재 방어도 {block}");
 
         UpdateUI();
+        if (amount > 0 && currentHP > 0) GameSfx.Play(SfxId.BlockGain);
         if (Application.isPlaying && amount > 0 && TryGetComponent(out BattleCharacterPresentation presentation))
             presentation.PlayBlockGain(amount);
     }
@@ -138,6 +143,7 @@ public abstract class BattleCharacter : MonoBehaviour
 
         Debug.Log($"{gameObject.name} 회복 +{amount} / 현재 HP {currentHP}");
 
+        if (currentHP > previousHP) GameSfx.Play(SfxId.Heal);
         UpdateHealthUI(previousHP);
     }
 

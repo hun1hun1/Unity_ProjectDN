@@ -35,11 +35,13 @@ public class TurnEndSoundTests
 
         yield return new WaitUntil(() => battle.BlocksCardInteraction,
             System.TimeSpan.FromSeconds(10), () => Assert.Fail("The opening announcement did not start."));
+        GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>().Stop();
         button.onClick.Invoke();
         Assert.That(IsSharedSoundPlaying(), Is.False, "A blocked click should be silent.");
 
         yield return new WaitUntil(() => battle.CanInspectCards,
             System.TimeSpan.FromSeconds(10), () => Assert.Fail("The player's turn did not become interactive."));
+        GameObject.Find(nameof(GameSfx))?.GetComponent<AudioSource>().Stop();
         button.onClick.Invoke();
         Assert.That(IsSharedSoundPlaying(), Is.True, "An accepted click should play the turn end sound.");
 

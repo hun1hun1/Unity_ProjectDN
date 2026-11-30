@@ -51,6 +51,8 @@ CardData의 Ammo Requirement에서 설정합니다.
 
 Create > Card > Effect > Reload Ammo에서 ReloadAmmoEffect 에셋을 만듭니다. Amount를 설정하고 CardData의 Effects에 연결합니다. 최대치까지 장전하며 이미 가득 차 있으면 해당 장전 효과만 무효입니다. 기본 카드 코스트와 나머지 효과는 그대로 처리됩니다.
 
+`AmmoSystem.Load`에서 현재 탄약이 실제로 늘면 4번 장전음을 재생합니다. 장전 카드와 보급 계열 카드, 전투 시작·턴 시작에 탄약을 장전하는 매개체가 이 소리를 공유합니다. 최대 탄약량이 늘어나는 탄창 확장은 25번 효과음을 사용하며, 별도 보급음은 보류했습니다. [장전·탄창 확장 적용 기록](SoundEffectApplication.md#343번-적용-내역)
+
 ## 총알 소모 추가 효과
 
 Create > Card > Effect > Spend Ammo Bonus에서 SpendAmmoBonusEffect 에셋을 만듭니다. Ammo Cost에 O를 지정하고 Bonus Effects에 기존 피해·방어·회복 등 효과를 연결합니다. 이 효과를 CardData의 기본 효과와 함께 Effects에 넣습니다.

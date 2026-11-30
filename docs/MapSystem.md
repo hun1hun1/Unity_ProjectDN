@@ -71,7 +71,7 @@
 | 엘리트 (4·6·10번) | 양철 나무꾼, 깨진 종, 뒤집힌 모래시계 |
 | 보스 (13번) | 잠긴 문지기 |
 
-전반부 일반 4종과 후반부 일반 5종은 각 풀의 최대 사용 횟수를 채우므로 1층 새 런에서 같은 일반 적이 반복되지 않습니다. 각 조우의 `BattleEncounterDefinition`에는 해당 적의 전용 `Behavior`와 최대 HP 50을 지정합니다. 13번 보스 조우에서는 잠긴 문지기의 닫힘·열림 행동을 사용합니다. 1층의 엘리트·미지·7번 노드는 등급별 공용 매개체 목록에서 보상을 가져옵니다. 기존 런의 이어서 하기는 저장한 조우와 풀 순서를 사용합니다. [1층 에셋](../Assets/MapData/FirstFloor.asset) · [적 행동 계획](../1층_적_행동_패턴_계획.md) · [전투 보상](BattleRewards.md)
+전반부 일반 4종과 후반부 일반 5종은 각 풀의 최대 사용 횟수를 채우므로 1층 새 런에서 같은 일반 적이 반복되지 않습니다. `BattleEncounterDefinition`에는 적 프리팹과 전용 `Behavior`를 지정합니다. 실제 전투의 적은 연결된 프리팹의 `Max HP`만큼 현재 HP를 채워 시작합니다. 13번 보스 조우에서는 잠긴 문지기의 닫힘·열림 행동을 사용합니다. 1층의 엘리트·미지·7번 노드는 등급별 공용 매개체 목록에서 보상을 가져옵니다. 기존 런의 이어서 하기는 저장한 조우와 풀 순서를 사용합니다. [1층 에셋](../Assets/MapData/FirstFloor.asset) · [적 프리팹](EnemyPrefabs.md#다른-적-추가) · [적 행동 계획](../1층_적_행동_패턴_계획.md) · [전투 보상](BattleRewards.md)
 
 표의 적 13종에는 각각 사망 모션을 연결했습니다. 전투에서 승리하면 해당 적의 모션이 끝난 뒤 보상창을 표시합니다. [적별 사망 모션](CharacterPresentation.md#적-사망-모션)
 
@@ -285,9 +285,17 @@ Unity Project 창에서 **Create → Conduit → Data**를 선택해 `ConduitDat
 
 맵의 다음 행동은 화면 중앙 `Canvas/Content/Choices`의 `Horizontal Layout Group`에 배치합니다. 카드는 360×440 크기의 사각형이며, 한 장은 중앙에, 두세 장은 중앙을 기준으로 가로로 나란히 표시합니다. 카드 전체를 클릭하면 기존 노드 선택 동작을 실행합니다.
 
-`MapController` 오브젝트의 **Choice Presentations** 배열에서 노드 종류별 `Artwork`, `Title`, `Description`을 설정합니다. 제목과 설명을 비우면 해당 종류의 기본 문구를 표시합니다. 이미지가 없으면 아트워크 자리 표시를 사용하고, 연결된 이미지는 비율을 유지해서 표시합니다. 현재 일반 전투는 검, 상점은 초승달 금화가 놓인 가죽 주머니, 휴식은 모닥불, 미지는 청동 물음표, 매개체는 빛이 통과하는 청동 고리를 표시합니다. 다섯 아이콘은 `Assets/Images/UI/NodeIcons/`의 296×196 투명 PNG를 사용합니다.
+`MapController`의 **Choice Presentations** 배열에서 노드 종류별 `Artwork`, `Title`, `Description`을 설정합니다. 제목과 설명을 비우면 해당 종류의 기본 문구를 표시합니다. 연결된 스프라이트는 비율을 유지해 표시하고, 이미지가 비어 있으면 자리 표시를 사용합니다. [맵 씬](../Assets/Scenes/MapScene.unity#L14463)
 
-각 카드의 `MapChoiceCardUI`는 아트워크·제목·설명을 분리해 표시합니다. 카드 내부 이미지와 텍스트는 클릭을 가로채지 않으며 기존 Button의 노드 선택 연결을 유지합니다. 미지원 콘텐츠 선택지는 비활성화합니다. 일반·엘리트·보스 전투 카드는 같은 검 아이콘을 사용하고 제목으로 유형을 표시합니다.
+| 노드 유형 | 카드 아트워크 | Unity 스프라이트 |
+|---|---|---|
+| 일반 전투 | 칼끝이 우상단을 향하는 검 한 자루 | [일반 전투](../Assets/Images/UI/NodeIcons/normal-battle-v1-296x196.png) |
+| 엘리트 전투 | 칼끝이 좌상단과 우상단을 향하는 교차 검 | [엘리트 전투](../Assets/Images/UI/NodeIcons/elite-battle-v1-296x196.png) |
+| 보스 전투 | 두 칼끝에 피가 묻은 교차 검 | [보스 전투](../Assets/Images/UI/NodeIcons/boss-battle-v1-296x196.png) |
+
+상점은 초승달 금화가 놓인 가죽 주머니, 휴식은 모닥불, 미지는 청동 물음표, 매개체는 빛이 통과하는 청동 고리를 표시합니다. 카드 아트워크는 `Assets/Images/UI/NodeIcons/`의 296×196 투명 PNG를 사용합니다. [전투 아이콘 제작본](../GeneratedArt/NodeIcons)
+
+각 카드의 `MapChoiceCardUI`는 아트워크·제목·설명을 분리해 표시합니다. 카드 내부 이미지와 텍스트는 클릭을 가로채지 않으며 기존 Button의 노드 선택 연결을 유지합니다. 미지원 콘텐츠 선택지는 비활성화합니다.
 
 하단 진행 표시는 고정된 마스크 영역 안에서 세로로 스크롤됩니다. 노드 수가 많아져도 카드·상태 문구와 겹치지 않으며, 현재 노드가 있는 행을 자동으로 표시합니다.
 
@@ -342,6 +350,12 @@ HP와 최대 HP는 다음 전투에 복원합니다. 꿈·악몽의 런 덱과 �
 `ProjectDN/Setup Map System`은 Unity Editor API로 기본 에셋과 씬을 생성하고 전투 연결을 구성합니다. 이미 존재하는 설정값과 맵 UI는 재생성하지 않습니다. 기존 맵에서 런 설정 참조가 누락됐을 때만 기본 설정을 복구합니다.
 
 ## 검증
+
+### 2026-12-01 전투 카드 아트워크 검증
+
+Unity 6000.0.85f2에서 맵 관련 검사 4/4가 통과했습니다. Play Mode에서 일반·엘리트·보스 카드의 스프라이트를 확인했고, 카드 1~3장 배치와 클릭 연결, 13개 노드의 진행 표시도 검사했습니다. [카드 표시 검사](../Assets/Tests/Editor/MapChoiceLayoutTests.cs) · [씬 연결 검사](../Assets/Tests/Editor/MapSceneTests.cs#L1370)
+
+로컬 결과는 `.utmp/map-combat-artwork/verified.xml`입니다. 1280×720 캡처는 `.utmp/map-system/map-card-3.png`와 `.utmp/map-system/map-card-boss.png`에 있습니다.
 
 ### 공용 매개체와 효과 검증
 

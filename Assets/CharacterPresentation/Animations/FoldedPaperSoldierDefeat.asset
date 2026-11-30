@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: FoldedPaperSoldierDefeat
   m_EditorClassIdentifier: 
   setupVersion: 1
+  defeatSound: 62
   frames:
   - {fileID: -1106555791, guid: 8ec33edbf35435045b3e827725569274, type: 3}
   - {fileID: 930246953, guid: 8ec33edbf35435045b3e827725569274, type: 3}

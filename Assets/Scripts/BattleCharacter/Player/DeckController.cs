@@ -112,6 +112,7 @@ public class DeckController : MonoBehaviour
             discardPile.Clear();
 
             Shuffle(drawPile);
+            if (drawPile.Count > 1) GameSfx.PlayThrottled(SfxId.DeckShuffle, .08f);
         }
 
         int lastIndex = drawPile.Count - 1;

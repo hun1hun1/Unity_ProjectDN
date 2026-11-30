@@ -18,11 +18,16 @@ public sealed class MulliganSystem
     public bool Toggle(CardUI card)
     {
         if (!IsSelecting || confirmed || card == null || !card.CanMulligan || !candidates.Contains(card)) return false;
-        if (selected.Remove(card)) card.SetMulliganSelected(false);
+        if (selected.Remove(card))
+        {
+            card.SetMulliganSelected(false);
+            GameSfx.Play(SfxId.UiBack);
+        }
         else
         {
             if (selected.Count >= RequiredCount) return false;
             selected.Add(card); card.SetMulliganSelected(true);
+            GameSfx.Play(SfxId.UiSelection);
         }
         view?.Refresh();
         return true;
@@ -33,6 +38,7 @@ public sealed class MulliganSystem
         if (!IsSelecting || confirmed || selected.Count != RequiredCount) return false;
         foreach (CardUI card in selected) if (card == null || !card.CanMulligan) return false;
         confirmed = true;
+        GameSfx.Play(SfxId.GeneralConfirm);
         return true;
     }
 

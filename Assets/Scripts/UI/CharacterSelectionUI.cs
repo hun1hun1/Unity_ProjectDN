@@ -27,11 +27,22 @@ public class CharacterSelectionUI : MonoBehaviour
     internal bool IsOpening => openingElapsed < OpeningDuration;
     public bool SoldierSelected => soldierToggle.isOn;
 
-    private void OnEnable() => soldierToggle.onValueChanged.AddListener(RefreshSelection);
+    private void OnEnable()
+    {
+        soldierToggle.onValueChanged.AddListener(OnSoldierSelectionChanged);
+        UIButtonSound.AddFallbackHover(adventureButton);
+        UIButtonSound.AddFallbackHover(backButton);
+    }
+
+    private void OnSoldierSelectionChanged(bool selected)
+    {
+        RefreshSelection(selected);
+        GameSfx.Play(selected ? SfxId.UiSelection : SfxId.UiBack);
+    }
 
     private void OnDisable()
     {
-        soldierToggle.onValueChanged.RemoveListener(RefreshSelection);
+        soldierToggle.onValueChanged.RemoveListener(OnSoldierSelectionChanged);
         openingElapsed = OpeningDuration;
         if (panelGroup != null)
         {
@@ -83,7 +94,12 @@ public class CharacterSelectionUI : MonoBehaviour
         if (!IsOpening) panelGroup.interactable = true;
     }
 
-    public void ToggleDeckDetails() => deckDetails.SetActive(!deckDetails.activeSelf);
+    public void ToggleDeckDetails()
+    {
+        bool open = !deckDetails.activeSelf;
+        deckDetails.SetActive(open);
+        GameSfx.Play(open ? SfxId.PanelOpen : SfxId.PanelClose);
+    }
 
     public void SetBusy(bool busy)
     {

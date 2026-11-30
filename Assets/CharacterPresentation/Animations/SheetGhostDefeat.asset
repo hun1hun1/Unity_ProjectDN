@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: SheetGhostDefeat
   m_EditorClassIdentifier: 
   setupVersion: 1
+  defeatSound: 62
   frames:
   - {fileID: 1464854451, guid: a8511565e72b5cf4a9c9d91aae2c0b27, type: 3}
   - {fileID: 437682596, guid: a8511565e72b5cf4a9c9d91aae2c0b27, type: 3}

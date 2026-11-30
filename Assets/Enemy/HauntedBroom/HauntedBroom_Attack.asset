@@ -46,6 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   beforeImpact:
   - {fileID: 2367543244736258917}
+  - {fileID: 11400000, guid: 65761b92c6875efb893bceedcae44ccd, type: 2}
   - {fileID: 3575717772881948132}
   - {fileID: -2199511319109917922}
   afterImpact:
