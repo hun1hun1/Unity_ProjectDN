@@ -26,11 +26,16 @@ public class MapController : MonoBehaviour
     private static readonly Color ConduitGold = new Color(.93f, .70f, .36f);
     private RunSession session;
     private MapNode revealedNode;
+    private RunIntroEventUI introUI;
     public RunDefinition Definition => session?.Progress?.Definition ?? runDefinition;
 
     private void Awake() => session = RunSession.GetOrCreate();
     private void OnEnable() { session.Changed += Refresh; }
-    private void OnDisable() { if (session != null) session.Changed -= Refresh; }
+    private void OnDisable()
+    {
+        if (session != null) session.Changed -= Refresh;
+        if (introUI != null) introUI.gameObject.SetActive(false);
+    }
     private void Start()
     {
         if (session.Progress == null)
@@ -63,7 +68,7 @@ public class MapController : MonoBehaviour
     public bool CanChoose(int index)
     {
         RunProgress state = session.Progress;
-        return !session.IsTransitioning && state != null && state.CanChooseOption(index, CanDispatch);
+        return !session.IsTransitioning && session.IntroEvent == null && state != null && state.CanChooseOption(index, CanDispatch);
     }
 
     private bool CanDispatch(MapContentType type) =>
@@ -173,6 +178,7 @@ public class MapController : MonoBehaviour
     private void Refresh()
     {
         RunProgress state = session.Progress;
+        ShowIntro();
         if (state == null) return;
         heading.text = state.Phase == RunPhase.Completed ? "런 완료" : state.IsFinished ? "런 종료" : "진행 경로";
         progressText.text = $"{state.FloorIndex + 1}층 · {Math.Min(state.NodeIndex + 1, state.Nodes.Count)} / {state.Nodes.Count}";
@@ -230,7 +236,8 @@ public class MapController : MonoBehaviour
         }
         for (int i = 0; i < choiceButtons.Length; i++)
         {
-            bool visible = !state.IsFinished && state.CurrentNode != null && i < state.CurrentNode.Choices.Count;
+            bool visible = session.IntroEvent == null && !state.IsFinished && state.CurrentNode != null &&
+                i < state.CurrentNode.Choices.Count;
             if (visible && state.IsBattleOptionBlocked(state.CurrentNode.Choices[i]))
                 visible = false;
             choiceButtons[i].gameObject.SetActive(visible);
@@ -245,6 +252,18 @@ public class MapController : MonoBehaviour
             if (!canChoose && card != null) card.ResetHover();
         }
     }
+    private void ShowIntro()
+    {
+        if (session.IntroEvent == null)
+        {
+            if (introUI != null) introUI.gameObject.SetActive(false);
+            return;
+        }
+        if (introUI == null)
+            introUI = RunIntroEventUI.Create((RectTransform)heading.canvas.rootCanvas.transform, session);
+        introUI.Show(session.IntroEvent);
+    }
+
     private MapChoiceCardUI ShowChoice(UnityEngine.UI.Button button, MapChoice choice, bool revealed)
     {
         MapContentType type = choice.Type;

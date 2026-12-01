@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 [DisallowMultipleComponent]
-public class RunSession : MonoBehaviour
+public partial class RunSession : MonoBehaviour
 {
     public static RunSession Instance { get; private set; }
     public RunProgress Progress { get; private set; }
@@ -37,7 +37,7 @@ public class RunSession : MonoBehaviour
     private static void ResetStatics() => Instance = null;
 
     public void StartNewRun(RunDefinition definition, int seed, IReadOnlyCollection<MapContentType> supportedContent = null,
-        ConduitData startingConduit = null)
+        ConduitData startingConduit = null, bool showIntro = false)
     {
         if (IsTransitioning) throw new InvalidOperationException("Cannot replace a run during a scene transition.");
         // Validate/build first: a broken definition must not erase the previous run or inventory.
@@ -57,7 +57,12 @@ public class RunSession : MonoBehaviour
             var inventory = new RunInventoryData { gold = startingGold };
             if (startingConduit != null)
                 inventory.relics = new[] { RunRelicInventory.CaptureStartingConduit(startingConduit, catalog) };
-            initial = new RunSaveData { progress = next.Capture(catalog), inventory = inventory };
+            initial = new RunSaveData
+            {
+                progress = next.Capture(catalog),
+                inventory = inventory,
+                intro = showIntro ? definition.introEvent?.Generate(next, startingConduit, catalog) : null
+            };
             RunSaveCodec.Validate(initial, catalog);
             if (!RunSaves.Store.TryWrite(initial, out string error))
             {
@@ -81,7 +86,7 @@ public class RunSession : MonoBehaviour
     internal bool SelectOption(int index, Func<MapContentType, bool> canDispatch,
         Func<MapChoice, IEnumerator> reveal = null, Action<MapChoice> openContent = null)
     {
-        if (IsTransitioning || Progress == null || !Progress.TrySelectOption(index, Available)) return false;
+        if (IsTransitioning || IntroEvent != null || Progress == null || !Progress.TrySelectOption(index, Available)) return false;
         RunSaveData previous = checkpoint;
         if (!SaveCheckpoint()) { Progress.UndoNodeEntry(); checkpoint = previous; Publish(); return false; }
         MapNode selectedNode = Progress.CurrentNode;
@@ -282,23 +287,24 @@ public class RunSession : MonoBehaviour
     }
 
     public bool SaveCheckpoint(RunRewardData rewards = null, string contentState = "") =>
-        !IsTransitioning && SaveCheckpointCore(rewards, contentState);
+        !IsTransitioning && IntroEvent == null && SaveCheckpointCore(rewards, contentState);
 
     // The destination has initialized the encounter and starting inventory under the fog.
     internal bool SaveBattleEntryCheckpoint(RunProgress expected) =>
         ReferenceEquals(Progress, expected) && expected?.Phase == RunPhase.Battle &&
         SaveCheckpointCore(null, "");
 
-    private bool SaveCheckpointCore(RunRewardData rewards, string contentState)
+    private bool SaveCheckpointCore(RunRewardData rewards, string contentState, RunIntroEventData intro = null)
     {
         if (Progress == null || Progress.IsFinished) return false;
         if(!Application.isPlaying)return true;
         try
         {
             var next=RunSaveCodec.Capture(Progress,RunAssetCatalog.Load(),rewards,contentState);
+            next.intro = intro;
             RunSaveCodec.Validate(next,RunAssetCatalog.Load());
-            checkpoint=next;
             if (!RunSaves.Store.TryWrite(next, out string error)) return ReportSaveFailure(error);
+            checkpoint = next;
             SaveError=null;return true;
         }
         catch(Exception error) when(error is InvalidOperationException || error is ArgumentException)

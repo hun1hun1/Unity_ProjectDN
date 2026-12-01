@@ -250,6 +250,7 @@ public partial class TitleMenuTests
         Assert.That(session.Progress.Definition,Is.SameAs(Object.FindFirstObjectByType<MapController>().Definition));
         Assert.That(session.Progress.Nodes.Count, Is.EqualTo(13));
         Assert.That(session.Progress.Phase,Is.EqualTo(RunPhase.Map));Assert.That(session.Progress.CurrentHP,Is.EqualTo(session.Progress.MaxHP));
+        yield return RunIntroEventTests.CompleteUsingGold();
         Assert.That(session.SelectOption(0), Is.True);
         yield return Until(() => SceneManager.GetActiveScene().name == "BattleScene" && !session.IsTransitioning);
         Assert.That(session.Progress.Phase, Is.EqualTo(RunPhase.Battle));

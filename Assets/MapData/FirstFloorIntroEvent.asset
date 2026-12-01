@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86cd0e5979844b5cb6f4d57dcd0a9781, type: 3}
+  m_Name: FirstFloorIntroEvent
+  m_EditorClassIdentifier:
+  rewardPools: {fileID: 11400000, guid: a3aef2928f384268bfc065e31771290c, type: 2}
+  startingDream: {fileID: 11400000, guid: db84336cd60a727499a39cfb6dd7049b, type: 2}
+  startingNightmare: {fileID: 11400000, guid: 70e180a85297a15479847b8a957a8745, type: 2}
+  uncommonNightmareFallback:
+  - {fileID: 11400000, guid: 3506ae7a3535f2a4b97ccafe01cf8459, type: 2}
+  font: {fileID: 11400000, guid: a5f7a08193321f249b0e0485fd4ecd2c, type: 2}
+  illustration: {fileID: 21300000, guid: 051a94e3858d4de5a47d3d502ef0adbe, type: 3}
+  choiceButton: {fileID: 7750228512125018130, guid: ed054f97263243fe9ca744ac7ede12ba, type: 3}
+  panelFrame: {fileID: 21300000, guid: 3eb4af3d391ba0243a19f60a0c19c846, type: 3}
+  continueButton: {fileID: 21300000, guid: e9950be6227a04642b94ca48529ff8a4, type: 3}
+  cardView: {fileID: 228379735159529457, guid: 666e534d42a5efc468fe7c958f582c33, type: 3}

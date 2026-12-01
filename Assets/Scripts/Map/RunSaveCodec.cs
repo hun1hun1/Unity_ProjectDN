@@ -17,6 +17,7 @@ public static class RunSaveCodec
         if(data==null || data.version!=1 || data.inventory==null)throw new InvalidOperationException("Invalid run save.");
         RunProgress progress=RunProgress.Restore(data.progress,catalog);
         ValidateInventory(data.inventory,catalog);
+        if (data.intro != null && data.intro.stage != RunIntroStage.None) data.intro.Validate(progress, catalog);
         if(progress.Phase==RunPhase.Rewards)
         {
             RunRewardData r=data.rewards;

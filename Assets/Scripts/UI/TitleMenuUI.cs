@@ -99,7 +99,8 @@ public class TitleMenuUI : MonoBehaviour
         characterSelection.SetBusy(true);
         try
         {
-            RunSession.GetOrCreate().StartNewRun(runDefinition, Environment.TickCount, supportedContent, soldierStartingConduit);
+            RunSession.GetOrCreate().StartNewRun(runDefinition, Environment.TickCount, supportedContent,
+                soldierStartingConduit, showIntro: true);
             GameSfx.Play(SfxId.GeneralConfirm);
         }
         catch(Exception error) when(error is ArgumentException || error is InvalidOperationException)

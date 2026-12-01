@@ -28,6 +28,7 @@ public partial class RunCheckpointRuntimeTests
         yield return TitleMenuTests.WaitForCharacterSelection(selection);
         Ref<Toggle>(selection, "soldierToggle").OnSubmit(null);
         title.ConfirmAdventure();
+        yield return RunIntroEventTests.CompleteUsingGold();
     }
 
     [UnityTest]
@@ -590,7 +591,15 @@ public partial class RunCheckpointRuntimeTests
     {
         Isolate();yield return Load("TitleScene");TitleMenuUI title=Object.FindFirstObjectByType<TitleMenuUI>();
         Assert.That(Ref<Button>(title,"continueButton").gameObject.activeSelf,Is.False);
-        yield return StartNewAdventure(title);yield return WaitMap();Object.FindFirstObjectByType<MapController>().SelectOption(0);yield return WaitBattle();
+        yield return StartNewAdventure(title);
+        yield return WaitMap();
+        var map = Object.FindFirstObjectByType<MapController>();
+        Assert.That(map.CanChoose(0), Is.True, "The first node must be available after the introduction.");
+        Assert.That(CardInspectionUI.BlocksGameplayInput || SettingsUI.BlocksBattleInput || DeckOverviewUI.BlocksBattleInput,
+            Is.False, "The first node must accept input after the introduction.");
+        map.SelectOption(0);
+        Assert.That(RunSession.Instance.Progress.Phase, Is.EqualTo(RunPhase.Battle), RunSession.Instance.SaveError);
+        yield return WaitBattle();
         BattleManager battle=Object.FindFirstObjectByType<BattleManager>();int hp=battle.GetPlayer().GetCurrentHP();
         int savedGold = RunGoldInventory.Gold;
         string[] hand=battle.GetHand(CardDeckType.TypeDream).GetCardsSnapshot().Select(c=>c.GetCardData().name).ToArray();

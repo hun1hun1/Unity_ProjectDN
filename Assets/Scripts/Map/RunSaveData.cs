@@ -8,6 +8,7 @@ public sealed class RunSaveData
     public RunInventoryData inventory;
     public bool hasRewards;
     public RunRewardData rewards;
+    public RunIntroEventData intro;
     public string contentState="";
 }
 

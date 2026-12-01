@@ -16,6 +16,7 @@ MonoBehaviour:
   battleScene: BattleScene
   startingMaxHP: 80
   startingGold: 100
+  introEvent: {fileID: 11400000, guid: 92325528985340f7af1e10de6123c77a, type: 2}
   floors:
   - {fileID: 11400000, guid: 40918f6b57d2434f8873e9469f28e467, type: 2}
   enabledContent: 0000000001000000020000000300000004000000050000000700000008000000

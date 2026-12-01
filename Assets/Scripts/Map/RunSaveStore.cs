@@ -19,6 +19,7 @@ public sealed class RunSaveStore
             if(data==null || data.version!=1 || data.progress==null || data.inventory==null)
                 throw new InvalidDataException("Unsupported or incomplete run save.");
             if(!data.hasRewards)data.rewards=null;
+            if (data.intro?.stage == RunIntroStage.None) data.intro = null;
             return true;
         }
         catch(Exception exception) when(exception is IOException || exception is InvalidDataException || exception is UnauthorizedAccessException || exception is ArgumentException)

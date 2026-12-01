@@ -343,6 +343,7 @@ public class MapSceneTests
             var fog = GameObject.Find("SceneFogTransition");
             Assert.That(fog, Is.Not.Null);
             yield return CheckFogSceneChange(fog, "TitleScene", "MapScene");
+            yield return RunIntroEventTests.CompleteUsingGold();
 
             var map = Object.FindFirstObjectByType<MapController>();
             var choice = GameObject.Find("Choice1").GetComponent<Button>();

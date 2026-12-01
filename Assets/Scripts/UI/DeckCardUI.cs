@@ -57,6 +57,11 @@ public class DeckCardUI : MonoBehaviour, IPointerClickHandler, ISelectHandler
 
     internal void DisableInspection() => allowInspection = false;
 
+    internal void HideEmptyArtwork()
+    {
+        if (artwork.sprite == null) artwork.enabled = false;
+    }
+
     private void OnEnable() { descriptionBinding?.Enable(); }
     private void OnDisable() { descriptionBinding?.Disable(); }
     private void OnDestroy() { descriptionBinding?.Disable(); }
